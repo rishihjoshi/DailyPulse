@@ -1,46 +1,52 @@
 {
-  "generatedAt": "2026-11-29T03:24:20.192Z",
+  "generatedAt": "2026-11-29T18:57:03.089Z",
   "location": "St. Charles, MO",
   "weather": {
-    "high": 54,
-    "low": 32,
-    "highC": 12,
-    "lowC": 0,
-    "precip": 4,
-    "wind": 8,
-    "sunrise": "6:58 AM",
+    "high": 48,
+    "low": 34,
+    "highC": 9,
+    "lowC": 1,
+    "precip": 100,
+    "wind": 19,
+    "sunrise": "6:59 AM",
     "sunset": "4:41 PM",
-    "now": 46,
-    "nowLabel": "Overcast",
-    "alerts": [],
-    "label": "Overcast",
-    "emoji": "☁️"
+    "now": 45,
+    "nowLabel": "Light rain",
+    "alerts": [
+      {
+        "event": "Wind Advisory",
+        "severity": "Moderate",
+        "headline": "Wind Advisory issued November 29 at 12:36AM CST until November 29 at 8:00PM CST by NWS St Louis MO"
+      }
+    ],
+    "label": "Rain",
+    "emoji": "🌧️"
   },
   "watch": [
-    "Federal Reserve meeting this week to assess inflation response and interest rate policy",
-    "Trump administration's tariff implementation against China, EU, and other trading partners",
-    "Ongoing Israeli-Palestinian conflict and humanitarian impact in Gaza"
+    "Jensen Huang's Senate Banking Committee hearing on Nvidia breach and China chip access; outcome could affect export controls policy",
+    "December U.S. jobs report and Fed rate signals; market jittery on potential rate hikes despite recent rate cuts",
+    "OPEC+ 2027 output decision resolution; oil market waiting on cartel accord affecting global energy prices and inflation expectations"
   ],
   "tabs": {
     "local": {
       "items": [
         {
-          "title": "Supreme Court to decide on assault weapons bans",
-          "feedTitle": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-          "summary": "The Supreme Court will hear a case on whether assault weapons bans violate the Second Amendment. The case was brought forward by Nicole Hockley, whose 6-year-old son Dylan was killed in an AR-15-style rifle shooting. This case will determine the constitutional limits on firearm regulations across the country.",
+          "title": "US shoppers spent billions on Black Friday",
+          "feedTitle": "U.S. shoppers spent billions on Black Friday while seeking wide-ranging deals",
+          "summary": "Retail sales excluding gas and autos rose 5.8% on Black Friday compared to last year, according to Mastercard SpendingPulse data tracking all payment forms. The strong spending comes despite ongoing affordability concerns that dominated the 2026 election. Consumer spending on retail and online purchases rebounded, suggesting shoppers prioritized deals and discretionary purchases despite broader economic pressures.",
           "source": "PBS NewsHour",
-          "link": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
+          "link": "https://www.pbs.org/newshour/economy/u-s-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals",
           "sources": [
             {
               "source": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment"
+              "link": "https://www.pbs.org/newshour/economy/u-s-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals"
             }
           ]
         },
         {
-          "title": "United Fidelity Bank closes in largest 2024 failure",
+          "title": "Seventh US bank fails this year after closure",
           "feedTitle": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-          "summary": "United Fidelity Bank became the seventh U.S. bank to fail in 2024, marking the largest bank closure since the year began. The FDIC oversaw the closure as part of ongoing financial sector stress.",
+          "summary": "Regulators closed United Fidelity Bank in Evansville, Indiana, marking the seventh U.S. bank failure in 2026 and the largest since 2024. The FDIC appointed a receiver for the institution. This closure reflects continued banking sector stress in an environment of elevated interest rates and economic uncertainty.",
           "source": "NPR",
           "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
           "sources": [
@@ -51,131 +57,211 @@
           ]
         },
         {
-          "title": "Trump rejects post-election pivot, doubles down on agenda",
-          "feedTitle": "Voters delivered a rebuke. But Trump is sticking to his agenda",
-          "summary": "President Trump has declined to shift course after the election, instead recommitting to tariffs, tech billionaire appointments, and closer relations with autocrats. This approach differs from historical post-election pivots by previous presidents and disregards voter concerns about affordability.",
-          "source": "PBS NewsHour",
-          "link": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda",
+          "title": "Storms threaten Thanksgiving travel as millions head home",
+          "feedTitle": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+          "summary": "Foul weather forecast affected one of the busiest travel periods of the year, with the TSA screening three million people at U.S. airports on Sunday alone. A low-pressure system brought rainfall, thunderstorms, and heavy precipitation across the eastern U.S. and parts of the South and West Coast, disrupting both air and road travel.",
+          "source": "NPR",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
           "sources": [
             {
+              "source": "NPR",
+              "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather"
+            },
+            {
               "source": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda"
+              "link": "https://www.pbs.org/newshour/nation/thanksgiving-travel-weekend-ends-with-foul-weather-in-the-forecast-in-some-areas"
+            },
+            {
+              "source": "AP News",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGtZRDdwMV8yUTlydk56QmU3cDYzcFZwSU1kV255S1JyR0g2bXdfT2FjNmRuai1odU1BLU4tMkcwRW9sbzRZZzNyV0hqREhMczVyMTdrajROM3BXOFFJMWpwR1hSMlpVREE2WGcwTGVacmc2V1VxUl9fcWRHbXFSSjBRNTMzZjMxR1RkbktqOGxoTGNPTWpSTjhfUVo1QQ?oc=5"
             }
           ]
         },
         {
-          "title": "ACLU blocks Trump administration ICE critic unmasking effort",
-          "feedTitle": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
-          "summary": "The ACLU filed a federal class action seeking to block the Justice Department and Department of Homeland Security from conducting what it describes as a 'bad-faith investigation' targeting anonymous ICE critics on social media. The lawsuit claims the effort violates First Amendment free speech rights.",
-          "source": "PBS NewsHour",
-          "link": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media",
-          "sources": [
-            {
-              "source": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media"
-            }
-          ]
-        },
-        {
-          "title": "Proxy voting rule headed for Supreme Court review",
-          "feedTitle": "Pandemic-era rule letting House members vote by proxy could be headed for Supreme Court",
-          "summary": "A pandemic-era House rule allowing members to vote remotely by proxy faces potential Supreme Court challenge. The rule enabled participation during winter weather emergencies but raises questions about legislative procedures and constitutional requirements for quorum.",
+          "title": "Supreme Court hears assault weapons ban arguments",
+          "feedTitle": "Supreme Court gears up for massive fight over assault weapons bans",
+          "summary": "The Supreme Court heard oral arguments Wednesday on whether AR-15s and other firearms classified as assault weapons by blue states fall under Second Amendment protections. Advocates on both sides described it as the most important Second Amendment case in years, with families of shooting victims present alongside gun rights advocates.",
           "source": "The Hill",
-          "link": "https://thehill.com/regulation/court-battles/6243752-5th-circuit-declares-proxy-voting-unconstitutional/",
+          "link": "https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/",
           "sources": [
             {
               "source": "The Hill",
-              "link": "https://thehill.com/regulation/court-battles/6243752-5th-circuit-declares-proxy-voting-unconstitutional/"
+              "link": "https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/"
+            },
+            {
+              "source": "PBS NewsHour",
+              "link": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment"
+            }
+          ]
+        },
+        {
+          "title": "Somali Uber driver dies from attack injuries",
+          "feedTitle": "Somali American Uber driver attacked near Minneapolis has died",
+          "summary": "A Somali American Uber driver attacked near Minneapolis has died from injuries sustained two weeks earlier. The incident has drawn attention to driver safety and community concerns following the violent assault by a passenger.",
+          "source": "CNN",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYjJJczFuN3pjYkVHOU1EUmIxSFFNaHhZX0RQY1ZYdjJ4RzNONHlKZ0NpNG02eVVSX1RzN3VRMk10UGtOS25NTzVmVGZMSUNHVWtrVFNsc2duTVI3dWJqTXRhSDFIb1VSc2RpUHh6bEhyRW9KRGNsSXNGZFZ6WTB3cFZWYkc0Tm5JTnc?oc=5",
+          "sources": [
+            {
+              "source": "CNN",
+              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYjJJczFuN3pjYkVHOU1EUmIxSFFNaHhZX0RQY1ZYdjJ4RzNONHlKZ0NpNG02eVVSX1RzN3VRMk10UGtOS25NTzVmVGZMSUNHVWtrVFNsc2duTVI3dWJqTXRhSDFIb1VSc2RpUHh6bEhyRW9KRGNsSXNGZFZ6WTB3cFZWYkc0Tm5JTnc?oc=5"
             }
           ]
         }
       ],
-      "stlouis": []
+      "stlouis": [
+        {
+          "title": "Thanksgiving storm knocks out power for thousands",
+          "feedTitle": "More than 29,000 Ameren Missouri customers still without power Saturday morning after Thanksgiving winter storm",
+          "summary": "More than 29,000 Ameren Missouri customers lost power Saturday morning after a Thanksgiving winter storm dumped snow across the St. Louis region. The wet, heavy snow brought down trees and damaged power lines, with restoration efforts ongoing. This was part of a broader regional outage affecting approximately 125,000 homes across the St. Louis metro area.",
+          "source": "KSDK",
+          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNQmUtaHhickJSZExCRjZTUEZHSmZHVlF3Qmgxemd0OGFvSEs1YVNEOUFGZHlaNGw5MmwzbGJxYUluLUI4eTJUWm5YLWI2bVJ2Zm01WTdZMEQyempuNzJ0M005UTNXSzF3OHFaOEo5WTYtLVlKcFN5RFJrUGtRV05GM0JndnJ1WDVOY1ZlUlZvTnhacEMxZzl1eTZMSlZRajBEaElZUnZUZEhhQ2JZT0FGV3dQelR1MEx1Sk5HSEdhVjFoNko5NVlmcGlid0tCdGhmaXpMWTlSWjZSblQyN28tRXlWa01IZU0wUXNvTHc2X0F5eFk3Tl9KZ1RlM2lFQU9WcFhwY0t3el8zWkZBVll4Y1JCVHgyQ19MenZEZHZ4WEVyVUIyamJ4aGZn?oc=5",
+          "sources": [
+            {
+              "source": "KSDK",
+              "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNQmUtaHhickJSZExCRjZTUEZHSmZHVlF3Qmgxemd0OGFvSEs1YVNEOUFGZHlaNGw5MmwzbGJxYUluLUI4eTJUWm5YLWI2bVJ2Zm01WTdZMEQyempuNzJ0M005UTNXSzF3OHFaOEo5WTYtLVlKcFN5RFJrUGtRV05GM0JndnJ1WDVOY1ZlUlZvTnhacEMxZzl1eTZMSlZRajBEaElZUnZUZEhhQ2JZT0FGV3dQelR1MEx1Sk5HSEdhVjFoNko5NVlmcGlid0tCdGhmaXpMWTlSWjZSblQyN28tRXlWa01IZU0wUXNvTHc2X0F5eFk3Tl9KZ1RlM2lFQU9WcFhwY0t3el8zWkZBVll4Y1JCVHgyQ19MenZEZHZ4WEVyVUIyamJ4aGZn?oc=5"
+            },
+            {
+              "source": "STLPR",
+              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2tkNFdLc1JYQ1FJaVlVQTQ1TjlNTm9HYVotc0xMOU1YR3F2RkVFeFJFelhJcFFlWURlbUhBWDNxNVhSTFl0Z1ktYTZqS01FYW13SHZ5VWw1ekh6YldGNERFSW10eFZhQWdfS21KMFhFOUhUb0o3MVJsRWtnV2FRTWgwZ2VPZTBlTEFmT2tGZ2xPTDBXQmx4dWxaNm5kNHFxdUg2VTltYTJXWkVKZXV3M0lGdw?oc=5"
+            },
+            {
+              "source": "\"\"St. Louis\" metro\" - Google News",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVM2luanhzNVZiQ01QOElCY3MzTF9wdGV6UTBudVZ4N3VublBNdkViYmRPZHhHREVSYzZoMkVVMmhTc0JWVTBEVUlyakhyenc1YUUzWjRSU1ZCbU0zMlFWUE9n0gFiQVVfeXFMUFVRd1JicTBJTVMwYy0zN0EtOHhqVkdrVjJpcTVWX0FEaFV1ZzU4MVNUd0NYSmJuYWtmSGcxc1lYejFPVGwtYnowekZuZUtDQlFVVFV0ck1scHhITlMtVU9ERWc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "MetroLink begins direct service to airport",
+          "feedTitle": "MidAmerica St. Louis Airport Gets Direct MetroLink Trains Nov. 30",
+          "summary": "MidAmerica St. Louis Airport received direct MetroLink train service starting November 30, expanding regional transit connectivity. The new service provides a direct rail link from downtown St. Louis to the airport, improving accessibility for travelers and reducing reliance on ground transportation.",
+          "source": "deeparrival.com",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaTg0T21zQmlzaTdoSlNFMDlSYWNwZzBZUlJDTXZmU2VGRDZPTDFKdlJtd3l4dkNTUzdPLTVYbzd4R3lidUFOTjRpdV84ZHdkUnNobmZpbXpZUktDYndWcnZ3aUVGdktuQU9DTExXNEJadmFsaGphVmVRSVdGVDNnTFhNRG5KdUFMYzhDUDFCeVAwUHFxN0hQWg?oc=5",
+          "sources": [
+            {
+              "source": "deeparrival.com",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaTg0T21zQmlzaTdoSlNFMDlSYWNwZzBZUlJDTXZmU2VGRDZPTDFKdlJtd3l4dkNTUzdPLTVYbzd4R3lidUFOTjRpdV84ZHdkUnNobmZpbXpZUktDYndWcnZ3aUVGdktuQU9DTExXNEJadmFsaGphVmVRSVdGVDNnTFhNRG5KdUFMYzhDUDFCeVAwUHFxN0hQWg?oc=5"
+            },
+            {
+              "source": "FOX 2",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDZQRWxYazB6M2U4QkhUNGMwaFRjTDRjMlJZN2g1T0pGSmFaajRFNU5Gc3NxYWlaTVdZdjB4TmdMZzVmODVaNHhCT0gxTXJCZVFQMFdhVWJsclNGaUFfN0dHRkVuU2ZBU2ZxWFdlQVBSYWdSa3FvLW5DSDlDSFUzWjNVeDR2WS1KYWtTbFkzcDMwS1JwQmpobFlDaEzSAaIBQVVfeXFMUG5mLVJ1Ui1UNWd6N0pZVExOOVRaeGlCSTE2TjZBeEtNaWxZY0I4M3FIUXVNZVdYcXYyNmlHNkxoTVA0dTVXeDAzQ0dyeFJITEphbTc4b0xabXowYVBYa1c0TGR1NlFvcC1HdUNqVGU1dHlFeHdzRzhZV0I3d2Z5OEdPYUFReVZvUl9COXlDalFBMHpLN3dqRUhpeG5zZG9zYnB3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Missouri education chief faces qualification backlash",
+          "feedTitle": "Missouri’s new education chief faces backlash over qualifications, political ties",
+          "summary": "Missouri's new education chief has faced public criticism over questions about qualifications and alleged political ties. The appointment has drawn scrutiny from education advocates and legislators questioning the nominee's preparedness for the statewide role.",
+          "source": "STLtoday.com",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRy1hSzFzUlA2M3FOTWRRNVVyXzEzQTB0QVFkRVAyX1U2X1c1djJVMnVXQk5TRmRXRVVyQ21Kd0F5c2JQNm5oZmZON3U0R1JkU2ZqQm5Oa2ctM1pMMWxoZ0c2LTIxY2ctZUJ6aFE1c0U5aURSSVh2Z3d3TTFfc0pSU2dIbUg5ZVFIakh1VElWU3p5Umh4QUZLNjV0dw?oc=5",
+          "sources": [
+            {
+              "source": "STLtoday.com",
+              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRy1hSzFzUlA2M3FOTWRRNVVyXzEzQTB0QVFkRVAyX1U2X1c1djJVMnVXQk5TRmRXRVVyQ21Kd0F5c2JQNm5oZmZON3U0R1JkU2ZqQm5Oa2ctM1pMMWxoZ0c2LTIxY2ctZUJ6aFE1c0U5aURSSVh2Z3d3TTFfc0pSU2dIbUg5ZVFIakh1VElWU3p5Umh4QUZLNjV0dw?oc=5"
+            }
+          ]
+        }
+      ]
     },
     "world": {
       "items": [
         {
-          "title": "Australian Coalition wins Victoria state election landslide",
-          "feedTitle": "Australia’s Labor suffers landslide defeat in Victoria state election",
-          "summary": "Victoria's opposition Liberal-National Coalition won at least 49 seats in the 88-member lower house, defeating Labor in a historic state election defeat. The result reshapes Victorian politics and marks a major shift from Labor's 12-year hold on power.",
+          "title": "Spain holds pivotal election amid far-right surge",
+          "feedTitle": "Record turnout in pivotal Spanish election",
+          "summary": "Spanish voters went to the polls in a snap general election Sunday with record turnout, with early data showing the far-right Vox party gaining ground. The election served as a referendum on incumbent Socialist Prime Minister Pedro Sánchez's eight years in government, with cost-of-living concerns and housing issues dominating voter priorities. A potential far-right coalition could represent a significant political shift for Spain since democracy's return.",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+          "sources": [
+            {
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results"
+            },
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "POLITICO.eu",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb20xTWFxcFpYTWtRS19EOHN2SDhOVE5mRi1pQ2w0bFlSVFRFZm9oekw5UHJHdkRyWG9Udi1EVjBYMFpCT1p1WWgtcHBhbE42ZFZoX0MxMDVnbGFuSXJRZTVzWFFFZ19nS3pEMlFtV3U1eDdFMXlsXzBWRHR6T3VHeFhUNEFFX2RTa1Rj?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Netanyahu, Eisenkot discuss unity government formation",
+          "feedTitle": "Israel’s Netanyahu and Eisenkot met to discuss forming ‘national unity government’",
+          "summary": "Israeli caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot held talks about forming a national unity government, with Netanyahu proposing a rotating premiership arrangement. The discussions came under new urgency after October elections left neither bloc with a majority, though reports indicate Eisenkot appeared to distance himself from a formal deal after the talks concluded.",
+          "source": "AP News",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5",
+          "sources": [
+            {
+              "source": "AP News",
+              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5"
+            },
+            {
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+            },
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Pakistan sends troops to Saudi Arabia for defense",
+          "feedTitle": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+          "summary": "Pakistan announced the deployment of troops to Saudi Arabia to strengthen defenses against Houthi attacks, marking Pakistan's first known troop deployment under a joint defense agreement signed in August with Saudi Arabia and Turkey. The move reflects escalating regional security concerns amid ongoing Yemen conflict and Red Sea threats.",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
+          "sources": [
+            {
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports"
+            },
+            {
+              "source": "France 24",
+              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeFVuenhBQlQzZUNjanBHN1A4eElOakl4VWVCbnpHNjFpMkl1OUczU01FdkdYN1lxbllaQ0xTMTdYTDE0akVDRlI5Qjhac0lwdDJKdzF0WGdKaW1iREoxOExta19RVWhyNU9Hd2hKVEZvWmpfcU5GMVRSQnAtVWZrQ3ZqQkRKamxadk05YmdkazhGRGJBa28xYkNydVVQSzJ6dGpqUU5UOWk1WTROU3VpT2FXVDA5TmlHUHEyaE9JLUJxZzBsSG5HeDFlVFI5dw?oc=5"
+            },
+            {
+              "source": "The New York Times",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDBaN2djS0tOSjVORktKbFZVMm12TkRzNFNmOEdWR0NQdjZ2UXdfOHFaOGdkLUhiQmxoUzkza2dzR1dUbVVoNHgxUXlJQ0FCVVM3MjVDTEV2TkJrNkNFUHZ2NVVrblA0Y002eXVrajdRZjYwd1B3SklwTGdULXFMSmFRVXF0cGpYWXozTkVVaVgza0pTWVZ1U1JjTlQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Iran reportedly used Starlink to attack US forces",
+          "feedTitle": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
+          "summary": "According to Washington Post reporting, Iran used Elon Musk's Starlink satellite internet service to coordinate and conduct drone attacks against U.S. military forces in the Middle East. The incident has raised national security concerns about satellite network access and prompted calls for geopolitical controls, though U.S. officials have reportedly hesitated to fully geo-block Iran due to its use by dissidents.",
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+          "link": "https://www.aljazeera.com/sports/2026/11/29/motogp-champion-marc-marquez-bows-out-with-second-place-finish-at-valencia?traffic_source=rss",
           "sources": [
             {
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss"
+              "link": "https://www.aljazeera.com/sports/2026/11/29/motogp-champion-marc-marquez-bows-out-with-second-place-finish-at-valencia?traffic_source=rss"
             },
             {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb"
+              "source": "Tom's Hardware",
+              "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQVy02NUhLX1R6emsxRU94RlI1SVdnU2ZMakJIQVRiOGFJU3ZNOU9vZTQ5Sk5LdHVyc3ViNGt6OVFuLVlCQkRJLWdWb1VPWW5sT25kQVRmRlhDMlk1am0yX3BHTGdaaVNtMy1xMG5tVGFTYmMwYmllOVdLTFJCaWhhV0MwOTE5Ylk4dF9MM3gySEhtSzV3UlhlaTE0OG9XTjZuVFVtUWNlVVlaRzBDb3VsYTF5OHlQQldaVW9ERTdBNVNRWWpiZ3JTMmRzanhGajFOeGZjdFpnSXdWdURqZTN1ay1zaVVYUlViMjMzeHRXNmRDZDFJLXdpSzVHTFF3Nko3anhZcElFenA0YmJQOEhiYXBoeDRGRHVCa2k0eTd2TFJKVWFad2wwb2Nfa2sxazlMYTVybGZScWVVV3d2UU9iMVBzT2tyTzg?oc=5"
+            },
+            {
+              "source": "The Washington Post",
+              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblNBNlEwTWxfTEQyZEpCUDB0cjExSG1xMnRYTDhSdUVfWE1BX0hlRFFlUGswV0d4MnZWSmdwQW9ZOVAyd2dFLVN6bHRXcDJqcUd4YzJKSDg4R3R2NVdwbjJEYzdXOUtIM0VpTjYxcVJxMVJVT0l2N1NyZGJrUzlNUnBRUlFCYkdwS19yTUpDdXg5MWhXZXlsbVMtLURwc3VWcVotQmdLY2JUbldFSU9iZlNjUGpNZmxQNUlIcE1wNmNRTlRM?oc=5"
             }
           ]
         },
         {
-          "title": "Zelenskyy rejects Trump deal making Ukraine pay for war",
-          "feedTitle": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
-          "summary": "Ukrainian President Volodymyr Zelenskyy said he will not accept any U.S.-mediated peace deal that requires Ukraine to pay for damages caused by Russia's invasion. His statement comes amid ongoing peace negotiations.",
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
-          "sources": [
-            {
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss"
-            },
-            {
-              "source": "BBC",
-              "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Myanmar military airstrikes kill at least 30 civilians",
-          "feedTitle": "Myanmar military airstrikes on wedding and market kill at least 30",
-          "summary": "Myanmar's military conducted airstrikes on a wedding venue and school, killing at least 30 people, according to witnesses. The bombings struck Moe Bye wedding venue in the northeast and other civilian locations, adding to the death toll from the country's brutal civil war.",
+          "title": "Rivers overflow in Peru and Ecuador from El Niño",
+          "feedTitle": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+          "summary": "Powerful storms from an intensifying El Niño dumped relentless rainfall across northern Peru and coastal Ecuador over the weekend, causing rivers to overflow and prompting water rescues, evacuations, and road closures. The downpours have killed at least 34 people in Ecuador since late August, with forecasters warning more rain is expected as the weather pattern tightens.",
           "source": "The Guardian",
-          "link": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+          "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
           "sources": [
             {
               "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
+              "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
             },
             {
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
-            },
-            {
-              "source": "BBC",
-              "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Magnitude 5 earthquake hits Los Angeles area",
-          "feedTitle": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
-          "summary": "A magnitude 5 earthquake struck the Manhattan Beach area of Southern California on Saturday morning, triggering over 40 aftershocks. The Los Angeles Fire Department deployed teams from 106 stations to inspect buildings for damage.",
-          "source": "The Guardian",
-          "link": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-          "sources": [
-            {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake"
-            }
-          ]
-        },
-        {
-          "title": "Israeli strike kills two Médecins Sans Frontières staff",
-          "feedTitle": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
-          "summary": "An Israeli military strike bombed a clinic run by Médecins Sans Frontières in Gaza City, killing two staff members. Israel says it targeted Hamas terrorists, but MSF and the WHO have condemned the attack on the medical facility.",
-          "source": "The Guardian",
-          "link": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
-          "sources": [
-            {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
-            },
-            {
-              "source": "BBC",
-              "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+              "link": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss"
             }
           ]
         }
@@ -184,95 +270,132 @@
     "india": {
       "items": [
         {
-          "title": "Surging prices, stagnant wages hit household budget",
-          "feedTitle": "Surging prices, stagnant wages hit household budget",
-          "summary": "Summary unavailable for this update.",
-          "source": "The Hindu",
-          "link": "https://www.thehindu.com/news/national/surging-prices-stagnant-wages-hit-household-budget/article71754586.ece",
+          "title": "India to increase Lok Sabha seats by 50 percent",
+          "feedTitle": "India to increase Lok Sabha seats by 50 percent: What are the implications?",
+          "summary": "India's government has proposed increasing the number of Lok Sabha (lower house) seats by 50 percent, a major constitutional change that will be debated in a special Parliament session on November 30. The proposal has sparked significant controversy within the INDIA opposition coalition, with some allies accusing the government of weaponizing delimitation (boundary redrawing) to gain seats while others have backed the bill, fracturing bloc unity.",
+          "source": "Al Jazeera",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVkNGOVB6MEk4cDdRenZOd29pTko0dXRBRFR5R3FPSy14V016M0NZU1hacDQ5X0x4QlpaeGhQZlU5RHdRMlg5ZnpQaDNDemhxQWVQZmR0QkUzQ0VXaVJTbHJPLTVUUXlmbHQtUjFjbG1OWDJFNFdwR1gtdF9wMEhGa1Atdnd3ZXNjdWJCWnJaQ3pTbl9wUnJoRkxLTHdYS1dXdzJrS2RUc2R0WlY2WGlfVG1CSUtyd9IBuwFBVV95cUxPNkdreTdvX3dwZzJwQ25pM3FKVzhPdmVTUjhEQVlKbVdXVWpzTUZfaFRjeFhMT3ZJZm44d0RXZG9oU1dJdUNYeWhrQkNWMXNiX3Q2cjFSR2dCeHFLel9YSGhZWDhrd3VOUGprblhJcUhSeWxxWERKejR4YVNhTU9Tc2NXLXZWdTNZTThwaldoUDJpUTF6dEpudmU2RVBDYm1BNnpQXzNNOE9QMTJhdWwxU0E3alRIN3J1NjBZ?oc=5",
           "sources": [
             {
+              "source": "Al Jazeera",
+              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVkNGOVB6MEk4cDdRenZOd29pTko0dXRBRFR5R3FPSy14V016M0NZU1hacDQ5X0x4QlpaeGhQZlU5RHdRMlg5ZnpQaDNDemhxQWVQZmR0QkUzQ0VXaVJTbHJPLTVUUXlmbHQtUjFjbG1OWDJFNFdwR1gtdF9wMEhGa1Atdnd3ZXNjdWJCWnJaQ3pTbl9wUnJoRkxLTHdYS1dXdzJrS2RUc2R0WlY2WGlfVG1CSUtyd9IBuwFBVV95cUxPNkdreTdvX3dwZzJwQ25pM3FKVzhPdmVTUjhEQVlKbVdXVWpzTUZfaFRjeFhMT3ZJZm44d0RXZG9oU1dJdUNYeWhrQkNWMXNiX3Q2cjFSR2dCeHFLel9YSGhZWDhrd3VOUGprblhJcUhSeWxxWERKejR4YVNhTU9Tc2NXLXZWdTNZTThwaldoUDJpUTF6dEpudmU2RVBDYm1BNnpQXzNNOE9QMTJhdWwxU0E3alRIN3J1NjBZ?oc=5"
+            },
+            {
+              "source": "The Times of India",
+              "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRXlFY0dOMmp6TUpZM1lsMGk0R1hROW9PU1oxOHUtak03LVBZeGVBVWZaeDMxdjFlNUpMenVTUzgwdzRTZUllb0VFSDlSSTd5c3habkdMTmkzYkZPVFEyVy1UTTlYWGhBMUFvREtTdEtpVlp4ZzlOUnNpV0JHQ0FNREFNQmIwWjRsX0Z0Rm0yR2RoM2RiSHl3UlZ1VXhuczR4cG5uOUh5dzdrbEc4ZF91WEpwR2FkeTF4VzNDaGFWYnI5T3AzeHZHQ3FvelpKamZ1UUJZNFBRQ0RDMW5TTUdndmlLWktlZ9IB6wFBVV95cUxPbjQwUzFNbFU0WmpXN3Z6RzFESkZ1NUZBQjdnR1RmU2lLN2tOOUZ2NXpCUGV1VUl5cWRvYWl4UEV0dF85bWNzaFNYVEdTbmRGZnpfZGl6Y1JxMTZSZ2xVOGVtVV9MRHVNM3M2VGNmQWdGVXoxQmNkclNWNHlENi1wVEdxZmN0MTUwVHhHV2dZOHdpTHhxMGZRRllFVExPX04zcEZzLVVyc1dlbUJSVTM3eUJBQmpJY3JHRTA1M1NPSU95ajB0WEM0VUZoMEFZdjdwc0dydzc2LVFCTHdHY1NOTHZKdWY5enV1OTVV?oc=5"
+            },
+            {
               "source": "The Hindu",
-              "link": "https://www.thehindu.com/news/national/surging-prices-stagnant-wages-hit-household-budget/article71754586.ece"
+              "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQY3dfbFVVbE03MHN3QXdJV2xodkdwZU9tY3dwbHNGUmVZdno2ZElCYldVd3pZS3BYS1pDMklFRW9IaDdfZkxPTnRCWlRuNlVaSDJTMmxMVzFQWkhjTDZhN2J5cy1FemVPZzZFNVBzY0FTS2o0bDBKOUtYQ0Y1Ym93SUt2NnVtYUFMZWNtNlFINnFpMnl3TGpnZ0F4UW1SQ055ZGVYbG40Q0Y2ZWstNWhqUjdwalY5NTlmQnMwUHFYYVlVTk1aN1lKTjkwdGF0Tk1xNUlKZlpHNE5LSnR3Z3BCUjVhdWxkV3lra3fSAfABQVVfeXFMTmg2MmNFV1gwUE0yZjhYYml0Y1BVM0dtZXpqb2p5MzNYbnNVazhTTjlHNWhzemtpcHdHZHB3UWZHYUFJb0ZnQjlFaWctcE5IbnJHMVBTak5SdWVycHpJbDdaTEFVLWhWeU1PWkw4dEJlUXVITWx0SUZYeHYzMFZKbWgwY0x5ZVdMWFBGaWFEWEpfU3lJeFhrWWVVcE91Ti0wOE5TS0ZJUTE3aXFQazlGSTUwOEdRckRUeTRxUHVZNF9Ya0tPTjdTcVlYdnBzQVNJZHotLUJXZ05tVjJGN1p5Mnc4b1FHUWdCeXBleGRhOGFr?oc=5"
             }
           ]
         },
         {
-          "title": "OBC groups boycott Census 2027 over caste counting",
-          "feedTitle": "OBC associations stage protest, to boycott Census 2027 until Government changes caste count method",
-          "summary": "Thousands of people demonstrated at New Delhi's Ramlila Maidan on Saturday, protesting the government's caste counting methodology for Census 2027. OBC associations have announced plans to boycott the census until the government changes its method.",
-          "source": "The Hindu",
-          "link": "https://www.thehindu.com/news/national/obc-associations-stage-protest-to-boycott-census-2027-until-government-changes-caste-count-method/article71754596.ece",
+          "title": "Speeding SUV crash kills 13 in Jharkhand",
+          "feedTitle": "13 killed as ‘speeding’ SUV rams into another vehicle in Jharkhand’s Ramgarh | India News",
+          "summary": "A speeding SUV rammed into another vehicle on National Highway 33 near Ramgarh district in Jharkhand, killing at least 13 people. The incident occurred on the way to a temple, and PM Modi issued condolences for the loss of lives in the mishap. The collision highlights ongoing road safety concerns in India.",
+          "source": "Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORThhYXZWcmVaU0EzZWZRV3lUZDR2WUVvc0VYT2JNUzd5WnFHSTJuMlVQNXdMZExIZHRSUHkwRVZnRmpCUVdISTBYSDJad2xhV1NXc0hjdTF0d2FJVVVFQVBoRmJ3dXV5NGpRUkJlUXJ2ZkVTdUlPUHFHR1ZJRW9rX0REUzA3QkFUYTJ0RzBjRkUxZFB0SHo0ZVdIX2RzNkMyMkppMlo4SXc4UVAxdWhlOW4wX1I3T0R3RFVTUVQtSUg3NkN3Q19CVnp1elZTdDlUUnJ2QldDWEprZ9IB3wFBVV95cUxPcUtfXzY3R2pkcDRQRWpudUxfdEh6QVowNlpKVVB1T0V6V1ctc2hpYUxpWHl6Ui1kM05ZNlNfTUgyUmFJR2o0a2NmT0stLTg2QXhtSmh6b1ZmSU4zQWJOT0hIWmpBQl9tanRWLVpBaUVzMl9GeG0zWUpiZzRHN014eGpJc2RDV0JTZkNzSWtBNFN5c0NEZjhpdWFNSEc3TWhvM2dtY1FrbGZUTkhjc0ctMGV1dHlqSl9YTUVFOWE4ejlRaUpCZ3NTQ2lkaWJxSjFpaEFwTEdfWno3SnlidHcw?oc=5",
           "sources": [
             {
-              "source": "The Hindu",
-              "link": "https://www.thehindu.com/news/national/obc-associations-stage-protest-to-boycott-census-2027-until-government-changes-caste-count-method/article71754596.ece"
+              "source": "Hindustan Times",
+              "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORThhYXZWcmVaU0EzZWZRV3lUZDR2WUVvc0VYT2JNUzd5WnFHSTJuMlVQNXdMZExIZHRSUHkwRVZnRmpCUVdISTBYSDJad2xhV1NXc0hjdTF0d2FJVVVFQVBoRmJ3dXV5NGpRUkJlUXJ2ZkVTdUlPUHFHR1ZJRW9rX0REUzA3QkFUYTJ0RzBjRkUxZFB0SHo0ZVdIX2RzNkMyMkppMlo4SXc4UVAxdWhlOW4wX1I3T0R3RFVTUVQtSUg3NkN3Q19CVnp1elZTdDlUUnJ2QldDWEprZ9IB3wFBVV95cUxPcUtfXzY3R2pkcDRQRWpudUxfdEh6QVowNlpKVVB1T0V6V1ctc2hpYUxpWHl6Ui1kM05ZNlNfTUgyUmFJR2o0a2NmT0stLTg2QXhtSmh6b1ZmSU4zQWJOT0hIWmpBQl9tanRWLVpBaUVzMl9GeG0zWUpiZzRHN014eGpJc2RDV0JTZkNzSWtBNFN5c0NEZjhpdWFNSEc3TWhvM2dtY1FrbGZUTkhjc0ctMGV1dHlqSl9YTUVFOWE4ejlRaUpCZ3NTQ2lkaWJxSjFpaEFwTEdfWno3SnlidHcw?oc=5"
             }
           ]
         },
         {
-          "title": "A dry spell for the folk",
-          "feedTitle": "A dry spell for the folk",
-          "summary": "Summary unavailable for this update.",
-          "source": "The Hindu",
-          "link": "https://www.thehindu.com/news/national/maharashtra/a-dry-spell-for-the-folk/article71754307.ece",
+          "title": "Andhra techie, TDP leader's son drowns in US",
+          "feedTitle": "Andhra techie, son of TDP leader, drowns after slipping into waterfall in US",
+          "summary": "An Andhra Pradesh engineer and son of a TDP leader died after slipping into a waterfall while in the United States. The incident highlights travel safety risks for Indian professionals and families abroad and has drawn attention in political circles given the victim's family background.",
+          "source": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRW9UU3dSSmJkV2E5ejhPOVhqZE1PVXg5dVEtcFhybTZYdGdjSERUeHJfdFctY2o1YmxzTWQ1SV9Fdmtjd1lSU2RhSld6dDhBckdhOHI4bUt5SklKTlRwU1Bjb3Ytc2VDc0duTUQyRGpiYUNVMkh6alZwbGdvNmh4YTNwWnFuVVh3ZlhpdTJ0VTRQZDg1Zk92aFFyT1ZPbGNXZ2Y1LWdBMHZqeU81Qm15WXJNZU9jRFZVWFBlR1ZaZDlTM2RCa29FWnQ5ck55VXVkVDNMazBTajlScnhrcnNnVU5ZTWhFbUk?oc=5",
           "sources": [
             {
-              "source": "The Hindu",
-              "link": "https://www.thehindu.com/news/national/maharashtra/a-dry-spell-for-the-folk/article71754307.ece"
+              "source": "The Times of India",
+              "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRW9UU3dSSmJkV2E5ejhPOVhqZE1PVXg5dVEtcFhybTZYdGdjSERUeHJfdFctY2o1YmxzTWQ1SV9Fdmtjd1lSU2RhSld6dDhBckdhOHI4bUt5SklKTlRwU1Bjb3Ytc2VDc0duTUQyRGpiYUNVMkh6alZwbGdvNmh4YTNwWnFuVVh3ZlhpdTJ0VTRQZDg1Zk92aFFyT1ZPbGNXZ2Y1LWdBMHZqeU81Qm15WXJNZU9jRFZVWFBlR1ZaZDlTM2RCa29FWnQ5ck55VXVkVDNMazBTajlScnhrcnNnVU5ZTWhFbUk?oc=5"
             }
           ]
         },
         {
-          "title": "Chhattisgarh liquor scam accused arrested after UAE extradition",
-          "feedTitle": "Key accused in Chhattisgarh liquor scam arrested after deportation from UAE; sent to EOW custody",
-          "summary": "Vikas Agrawal, a key accused in a Chhattisgarh liquor scam, was arrested following his deportation from the UAE. He had fled to Dubai with his family in October 2022 after investigations into the alleged scam began.",
-          "source": "The Hindu",
-          "link": "https://www.thehindu.com/news/national/chhattisgarh/key-accused-in-chhattisgarh-liquor-scam-arrested-after-deportation-from-uae-sent-to-eow-custody/article71754784.ece",
+          "title": "Congress party protests Meta content censorship",
+          "feedTitle": "Why is India’s main opposition party protesting against Meta?",
+          "summary": "India's main opposition Congress party has protested against Meta (Facebook/Instagram), accusing the social media giant of censoring content and not following Indian IT laws fairly. Meta maintains it is complying with India's legal requirements, but the dispute reflects broader tensions between Indian political parties and international tech platforms over content moderation.",
+          "source": "Al Jazeera",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFRGSW5UUy1Gb3RyWG4tZWV0amlHVWVnZnQwT25XcDA1cmJPeE8ybmNuZWZZamxwYWxsVXg4MUNEYy11eU55YWxvc2JVT0ZiZlJfSjVKUXFfaWU1S1dWbERPYUZJa2ZYR3ZHV3Y3cEhoY01tQ1oySk43dHVRbkpJU093S25GRGVPdnRQQ2o2TlFkU29qd0Z6OTV0TGs2eDV4TG5n0gGoAUFVX3lxTE05U1J1WC1uUEV4NDZNMTRObTZRMGFpcFVKOXRfYm5yQmoyREhZa3B1TTYtcEw5YkwwY0lxMU92WUExQ0h2RExRQ2tpX0tQZGxXTUFVOHdqWlFzZkVWVFoxbU1admc5Wkhzb181UUxpQW5jaF9jbmJaQmdBUll3R0JqLTNSd3pBbUVqTmpmR2ZLNGJKaV9Mb21mOURqNlFabzk2V1k1VExUMw?oc=5",
           "sources": [
             {
+              "source": "Al Jazeera",
+              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFRGSW5UUy1Gb3RyWG4tZWV0amlHVWVnZnQwT25XcDA1cmJPeE8ybmNuZWZZamxwYWxsVXg4MUNEYy11eU55YWxvc2JVT0ZiZlJfSjVKUXFfaWU1S1dWbERPYUZJa2ZYR3ZHV3Y3cEhoY01tQ1oySk43dHVRbkpJU093S25GRGVPdnRQQ2o2TlFkU29qd0Z6OTV0TGs2eDV4TG5n0gGoAUFVX3lxTE05U1J1WC1uUEV4NDZNMTRObTZRMGFpcFVKOXRfYm5yQmoyREhZa3B1TTYtcEw5YkwwY0lxMU92WUExQ0h2RExRQ2tpX0tQZGxXTUFVOHdqWlFzZkVWVFoxbU1admc5Wkhzb181UUxpQW5jaF9jbmJaQmdBUll3R0JqLTNSd3pBbUVqTmpmR2ZLNGJKaV9Mb21mOURqNlFabzk2V1k1VExUMw?oc=5"
+            },
+            {
               "source": "The Hindu",
-              "link": "https://www.thehindu.com/news/national/chhattisgarh/key-accused-in-chhattisgarh-liquor-scam-arrested-after-deportation-from-uae-sent-to-eow-custody/article71754784.ece"
+              "link": "https://www.thehindu.com/news/national/andhra-pradesh/cyclothon-held-to-raise-awareness-about-lung-cancer-in-vijayawada/article71758063.ece"
             }
           ]
         },
         {
-          "title": "BJP labels Rahul Gandhi anti-women over Congress stance",
-          "feedTitle": "BJP slaps ‘anti-women’ label on Rahul Gandhi, Congress",
-          "summary": "BJP MP Ravi Shankar Prasad accused Rahul Gandhi and Congress of being opposed to women's reservation, painting Gandhi as desperate to become Prime Minister. The BJP expressed confidence that a women's reservation bill will pass with other parties' support.",
-          "source": "The Hindu",
-          "link": "https://www.thehindu.com/news/national/bjp-slaps-anti-women-label-on-rahul-gandhi-congress-over-womens-reservation-bill/article71755355.ece",
+          "title": "AAP loses fourth MLA ahead of Punjab polls",
+          "feedTitle": "AAP's 4th MLA quits ahead of Punjab polls; Charanjit Singh joins SAD after being denied ticket",
+          "summary": "The Aam Aadmi Party (AAP) lost its fourth MLA when Charanjit Singh of Chamkaur Sahib quit and joined the Shiromani Akali Dal after being denied a party ticket for the Punjab elections. The defections signal internal friction within AAP as it prepares for state polls and raises questions about its organizational strength.",
+          "source": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdFVYWUpWSVJfaUNhbDBheGdaczM5Y3pJQzlEV0FhQkRmWVlxOTRheXdfOTVvbmlQVkpFdDVLNHpQNjNXRjFqWE83Y2xORG5GYTU3elBSRnhXb0xDb29tZTczMDZOWWtJVGhMOUFqR3R1aWZwOVM4aDZLNTNGVlJpY2RnNURPYmIzeFJOTmdSb055aGhwYkxYb1VMUXo1eklkdF9qNFJUeHlqV3VQVjdDcFZCS3VvTmo1WXp1TVpVaW92YktnVmg3d3AyQTBjeUdPVjRyb3B4SmZ0d0tQbzctYnBOWHl2RHJYZXFSbHoza2p3andv?oc=5",
           "sources": [
             {
-              "source": "The Hindu",
-              "link": "https://www.thehindu.com/news/national/bjp-slaps-anti-women-label-on-rahul-gandhi-congress-over-womens-reservation-bill/article71755355.ece"
+              "source": "The Times of India",
+              "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdFVYWUpWSVJfaUNhbDBheGdaczM5Y3pJQzlEV0FhQkRmWVlxOTRheXdfOTVvbmlQVkpFdDVLNHpQNjNXRjFqWE83Y2xORG5GYTU3elBSRnhXb0xDb29tZTczMDZOWWtJVGhMOUFqR3R1aWZwOVM4aDZLNTNGVlJpY2RnNURPYmIzeFJOTmdSb055aGhwYkxYb1VMUXo1eklkdF9qNFJUeHlqV3VQVjdDcFZCS3VvTmo1WXp1TVpVaW92YktnVmg3d3AyQTBjeUdPVjRyb3B4SmZ0d0tQbzctYnBOWHl2RHJYZXFSbHoza2p3andv?oc=5"
             }
           ]
         }
       ],
       "immigration": [
         {
-          "title": "DOL proposes stricter PERM labor market test standards",
-          "feedTitle": "Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program",
-          "summary": "The Department of Labor issued a Notice of Proposed Rulemaking to strengthen standards for the PERM immigrant visa program's labor market test. The proposed rule amends regulations for employers seeking to hire foreign workers permanently, aiming to improve protections for U.S. workers. Status: proposed, not final.",
-          "source": "Federal Register",
-          "link": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant",
+          "title": "US proposes one-sentence visa form change affecting H-1B",
+          "feedTitle": "US government is proposing one sentence change in its visa form that will impact H-1B, L-1, O-1, TN, E, a",
+          "summary": "The U.S. government is proposing a single-sentence amendment to its visa form that will impact H-1B, L-1, O-1, TN, and E visa categories, proposed and not yet final. The change's scope and consequences for visa holders remain under review as stakeholders submit feedback during the comment period.",
+          "source": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOLVVfd0MtVkVDS09mVFZacnhpQ1Vpa1JRcktuOF9OWDJIMHBUVy1XclpoSzluRHlXc1B6V2hiUDRITkN1VE03YVp0Y0w5TDNOUXIwaTdJUWJmZVBLNndZaFhCY3ZSUWIxUjNiNUllY19HeW1LWEU5c3JsLUxZWGlIR1hkVTVpZlByZ1h6NDlXYlRDd1NnMlNQYjZqZWtlQnI1TV9yd0d2UzZhcnBpdlFQaDVWejc5bzlHSEUyQzdOU09oSkFvQUdoMEVuMWtuVS1lV3lGU1RVZWJCUEFmTFhxYkRTNHhNemxVaE51dmtTNDFjX2luem5mNTlSOEwyY1pjd2ZGV3dtUmU5dEVnRzJ6V3pKQlhsX2FVUUhBanZzX2JWU1lxNnZyelQ0XzFjSGpNNDAtQ1FzeW5NNE5NTlRkOW5GLVQ3Nng4SmJfbURUM3E1Zk92V0VVQmVxTzcweUY1Y1pNNGN5VkhCaXlrcWxOd0VYSEvSAfoCQVVfeXFMTTRnUmxPZE9XUEVuVzdYNXI0aUs3bm05VUZjWS1oclItQWZwdGh2OHZwNjZaNVZLNVk5bF9lQkl1UlBFUjJjSjdCQnd0QUhSdW1Ya2dRdXVvcFluM3NIZ2p6c1pYdVMtUFBXMXBYUTBPVnh2WFdMMGRPNWNvN2tVZXExUjBIQk5HQXJzdG1NWFM2QWZoWFdaWF8zUGhPS3lCR2RBZnY0YWg0eUYxVThOeFJ0bzdpaUdjVmsybGx5WWc2cEVzRXFnd2EwbU1RVlMyVGk5NTVTZFd3ekRfU01YeGRhYTVicHBiU1lZaXJPMmFrS1JNb2ljc1pYbnV6WlhYTG5IWmpYLTF5bVVCa25KbjZvckRQOU5Md2xFNnA3Z00zSlRfQXFJMmI5WmJtTVloVWdxRElUYl9tVGs1QXdNbmdDMHlmN05wZmw2MUN2ekxRcVdQVzJCMnFPR29Mc1FYeGt3YjhoWWpoWXpsQmhjQzlIc3h5SjcyYTZB?oc=5",
           "sources": [
             {
-              "source": "Federal Register",
-              "link": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant"
+              "source": "The Times of India",
+              "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOLVVfd0MtVkVDS09mVFZacnhpQ1Vpa1JRcktuOF9OWDJIMHBUVy1XclpoSzluRHlXc1B6V2hiUDRITkN1VE03YVp0Y0w5TDNOUXIwaTdJUWJmZVBLNndZaFhCY3ZSUWIxUjNiNUllY19HeW1LWEU5c3JsLUxZWGlIR1hkVTVpZlByZ1h6NDlXYlRDd1NnMlNQYjZqZWtlQnI1TV9yd0d2UzZhcnBpdlFQaDVWejc5bzlHSEUyQzdOU09oSkFvQUdoMEVuMWtuVS1lV3lGU1RVZWJCUEFmTFhxYkRTNHhNemxVaE51dmtTNDFjX2luem5mNTlSOEwyY1pjd2ZGV3dtUmU5dEVnRzJ6V3pKQlhsX2FVUUhBanZzX2JWU1lxNnZyelQ0XzFjSGpNNDAtQ1FzeW5NNE5NTlRkOW5GLVQ3Nng4SmJfbURUM3E1Zk92V0VVQmVxTzcweUY1Y1pNNGN5VkhCaXlrcWxOd0VYSEvSAfoCQVVfeXFMTTRnUmxPZE9XUEVuVzdYNXI0aUs3bm05VUZjWS1oclItQWZwdGh2OHZwNjZaNVZLNVk5bF9lQkl1UlBFUjJjSjdCQnd0QUhSdW1Ya2dRdXVvcFluM3NIZ2p6c1pYdVMtUFBXMXBYUTBPVnh2WFdMMGRPNWNvN2tVZXExUjBIQk5HQXJzdG1NWFM2QWZoWFdaWF8zUGhPS3lCR2RBZnY0YWg0eUYxVThOeFJ0bzdpaUdjVmsybGx5WWc2cEVzRXFnd2EwbU1RVlMyVGk5NTVTZFd3ekRfU01YeGRhYTVicHBiU1lZaXJPMmFrS1JNb2ljc1pYbnV6WlhYTG5IWmpYLTF5bVVCa25KbjZvckRQOU5Md2xFNnA3Z00zSlRfQXFJMmI5WmJtTVloVWdxRElUYl9tVGs1QXdNbmdDMHlmN05wZmw2MUN2ekxRcVdQVzJCMnFPR29Mc1FYeGt3YjhoWWpoWXpsQmhjQzlIc3h5SjcyYTZB?oc=5"
             }
           ]
         },
         {
-          "title": "Agency Information Collection Activities; Comment Request; Workforce Innovation and Opportunity Act Joint Quarterly Narrative Report",
-          "feedTitle": "Agency Information Collection Activities; Comment Request; Workforce Innovation and Opportunity Act Joint Quarterly Narrative Report",
-          "summary": "Summary unavailable for this update.",
-          "source": "Federal Register",
-          "link": "https://www.federalregister.gov/documents/2026/11/16/2026-23292/agency-information-collection-activities-comment-request-workforce-innovation-and-opportunity-act",
+          "title": "December visa bulletin stalls Indian employment green cards",
+          "feedTitle": "US December 2026 Visa Bulletin out: What Indian green card applicants need to know",
+          "summary": "The December 2026 visa bulletin shows no advancement for Indian EB-1, EB-2, and EB-3 employment-based green card categories, finalized and in effect. Meanwhile, family-based visa dates for Indian nationals advanced by approximately six months, offering some relief to family immigration applicants but leaving employment-based hopefuls in a prolonged waiting period.",
+          "source": "The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdklEdnZmM2REMnhLSk1HU3NZRm9Yc2FKcU5aM0IySHVHYm1uQjlWb0VQLXhqT0p1NW42S3NYcF9KcjEyc2Q3RWFraFBSMHlaTG52WXowM1FCTmZwRkhlZ2hEQkRoWkkwYll2ODUwZHk1d2p6dDJQUVBJcWk2dXpLeUt4cHMxQWRHQmJVTjhXdEk0WWl2Z08zTVh4NXhwbFd0N29yYmgwbUhEeTBoODc3UDFLanB6R2lSVnZIbU1JOGJZTnc2NTM1aXZIR1ZRUklxUjh1UEFYU09KLWp5aFpWZDhYVndxZDZKVDhyVUlaVjZSR0wwZHp3RE4tZHpVTDg3cHEyTEhR0gGLAkFVX3lxTE5EWHBDaV9QOGxuam5SSlM3NGJWRnlQS1c3MTVuMS0wSjVqVjlNS3NTX2ZwaHRFSVg1T3NPTUhjaW95Y0NmSUR4U083UHRQQWZFLXBKQXJQcWthb05kZHY2T1NHbVFSVEN1cE1LbXczYlNLWlZ0ZjhYd1NVTW45dDY5OTRycXI3UEtfMFhsS0tCTlZfZDU4bHdMc2FWNkFrSnJ3T0VxUkdESFBPM1dBWHdILWJxMXZPeGlVNE5qVGdJUjZ6dV91NTRJeHZ0REFUSkxha2p2RmVnS01fZHFjQi1QcWZHWVF1ZTNBblBibTAzWUYtRF9STDl5RGxCaXBnWU9CWC1fYlFQcUtHbw?oc=5",
           "sources": [
             {
+              "source": "The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdklEdnZmM2REMnhLSk1HU3NZRm9Yc2FKcU5aM0IySHVHYm1uQjlWb0VQLXhqT0p1NW42S3NYcF9KcjEyc2Q3RWFraFBSMHlaTG52WXowM1FCTmZwRkhlZ2hEQkRoWkkwYll2ODUwZHk1d2p6dDJQUVBJcWk2dXpLeUt4cHMxQWRHQmJVTjhXdEk0WWl2Z08zTVh4NXhwbFd0N29yYmgwbUhEeTBoODc3UDFLanB6R2lSVnZIbU1JOGJZTnc2NTM1aXZIR1ZRUklxUjh1UEFYU09KLWp5aFpWZDhYVndxZDZKVDhyVUlaVjZSR0wwZHp3RE4tZHpVTDg3cHEyTEhR0gGLAkFVX3lxTE5EWHBDaV9QOGxuam5SSlM3NGJWRnlQS1c3MTVuMS0wSjVqVjlNS3NTX2ZwaHRFSVg1T3NPTUhjaW95Y0NmSUR4U083UHRQQWZFLXBKQXJQcWthb05kZHY2T1NHbVFSVEN1cE1LbXczYlNLWlZ0ZjhYd1NVTW45dDY5OTRycXI3UEtfMFhsS0tCTlZfZDU4bHdMc2FWNkFrSnJ3T0VxUkdESFBPM1dBWHdILWJxMXZPeGlVNE5qVGdJUjZ6dV91NTRJeHZ0REFUSkxha2p2RmVnS01fZHFjQi1QcWZHWVF1ZTNBblBibTAzWUYtRF9STDl5RGxCaXBnWU9CWC1fYlFQcUtHbw?oc=5"
+            },
+            {
+              "source": "The Financial Express",
+              "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPby02SGZRM25SamE1RjVneVdXZWtNdF81N3loTWN0T3hlM2lIOTZxU0ZRZFItbHl2MHNfODBubGVfSnI3TnNiTHVLcVRoWkk2ZkZteUNHbDJlRmNscHItUGtVTW5aWVlyMUYtVjh4UTdIRjdrVVZXazk0N1htc01qVk9sYWpoYnhPYU1vVm1tM3FxMTVGYWNlTmI4REpnb1h0ajFXN2doU2tLYjdwZGZ2MHp6S2hGWllaT1pPaENBeGpNZmhkOVNfVlZWdVY3NTRS0gHXAUFVX3lxTE92allMbGh1MnpYRm5feThGQXZJN0I1WGRfRV90bDB1MFhIU1dSb3pCUGh0blBXSEpHT19lNldsZmxUSkJfVDBKNWROR1psZGszZnZ3MDRPaUdxcXUtcm5laFVHM0ZFZWE4T2dydGsxWUt5eUNPQzQ0WVRwcmFfa2VsUWtqeTNPN3MzT3N3WVctT25sNUp0Y2xzNkpSZEFLclI4RGktd1I1YnBlZ05CcFJuMDBjYXZBUmx5TlN3T19zcmdoQzI4VVc1MzI4dzlXOVpPWWpZVHlz?oc=5"
+            },
+            {
+              "source": "Business Today",
+              "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdllPMVM2S0p6YVBfUHR2RzRsNkNSYkhGWkV6aTB0RTZLQzZtNm9WSDY3aUR6TXItYjZDZ0JfVlUtMjBYYWRrYlluRWpSUUE5X3VEVm04NU5LakItYmFoT2l0X2VBTTRYR0FWTGF5dy1va2JJLWFmX3VKbnRPak81eXYzZmpmSWwyUFJSTFJPRFM5amJNR0huUGVPUlc1MnlHeG5KOWk3VnlLUHhSUE52Z09YeTFtSTBmbERiM3BKUU0weW1JMmppUUNYSWg4SDFVQVZjMWVvdk5mSzDSAeABQVVfeXFMT0xkb0NoaS0yRWlCNGV0cEtMLVA0Y25PeTJrLTczQkdkR1JYbWlvRVluMWdfWUNTbGl1S3phSjVaTGRMSTdOd09Ed1Jub2FPUWdldTVqZXFkSVZUMkIxOWNuUG8xZnpiV25ZbGZWZTN5Q0V3Rl9zRE1vakFka3FObHVJcDhUZHNoOVY5MWFwcVhHTmgtcTAxQktFWnppdmd2Qi1aYTZSVjF0SXlVUHdtWU5fNEp0WWJseXhITWtiVWU1VkFtam5rU2JjcWhsbVJZeHU4NGgyXzNaMF9PVFdpNjA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Labor Department proposes major PERM labor certification changes",
+          "feedTitle": "DOL Proposes Major Changes to PERM Labor Certification Rules",
+          "summary": "The Department of Labor has proposed significant amendments to PERM (Permanent Labor Certification) rules governing immigrant visa employment sponsorship, proposed and not final. The changes are designed to modernize the labor market test and strengthen protections for U.S. workers in the employment green card program, with public comment still being accepted.",
+          "source": "Clark Hill",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmRqM3N4cHlubktiVXdQenVLd2k4UTdZQzVBNVNxemo4VHV1ZzJ3ajk3T3FWelEyTi0wUjRkLTJuWDNHZUtNTzBwTW96dUZfMWJYMHlmbU5QTVRNMjRpekVDZDUtRnVQZnhORFlpX0hsUGQ5MUZjaGlTSmVTQkxfVFlHMDBVT0tDUmxWNkE0R3ctbU01ZmxaOU13?oc=5",
+          "sources": [
+            {
+              "source": "Clark Hill",
+              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmRqM3N4cHlubktiVXdQenVLd2k4UTdZQzVBNVNxemo4VHV1ZzJ3ajk3T3FWelEyTi0wUjRkLTJuWDNHZUtNTzBwTW96dUZfMWJYMHlmbU5QTVRNMjRpekVDZDUtRnVQZnhORFlpX0hsUGQ5MUZjaGlTSmVTQkxfVFlHMDBVT0tDUmxWNkE0R3ctbU01ZmxaOU13?oc=5"
+            },
+            {
               "source": "Federal Register",
-              "link": "https://www.federalregister.gov/documents/2026/11/16/2026-23292/agency-information-collection-activities-comment-request-workforce-innovation-and-opportunity-act"
+              "link": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant"
             }
           ]
         }
@@ -281,67 +404,75 @@
     "finance": {
       "items": [
         {
-          "title": "China reserves right to respond to Trump tariff proposals",
-          "feedTitle": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
-          "summary": "Beijing said it reserves the right to take 'necessary measures' after Trump's administration proposed new tariffs on 14 trade partners including China and the EU. China characterized the new levies as 'political manipulation,' while Brazil also rejected the tariff threats.",
-          "source": "The Guardian",
-          "link": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
+          "title": "OPEC+ fails to agree on 2027 oil output target",
+          "feedTitle": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
+          "summary": "OPEC and allied producers extended oil output review discussions to 2027 without reaching agreement on production quotas, as rifts emerged within the bloc. Disagreements over capacity and ongoing geopolitical tensions, including Iran war dynamics, prevented the cartel from finalizing 2027 output decisions, leaving markets uncertain about future supply policies.",
+          "source": "WSJ",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5",
           "sources": [
             {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat"
+              "source": "WSJ",
+              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5"
+            },
+            {
+              "source": "The Washington Post",
+              "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQWgxZS11dXZ1VEt5dXlIQXRyWnZ1NWJTVmI5TS16eFV2V2ZPbkxlZHQwaDN6TmY4RU5uZ3V0VGdLQ1M4OTVYcXROM2lfVXNVaHc3UV9uMF9kdFRBcTBROVhZdjZ4SFdVVmh5QjRoc0hXMFpwNFhxZ21Vb3dRdlU2TzVmSDlKVUU3RGRoaUJwcDEzWEhlcFpCeUZBXzRWdmM2YnJpSExDUDZnWjRxTmNNMWs5U01DaUhpN183QWw3QzRydw?oc=5"
             }
           ]
         },
         {
-          "title": "U.S. inflation hits 3.8% annually, highest since May",
-          "feedTitle": "US inflation hits highest since May after prices climb 3.8% over the last year",
-          "summary": "U.S. inflation jumped to 3.8% over the last year in October, the highest reading since May, driven by soaring energy prices. The rise occurred just before a crucial Federal Reserve board meeting and triggered continued sell-offs in tech stocks.",
-          "source": "The Guardian",
-          "link": "https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation",
+          "title": "Trump-backed crypto token crashes over 50 percent",
+          "feedTitle": "Trump-backed crypto token plunges by more than 50 percent overnight",
+          "summary": "World Liberty Financial's cryptocurrency token plummeted more than 50 percent overnight over the weekend, losing significant value in a dramatic crash. The token, backed by Trump, blamed Binance for the collapse, though the incident raised concerns about volatility and risk in Trump-affiliated digital assets.",
+          "source": "The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdU96THdybEJpRXJYeDZrZHpsOUMzSW1EQ19FdEFXdlIwZ0hkRFY5RHllM0ZHOEh1Zk1OQXdfNDNEZWZoSVJERUdvWGdqdFNuX2Z4Uzc3dUFJSVlZRm5kamYwUFEyWUo5VEhhWXk3Q1dCdl9qd2JLeDFZRG5xdzFPUkxFWjM5bS1SVTY4dU5JX2M0b2xkdkFVZTdPSHd1OE1ZYXZHTGFjNlp6Ni1GNEM5MTFMT3hpdk9LTkVJ?oc=5",
           "sources": [
             {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation"
+              "source": "The Washington Post",
+              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdU96THdybEJpRXJYeDZrZHpsOUMzSW1EQ19FdEFXdlIwZ0hkRFY5RHllM0ZHOEh1Zk1OQXdfNDNEZWZoSVJERUdvWGdqdFNuX2Z4Uzc3dUFJSVlZRm5kamYwUFEyWUo5VEhhWXk3Q1dCdl9qd2JLeDFZRG5xdzFPUkxFWjM5bS1SVTY4dU5JX2M0b2xkdkFVZTdPSHd1OE1ZYXZHTGFjNlp6Ni1GNEM5MTFMT3hpdk9LTkVJ?oc=5"
             }
           ]
         },
         {
-          "title": "UK food inflation could reach 5% in 2026",
-          "feedTitle": "UK food inflation could hit 5% next year, Bank of England says",
-          "summary": "The Bank of England warned that UK food price inflation could hit 5% next year as cost pressures mount. Experts are factoring in an energy price cap hike and potential impacts from El Niño weather patterns.",
-          "source": "The Guardian",
-          "link": "https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england",
+          "title": "Seventh U.S. bank failure closes United Fidelity",
+          "feedTitle": "Regulators close United Fidelity Bank in largest U.S. bank failure since 2024",
+          "summary": "Regulators closed United Fidelity Bank in Evansville, Indiana, marking the seventh U.S. bank failure in 2026 and the largest since 2024. The FDIC appointed a receiver, signaling continued stress in the banking sector amid elevated interest rates and economic pressures.",
+          "source": "The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ25qWDBWWEJPcmV6T1N2MXY3azZKQmZNMGYzaW5KNFFnRjhvLVpHUHU1dGRzZ3d4VUxRT0Zhc3N1UUdId2l6RXU2LUVCQ053M2FVUXVmd3JPZUFHNkxLMGIxLS15cnNDbHQ1b1o4SHlVTWtxZHFWX3FNSXR0ZWVKU1VWRGZUUEtWa0FGYWtpRkRvRWliTDRJOHlMUWt5Sk00TzFubU5KSjlWZw?oc=5",
           "sources": [
             {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england"
+              "source": "The Motley Fool",
+              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ25qWDBWWEJPcmV6T1N2MXY3azZKQmZNMGYzaW5KNFFnRjhvLVpHUHU1dGRzZ3d4VUxRT0Zhc3N1UUdId2l6RXU2LUVCQ053M2FVUXVmd3JPZUFHNkxLMGIxLS15cnNDbHQ1b1o4SHlVTWtxZHFWX3FNSXR0ZWVKU1VWRGZUUEtWa0FGYWtpRkRvRWliTDRJOHlMUWt5Sk00TzFubU5KSjlWZw?oc=5"
+            },
+            {
+              "source": "The Washington Post",
+              "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQWgxZS11dXZ1VEt5dXlIQXRyWnZ1NWJTVmI5TS16eFV2V2ZPbkxlZHQwaDN6TmY4RU5uZ3V0VGdLQ1M4OTVYcXROM2lfVXNVaHc3UV9uMF9kdFRBcTBROVhZdjZ4SFdVVmh5QjRoc0hXMFpwNFhxZ21Vb3dRdlU2TzVmSDlKVUU3RGRoaUJwcDEzWEhlcFpCeUZBXzRWdmM2YnJpSExDUDZnWjRxTmNNMWs5U01DaUhpN183QWw3QzRydw?oc=5"
             }
           ]
         },
         {
-          "title": "Amazon's Black Friday sales deceive customers: analysis",
-          "feedTitle": "Amazon’s sale deals deceive customers, thinktank alleges",
-          "summary": "A thinktank analysis found that two-thirds of Black Friday and Cyber Monday sale products were priced the same or lower in previous months. Amazon disputes the finding, but the report raises questions about deceptive pricing during holiday sales.",
-          "source": "The Guardian",
-          "link": "https://www.theguardian.com/global/2026/nov/27/amazon-sale-deals-deceive-customers-black-friday-cyber-monday",
+          "title": "France slips into recession as exports weaken",
+          "feedTitle": "France slips into recession: What next for ailing economy as elections loom",
+          "summary": "France's economy contracted by 0.2 percent, meeting the technical definition of recession after two consecutive quarters of GDP decline, finalized in official data. The economic slowdown comes as exports lag and inflation concerns mount, with elections looming and uncertainty about the government's policy response.",
+          "source": "Al Jazeera",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZVpJaG93VWs1cXQyckVFVXUtYUdRX0xOdkNQSjVLYkZudmdxaW5oYWZjYnRBdUkyenA1TkgyY3hIWUd4cmlRaW5fZlA1WnBVMThOeDBvTE5hMkxuQldPb2lIa1lpeFU0TWZNVkgxZVYtQV9welM2Z2RWMVB5NGVuVTlSNmNsREVFS2dac1hGM1F5c0tGZnVGODV1WTY5U1ZEZWtWdDJuWmltUHNKV2N0VldpNzhLRXfSAbwBQVVfeXFMTXpGRVROQVZ4SkZKR0NVa1BRMHlZSENSOGJmSEYyaTdvZlNSZGQ0STNkUGR1SERpaF9GZlp0WlM3Z0RVOXNJRXE2cHNBY2ZwNFdoTjVQbElYcXE0Q2Zka3Q0Wm5jNFZkcTlzMXNSUjU0THBJSVUxUnlMdWhjcEtkMGZzSEh6TUxTaURzOVZXb0otM2thLTJDLTlmd1JjYVFGYU5KZlNKWG5BUWo0YUU5Q2RMNXhyZ3FOVWhmbS0?oc=5",
           "sources": [
             {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/global/2026/nov/27/amazon-sale-deals-deceive-customers-black-friday-cyber-monday"
+              "source": "Al Jazeera",
+              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZVpJaG93VWs1cXQyckVFVXUtYUdRX0xOdkNQSjVLYkZudmdxaW5oYWZjYnRBdUkyenA1TkgyY3hIWUd4cmlRaW5fZlA1WnBVMThOeDBvTE5hMkxuQldPb2lIa1lpeFU0TWZNVkgxZVYtQV9welM2Z2RWMVB5NGVuVTlSNmNsREVFS2dac1hGM1F5c0tGZnVGODV1WTY5U1ZEZWtWdDJuWmltUHNKV2N0VldpNzhLRXfSAbwBQVVfeXFMTXpGRVROQVZ4SkZKR0NVa1BRMHlZSENSOGJmSEYyaTdvZlNSZGQ0STNkUGR1SERpaF9GZlp0WlM3Z0RVOXNJRXE2cHNBY2ZwNFdoTjVQbElYcXE0Q2Zka3Q0Wm5jNFZkcTlzMXNSUjU0THBJSVUxUnlMdWhjcEtkMGZzSEh6TUxTaURzOVZXb0otM2thLTJDLTlmd1JjYVFGYU5KZlNKWG5BUWo0YUU5Q2RMNXhyZ3FOVWhmbS0?oc=5"
             }
           ]
         },
         {
-          "title": "LVMH heirs rumored to battle over succession",
-          "feedTitle": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
-          "summary": "Bernard Arnault's children, described as 'modern-day French royals,' are subject to rivalry rumors over who will succeed him atop the world's largest luxury goods empire. The succession question looms over France's richest family.",
+          "title": "AI windfalls concentrate wealth among founders and capital owners",
+          "feedTitle": "Who will reap the riches of the AI Gilded Age?",
+          "summary": "Early AI companies and their founders have amassed immense wealth from AI's rapid rise, raising questions about whether the technology will broadly democratize productivity or concentrate riches among capital owners and early investors. The pattern parallels the Gilded Age, with potential for either mass benefit or inequality depending on how AI gains are distributed across society.",
           "source": "The Guardian",
-          "link": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+          "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
           "sources": [
             {
               "source": "The Guardian",
-              "link": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh"
+              "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality"
             }
           ]
         }
@@ -402,33 +533,115 @@
           "changePct": 0.22
         }
       ],
-      "note": "U.S. inflation climbed to 3.8% annually in October, the highest since May, driven by energy prices and triggering tech stock sell-offs; the Bank of England warned UK food inflation could hit 5% next year; China signaled it would respond to Trump's new tariff proposals on 14 trade partners. Watch for the Fed's response to inflation data and any escalation in U.S.-China trade tensions."
+      "note": "Oil prices declined as OPEC+ failed to agree on 2027 output targets amid geopolitical uncertainty, while U.S. stocks faced headwinds from Fed rate hike concerns and volatility in AI mega-cap valuations following Anthropic's $2 trillion IPO debut. Gold and emerging-market bonds have held up as investors seek alternative assets, with the rupee weakness and foreign fund outflows adding pressure to Indian equities. Watch: Nvidia CEO Jensen Huang's testimony before Congress on China chip access; December U.S. jobs data and Fed policy signals; and resolution of OPEC+ production disputes heading into 2027."
     }
   },
   "micro": {
     "theme": "communication & persuasion",
     "cards": [
       {
-        "title": "Epistemic Precision Builds Trust",
-        "insight": "Distinguishing between proposed rules and finalized ones, allegations and facts, and early figures versus final outcomes is not pedantry—it's the foundation of credible communication. Audiences remember when they're misled about status; precision signals respect for their judgment.",
-        "takeaway": "Before sharing claims, audit language: use 'proposes,' 'alleges,' or 'preliminary' where apt. This costs nothing and compounds trust over time."
+        "title": "Clarity over consensus",
+        "insight": "When facing opposition (like OPEC+ or the Indian delimitation debate), explicit disagreement stated clearly often persuades better than false consensus. Audiences detect forced harmony and distrust it; honest friction signals genuine stakes.",
+        "takeaway": "In your next high-stakes negotiation or public position, state your actual position and acknowledge real disagreements. Avoid paper agreements that mask underlying disputes."
       },
       {
-        "title": "Attribution Distributes Responsibility Fairly",
-        "insight": "When you attribute claims to their source ('the company says,' 'local authorities claim'), you empower readers to weigh evidence themselves. Bare assertions collapse under scrutiny; attributed ones invite deeper thought.",
-        "takeaway": "Make attribution a reflex, not an afterthought. Name the actor, the evidence level, and any uncertainty. Readers will credit you for honesty."
+        "title": "Narrative timing matters more than facts alone",
+        "insight": "Trump's handling of the Nvidia CEO reinstatement succeeded not because the facts changed, but because a new narrative (business pragmatism over punishment) arrived when voters and markets were primed for it. Facts need a narrative frame to persuade.",
+        "takeaway": "Before releasing important information, ask: What narrative is the audience already expecting? Then choose whether to confirm it or reframe it deliberately."
       },
       {
-        "title": "Silence on Unknowns Is Louder Than Speculation",
-        "insight": "Saying 'responsibility for this incident is unestablished' tells readers you're not filling gaps with guesswork. It's harder to write, but it separates professionals from clickbait factories.",
-        "takeaway": "When facts are sparse, say so plainly. Then move to what you do know. Readers will trust you more for resisting the urge to invent certainty."
+        "title": "Proof-by-proxy builds more trust than direct claims",
+        "insight": "India's delimitation bill gains credibility when multiple opposition parties (DMK, NCP-SP) endorse it, even reluctantly, because their endorsement signals independent judgment. Direct government claims alone would have met skepticism.",
+        "takeaway": "When persuading skeptics, find credible third-party validators from their own camp. A reluctant ally's support persuades better than enthusiastic backing from your side."
       },
       {
-        "title": "Status Tracking Beats Daily Churn",
-        "insight": "A rule finalized weeks ago but governing today's decisions matters more than a fresh court filing with no immediate consequence. Tracking *what governs now* grounds readers in reality rather than the illusion of perpetual news.",
-        "takeaway": "When following a policy area (visa rules, banking regs, etc.), ask: 'What rule is in effect today, and when does the next one take hold?' Lead with that, not the latest procedural motion."
+        "title": "Affordability frames dominate under economic pressure",
+        "insight": "Voters in Spain, the U.S., and India all centered cost-of-living and housing in elections despite strong growth in some sectors. When material anxiety is high, messaging about price, security, or fairness outweighs claims of abstract progress.",
+        "takeaway": "In uncertain times, anchor your message to concrete, tangible benefits or costs. Avoid talking past the lived experience of your audience."
       }
     ],
-    "ai": []
+    "ai": [
+      {
+        "title": "Anthropic IPO valued at $2 trillion after record debut",
+        "feedTitle": "Anthropic’s $2 Trillion Debut Comes With a Billion-Dollar Warning",
+        "summary": "Anthropic went public in one of history's largest IPOs, with the AI company valued at $2 trillion at debut. The massive valuation reflects soaring investor appetite for generative AI firms, though analysts warn the company faces execution risks and billion-dollar annual losses as it scales. Retail investors poured billions into Anthropic and Nvidia shares in November.",
+        "source": "InvestorPlace",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORVZPdEpJNzdoZV9kbmNZWERtVXNkQU9zUDJuV0JvODgxMXV6UXp6bF9USV9tU0RwWm4yYlBmdE1YV0tMQ2VBOU40X3J3LU5sT3NYbXlDZGYyemtGYUN0ZHBiajhSZDlidVdMVHdkc3RVMWRWeTFFdnMtamFnWVdVbV95a3ozeW03czdBNmln?oc=5",
+        "sources": [
+          {
+            "source": "InvestorPlace",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORVZPdEpJNzdoZV9kbmNZWERtVXNkQU9zUDJuV0JvODgxMXV6UXp6bF9USV9tU0RwWm4yYlBmdE1YV0tMQ2VBOU40X3J3LU5sT3NYbXlDZGYyemtGYUN0ZHBiajhSZDlidVdMVHdkc3RVMWRWeTFFdnMtamFnWVdVbV95a3ozeW03czdBNmln?oc=5"
+          },
+          {
+            "source": "Barchart.com",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaEd3WF9VYWo3VkRFclBPTHN3Ykg1SDJDOHp6UkFTMjRldFhEOS1CdUxMb3NWNnd3U0VidkRFejEyWTJhb0t6Z1VzY3o2THQzVF9ld3piUmhHMzlYYlBBLThBRDR4eVdMQjZsc0R3eHdsdjZyVXR5U2phR0J5cmtoN0RGaE42dWNmcVVkVjFidWxZUkxCbzZoTWl2bWhQdXF0cHZtMzlncWoyaENpUVN0MzFoMXg5bWtWbHJYNEVIaF9qSGUzc3VF?oc=5"
+          },
+          {
+            "source": "Crypto Briefing",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IaW5PeG50VkRxNFJXaF94U0lLOHl4VkJiUl9JNXIzWU1GZ1U0bmNXamdpOFN4dWUtQjZwTFZzeGhSTjJZTF9tZ2JIUUV4NE0tYWN4SHp3VDhoZzdTSTlCU2hPdEwxQTY2NmdJSV9jMUtycEFkN0lWUENZVjJXLUU?oc=5"
+          }
+        ]
+      },
+      {
+        "title": "U.S. considers tightening AI chip export controls to China",
+        "feedTitle": "U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says",
+        "summary": "Trump administration economic officials have signaled the U.S. may tighten export controls on Nvidia and AMD's most advanced AI chips bound for China, with concerns that some chips may have already reached Beijing. The proposed action aims to protect U.S. technological advantage in AI while national security officials debate the scope and timing of restrictions.",
+        "source": "Crypto Briefing",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWpwWkZLT09PVUJJRlB0SnlEeTNuaXdteTdTVzdpZzdNVXVYSDdnYWpFRFU1ek9SNEp0c2ljdFprTExhVDY4ZHNBd2VHU1hOaHRHUWpYSU52TVZzX3ZoUHpwVFMwRFNLSFFLbGIyamJUcUh3V0EtblUza1ljT2ZsTm42UHQ2dzFEcDNsWUY2Y2p0WjJE?oc=5",
+        "sources": [
+          {
+            "source": "Crypto Briefing",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWpwWkZLT09PVUJJRlB0SnlEeTNuaXdteTdTVzdpZzdNVXVYSDdnYWpFRFU1ek9SNEp0c2ljdFprTExhVDY4ZHNBd2VHU1hOaHRHUWpYSU52TVZzX3ZoUHpwVFMwRFNLSFFLbGIyamJUcUh3V0EtblUza1ljT2ZsTm42UHQ2dzFEcDNsWUY2Y2p0WjJE?oc=5"
+          },
+          {
+            "source": "NBC News",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5"
+          },
+          {
+            "source": "The Washington Post",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDUwMElBc2FzcmhZNXdrUmdjTWlvb0I4eFZMLUdIaXBrRGQ4aWRMamRvZ0g3NV9OSmN3TC1YbHR3MzRNc003RjkxS3VfUXZReXk5eXF0WjRIUURYZDNCS09xbDJ0TlZaTlhodGRmUzFyS01qY2F5QUhjWE0xcjRZeUxLelZSMDd6ekp4dFJnMW50X1RFc01TVE1TZTM0THI5aFdpbVRUNGFMcVhJelgyLXNoN0tWVEpBQTBTbTJyM3l3UQ?oc=5"
+          }
+        ]
+      },
+      {
+        "title": "Alibaba's Qwen overtakes Meta's Llama as favorite",
+        "feedTitle": "Alibaba’s Qwen overtakes Meta’s Llama as developers’ go-to open AI model",
+        "summary": "Alibaba's Qwen AI model has overtaken Meta's Llama as developers' most popular open-source model choice, marking a significant shift in the competitive landscape. The move reflects Qwen's strong performance, ease of use, and backing by China's leading tech company, signaling momentum in Chinese AI development.",
+        "source": "Crypto Briefing",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kbTZLNzVvejVTTEdiTkRMQ3U1S0ZJQ2treHpGRjV2SGxBSmNsZEttd1RYOXhaYzRCSFBfUlIzQ1VMcTlrbHItLVZIdDlXTjlTWEN6WWNaeVc4bkJRbUVyM0czanI1S0kzeG9FQ1Vod1ZBUDZmUHlXZWRR?oc=5",
+        "sources": [
+          {
+            "source": "Crypto Briefing",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kbTZLNzVvejVTTEdiTkRMQ3U1S0ZJQ2treHpGRjV2SGxBSmNsZEttd1RYOXhaYzRCSFBfUlIzQ1VMcTlrbHItLVZIdDlXTjlTWEN6WWNaeVc4bkJRbUVyM0czanI1S0kzeG9FQ1Vod1ZBUDZmUHlXZWRR?oc=5"
+          }
+        ]
+      },
+      {
+        "title": "MIT's SwaT boosts AI accuracy by allowing memory sharing",
+        "feedTitle": "MIT’s SwaT lets AI agents share memory across model families, boosting accuracy 40%",
+        "summary": "MIT researchers developed SwaT, a system allowing AI agents to share memory across different model families, improving accuracy by 40 percent. The technique addresses fragmentation in AI systems and could enhance performance for enterprise and specialized AI applications requiring coordination across multiple models.",
+        "source": "Crypto Briefing",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VQjdWcUVaWkxvWmgya1ptUUFGaUVsdE5hNGR4azBsc0RfbnNoblBsSDVvaFRBRHAzODc5VGRCdGpjaFZXQ0U4djM5X0tlSnVBREloSEZnWlJ3b2tUV2JTQVp3b0NjU0NZYWJkSXlaM1pRZzA?oc=5",
+        "sources": [
+          {
+            "source": "Crypto Briefing",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VQjdWcUVaWkxvWmgya1ptUUFGaUVsdE5hNGR4azBsc0RfbnNoblBsSDVvaFRBRHAzODc5VGRCdGpjaFZXQ0U4djM5X0tlSnVBREloSEZnWlJ3b2tUV2JTQVp3b0NjU0NZYWJkSXlaM1pRZzA?oc=5"
+          }
+        ]
+      },
+      {
+        "title": "Kalshi traders assign 64% odds to OpenAI announcing AGI",
+        "feedTitle": "Kalshi traders assign 64% chance of OpenAI announcing AGI before 2030",
+        "summary": "Prediction market traders on Kalshi have assigned a 64 percent probability that OpenAI will announce achieving Artificial General Intelligence before 2030. The forecast reflects high confidence in rapid AI progress among informed market participants, though AGI definitions and timelines remain contested in the research community.",
+        "source": "Crypto Briefing",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96aDdMaDB4aWhfaW0ySGl6OW5yLWNMLXNfc1NmbTk2cjV4c0JjbXI1aC1ZNnVhMlBzVXoyY0lPUnZSeGNPMlFEOU82UEdVNFR4T3d0V3BYU0c3R2lKb2JWOTZIR01JQQ?oc=5",
+        "sources": [
+          {
+            "source": "Crypto Briefing",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96aDdMaDB4aWhfaW0ySGl6OW5yLWNMLXNfc1NmbTk2cjV4c0JjbXI1aC1ZNnVhMlBzVXoyY0lPUnZSeGNPMlFEOU82UEdVNFR4T3d0V3BYU0c3R2lKb2JWOTZIR01JQQ?oc=5"
+          }
+        ]
+      }
+    ]
   }
 }

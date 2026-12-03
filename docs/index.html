@@ -14,11 +14,11 @@
   <meta name="mobile-web-app-capable" content="yes">
 
   <meta name="theme-color" content="#faf8f4">
-  <meta name="description" content="DailyPulse — twice-daily editorial briefings: US &amp; St. Louis news, world, India &amp; immigration, markets, weather for St. Charles, MO, and a daily lesson.">
+  <meta name="description" content="DailyPulse — daily editorial briefings: US &amp; St. Louis news, world, India &amp; immigration, markets, weather for St. Charles, MO, and a daily lesson.">
 
   <!-- Social preview (SVG banner; some platforms prefer a PNG — swap if needed) -->
   <meta property="og:title" content="DailyPulse">
-  <meta property="og:description" content="Twice-daily editorial briefings: US &amp; St. Louis news, world, India, markets, and a daily lesson.">
+  <meta property="og:description" content="Daily editorial briefings: US &amp; St. Louis news, world, India, markets, and a daily lesson.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="./hero.svg">
   <meta name="twitter:card" content="summary_large_image">
@@ -43,11 +43,16 @@
           <h1 id="tab-title">USA</h1>
         </div>
         <div class="header-meta">
-          <span class="live" aria-label="Live — updates twice daily"><span class="live-dot" aria-hidden="true"></span>LIVE</span>
+          <span class="live" aria-label="Live — updates daily"><span class="live-dot" aria-hidden="true"></span>LIVE</span>
           <span id="updated" class="updated"></span>
           <span id="version" class="version"></span>
         </div>
-        <button id="theme-btn" class="theme-btn" type="button" aria-label="Switch theme"></button>
+        <div class="header-actions">
+          <button id="build-btn" class="theme-btn build-btn" type="button" aria-label="Build a fresh briefing now" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4L21 8"/><path d="M21 3v5h-5"/></svg>
+          </button>
+          <button id="theme-btn" class="theme-btn" type="button" aria-label="Switch theme"></button>
+        </div>
       </div>
     </header>
 
@@ -59,6 +64,8 @@
       <span>A new version is available.</span>
       <button id="update-btn" type="button">Reload</button>
     </div>
+
+    <div id="toast" class="update-banner" role="status" hidden></div>
 
     <nav class="bottom-nav" id="nav" aria-label="Sections">
       <button class="nav-btn active" data-tab="local" aria-current="page">

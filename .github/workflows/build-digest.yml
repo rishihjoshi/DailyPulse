@@ -2,13 +2,21 @@ name: Build daily digest
 
 on:
   schedule:
-    # 11:00 and 23:00 UTC ≈ 6am / 6pm America/Chicago (CDT). Adjust ±1h over DST if you care.
-    - cron: '0 11,23 * * *'
+    # 5:30 AM America/Chicago across Daylight Saving Time transitions:
+    # - 10:30 UTC = 5:30 AM CDT (e.g. Apr 2027) and 4:30 AM CST (skipped by DST gate)
+    # - 11:30 UTC = 5:30 AM CST (e.g. Dec 2026) and 6:30 AM CDT (skipped if 10:30 UTC already ran)
+    - cron: '30 10,11 * * *'
   workflow_dispatch: {}
 
 permissions:
   contents: write
   issues: write
+
+# GitHub often delays scheduled runs by hours, so the 10:30 and 11:30 slots can overlap.
+# Queue instead of running in parallel: the second run's gate then sees the first's digest.
+concurrency:
+  group: build-digest
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -22,12 +30,27 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm install
+      - name: Check 5:30 AM Central DST schedule gate
+        id: gate
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          last=$(gh api "repos/$REPO/contents/digest.json?ref=data" -H "Accept: application/vnd.github.raw" 2>/dev/null \
+            | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{console.log(JSON.parse(s).generatedAt||'')}catch{}})" || true)
+          should_run=$(node scripts/schedule-gate.mjs "$last")
+          echo "run=$should_run" >> "$GITHUB_OUTPUT"
+      - if: github.event_name != 'schedule' || steps.gate.outputs.run == 'true'
+        run: npm install
       - name: Build digest
+        if: github.event_name != 'schedule' || steps.gate.outputs.run == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: node scripts/build-digest.mjs
       - name: Publish digest to the data branch (Vercel ignores it, so no redeploy)
+        if: github.event_name != 'schedule' || steps.gate.outputs.run == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}

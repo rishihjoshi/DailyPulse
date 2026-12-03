@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { resolvePicks, splitOutlet, cleanHeadline, JUNK_TITLE, datedWithin,
          coherent, contentTokens, withDeadline, outletFor, srcRank,
          collapseSyndications, dedupeAcross, isRelevantToPool, isMarketClosed,
-         validateDigest } from './build-digest.mjs';
+         validateDigest, summarizeRecentHeadlines, applyBriefsToSelections } from './build-digest.mjs';
 
 // Realistic enough to satisfy the coherence guard: these tests are about index mapping,
 // source ordering and headline fallback, not about prose/item agreement.
@@ -408,4 +408,65 @@ test('isMarketClosed detects weekends in New York and validateDigest tolerates n
       ai: [],
     },
   }));
+});
+
+test('isMarketClosed: the 5:30 AM Central build is pre-open; NYSE holidays are closed', () => {
+  assert.equal(isMarketClosed(Date.parse('2026-12-03T11:30:00Z')), true, '6:30 AM ET Thu, pre-open');
+  assert.equal(isMarketClosed(Date.parse('2026-12-03T14:30:00Z')), false, '9:30 AM ET Thu, open bell');
+  assert.equal(isMarketClosed(Date.parse('2026-12-03T21:00:00Z')), true, '4:00 PM ET Thu, closed');
+  assert.equal(isMarketClosed(Date.parse('2026-11-26T16:00:00Z')), true, 'Thanksgiving 2026');
+  assert.equal(isMarketClosed(Date.parse('2027-03-26T16:00:00Z')), true, 'Good Friday 2027');
+  assert.equal(isMarketClosed(Date.parse('2027-07-06T15:00:00Z')), false, 'day after observed July 4th');
+});
+
+test('srcRank treats primary .gov publishers and mainstream free outlets as tier 0', () => {
+  for (const s of ['Federal Register', 'USCIS', 'State Dept', 'NBC News', 'USA Today']) assert.equal(srcRank(s), 0, s);
+  assert.equal(srcRank('Google News'), 3);
+});
+
+test('summarizeRecentHeadlines lists the original feed titles, not our rewritten headlines', () => {
+  const prev = {
+    generatedAt: '2026-12-03T12:59:53.148Z',
+    tabs: {
+      local: { items: [], stlouis: [] }, world: { items: [] }, finance: { items: [] },
+      india: { items: [], immigration: [
+        { title: 'DOL proposes PERM overhaul', feedTitle: 'Modernizing the Labor Market Test and Improving Protections' },
+        { title: 'Legacy item without feedTitle' },
+      ] },
+    },
+    micro: { ai: [] },
+  };
+  const out = summarizeRecentHeadlines(prev);
+  assert.ok(out.includes('immigration: Modernizing the Labor Market Test'), out);
+  assert.ok(!out.includes('DOL proposes PERM overhaul'), 'rewritten headline leaked into novelty context');
+  assert.ok(out.includes('Legacy item without feedTitle'), 'older digests fall back to title');
+  assert.equal(summarizeRecentHeadlines(null), '');
+});
+
+test('applyBriefsToSelections keeps the briefing when one summary batch fails', async () => {
+  const mk = (t) => ({ title: t, source: 'AP News', link: `https://apnews.com/${encodeURIComponent(t)}`, snippet: '' });
+  const pool = [mk('Senate passes sweeping energy permitting reform bill'), mk('Federal Reserve holds interest rates steady again'),
+                mk('Wildfire forces evacuations across southern California towns'), mk('Supreme Court hears Cook County gun ordinance case')];
+  const items = resolvePicks(pool, [{ id: 'L0' }, { id: 'L1' }, { id: 'L2' }, { id: 'L3' }], 4, { prefix: 'L' });
+  let call = 0;
+  const client = { messages: { create: async () => {
+    if (call++ === 0) throw new Error('529 overloaded');             // batch 1 dies
+    return { content: [{ type: 'tool_use', name: 'write_briefs', input: { briefs: [
+      { id: 'L2', headline: 'Wildfire forces California town evacuations', summary: 'A wildfire forced evacuations across southern California towns.' },
+      { id: 'L3', headline: 'Supreme Court hears Cook County gun case', summary: 'The Supreme Court heard the Cook County gun ordinance case.' },
+    ] } }] };
+  } } };
+  const warn = console.warn; console.warn = () => {};
+  try { await applyBriefsToSelections(client, [{ sec: 'local', items, pool }], [], false); }
+  finally { console.warn = warn; }
+  assert.equal(items[0].summary, 'Summary unavailable for this update.', 'failed batch falls back');
+  assert.equal(items[0].title, pool[0].title, 'failed batch keeps the feed title');
+  assert.ok(items[2].summary.startsWith('A wildfire'), 'surviving batch still applied');
+  assert.equal(items[3].title, 'Supreme Court hears Cook County gun case');
+});
+
+test('a Google item without an " - Outlet" suffix is labelled Google News, never the search query', () => {
+  assert.deepEqual(splitOutlet('Headline with no outlet suffix', 'Google News'),
+    { title: 'Headline with no outlet suffix', source: 'Google News' });
+  assert.equal(srcRank('Google News'), 3, 'and it ranks as low-trust so real outlets win');
 });

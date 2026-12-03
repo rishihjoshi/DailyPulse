@@ -1,7 +1,7 @@
 // DailyPulse — reads the pre-built digest.json and renders 5 tabs.
 // No API key, no AI, no network beyond fetching its own digest (built by the Action).
 
-const APP_VERSION = '25'; // keep in sync with CACHE_NAME in sw.js (dailypulse-v25)
+const APP_VERSION = '26'; // keep in sync with CACHE_NAME in sw.js (dailypulse-v26)
 
 const TITLES = {
   local: 'USA',
@@ -14,7 +14,7 @@ const TITLES = {
 const TABS = Object.keys(TITLES);
 
 const REPO = 'rishihjoshi/DailyPulse';
-const LS = { seen: 'dp:seenLinks', theme: 'dp:theme', token: 'dp:ghToken' };
+const LS = { seen: 'dp:seenLinks', theme: 'dp:theme' };
 
 // Every tab leads with an image hero (photo, animated GIF, or animated SVG); same
 // double-rule divider underneath. `mod` adds a crop variant (e.g. 'anchor-top').
@@ -201,14 +201,14 @@ function loadHistory() {
 }
 
 // ── Manual build ──────────────────────────────────────────────────────────────
-// Fires the same workflow the cron runs (a workflow_dispatch skips the 5:30 gate).
-// GitHub requires a token for that and the app has no backend, so you paste a
-// fine-grained PAT once (this repo only, Actions: read & write); it stays in this
-// browser's localStorage and is only ever sent to api.github.com.
+// The app has no backend and holds no GitHub credentials, so ↻ opens the workflow on
+// GitHub, where you tap "Run workflow" (a workflow_dispatch skips the 5:30 gate).
+// Meanwhile the app watches the data branch and switches to the new briefing.
 const ACTIONS_URL = `https://github.com/${REPO}/actions/workflows/build-digest.yml`;
-const DISPATCH_API = `https://api.github.com/repos/${REPO}/actions/workflows/build-digest.yml/dispatches`;
-// Contents API rather than raw.githubusercontent: raw is CDN-cached for 5 minutes.
-const DIGEST_API = `https://api.github.com/repos/${REPO}/contents/digest.json?ref=data`;
+// Newest commit touching digest.json on `data`. Public and keyless, but limited to
+// 60 requests/hour per IP: polling every 20s for 8 minutes is 24. The digest is then
+// fetched at that sha, which raw.githubusercontent doesn't serve from its 5-min cache.
+const LATEST_API = `https://api.github.com/repos/${REPO}/commits?sha=data&path=digest.json&per_page=1`;
 let building = false;
 
 // A different generatedAt string = a new run. Comparing strings, not times, means
@@ -232,55 +232,46 @@ function setBuilding(on) {
   const b = document.getElementById('build-btn');
   if (!b) return;
   b.disabled = on;
-  b.setAttribute('aria-label', on ? 'Building a fresh briefing…' : 'Build a fresh briefing now');
+  b.setAttribute('aria-label', on ? 'Waiting for the new briefing…' : 'Run a fresh build on GitHub');
+}
+
+async function latestSha() {
+  const r = await fetch(LATEST_API, { headers: { Accept: 'application/vnd.github+json' }, cache: 'no-store' });
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  const [c] = await r.json();
+  return c && c.sha;
 }
 
 async function runBuild() {
   if (building) return;
-  let token = '';
-  try { token = localStorage.getItem(LS.token) || ''; } catch { /* private mode */ }
-  if (!token) {
-    token = (prompt('Paste a GitHub fine-grained token for this repo (Actions: read & write). It is stored only on this device.') || '').trim();
-    if (!token) return;
-  }
-  const auth = { Authorization: `Bearer ${token}` };
-  const prev = live && live.generatedAt;
+  // Open GitHub synchronously inside the tap, or popup blockers swallow it.
+  window.open(ACTIONS_URL, '_blank', 'noopener');
   setBuilding(true);
-  toast('Starting the build…', true);
+  toast('On GitHub, tap "Run workflow". This app switches to the new briefing when it lands.', true);
+  const prev = live && live.generatedAt;
   try {
-    const res = await fetch(DISPATCH_API, {
-      method: 'POST',
-      headers: { ...auth, Accept: 'application/vnd.github+json' },
-      body: JSON.stringify({ ref: 'main' }),
-    });
-    if ([401, 403, 404].includes(res.status)) {
-      try { localStorage.removeItem(LS.token); } catch {}
-      throw new Error(`GitHub rejected the token (HTTP ${res.status}). Tap again to enter a new one.`);
-    }
-    if (!res.ok) throw new Error(`Couldn't start the build (HTTP ${res.status}).`);
-    try { localStorage.setItem(LS.token, token); } catch {}
-    toast('Building a fresh briefing — usually about a minute. Keep reading.', true);
-    // Poll until a different digest is published. Compares generatedAt strings, so
-    // the device clock doesn't matter. ponytail: fixed 8-min cap; the job's own
-    // timeout is 15 min, check GitHub if a run is that slow.
-    for (let i = 0; i < 32; i++) {
-      await new Promise(r => setTimeout(r, 15000));
+    let start = null;
+    try { start = await latestSha(); } catch { /* compare by generatedAt alone */ }
+    // ponytail: fixed 8-min cap; a run that never starts just times out quietly.
+    for (let i = 0; i < 24; i++) {
+      await new Promise(r => setTimeout(r, 20000));
       try {
-        const r = await fetch(DIGEST_API, { headers: { ...auth, Accept: 'application/vnd.github.raw' }, cache: 'no-store' });
-        if (!r.ok) continue;
-        const d = await r.json();
-        if (isNewDigest(d, prev)) {
-          historyRuns = null;          // the archive gained a run; History refetches it
-          viewingSha = null;           // leave any archived run: the point was the new one
-          setLive(d);
-          setBuilding(false);
-          show('local', true);
-          toast(`New briefing published — ${fmtRun(d.generatedAt)}.`);
-          return;
-        }
-      } catch { /* transient; keep polling */ }
+        const sha = await latestSha();
+        if (!isSha(sha) || sha === start) continue;
+        const res = await fetch(digestAtSha(sha), { cache: 'no-store' });
+        if (!res.ok) continue;
+        const d = await res.json();
+        if (!isNewDigest(d, prev)) continue;
+        historyRuns = null;          // the archive gained a run; History refetches it
+        viewingSha = null;           // leave any archived run: the point was the new one
+        setLive(d);
+        setBuilding(false);
+        show('local', true);
+        toast(`New briefing published — ${fmtRun(d.generatedAt)}.`);
+        return;
+      } catch { /* transient or rate-limited; keep polling */ }
     }
-    throw new Error(`No new briefing after 8 minutes — check the run at ${ACTIONS_URL}`);
+    throw new Error('No new briefing yet. Reload once the GitHub run finishes.');
   } catch (err) {
     setBuilding(false);
     toast(err.message);
@@ -674,6 +665,8 @@ function init() {
   if (v) v.textContent = 'v' + APP_VERSION;
   initTheme();
   registerSW();
+  // A token pasted for the old in-app "Build now" (v25) is no longer used; drop it.
+  try { localStorage.removeItem('dp:ghToken'); } catch { /* private mode */ }
   document.getElementById('build-btn').addEventListener('click', runBuild);
   document.getElementById('nav').addEventListener('click', e => {
     const btn = e.target.closest('.nav-btn');

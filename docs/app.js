@@ -1,7 +1,7 @@
 // DailyPulse — reads the pre-built digest.json and renders 5 tabs.
 // No API key, no AI, no network beyond fetching its own digest (built by the Action).
 
-const APP_VERSION = '24'; // keep in sync with CACHE_NAME in sw.js (dailypulse-v24)
+const APP_VERSION = '25'; // keep in sync with CACHE_NAME in sw.js (dailypulse-v25)
 
 const TITLES = {
   local: 'USA',
@@ -14,7 +14,7 @@ const TITLES = {
 const TABS = Object.keys(TITLES);
 
 const REPO = 'rishihjoshi/DailyPulse';
-const LS = { seen: 'dp:seenLinks', theme: 'dp:theme' };
+const LS = { seen: 'dp:seenLinks', theme: 'dp:theme', token: 'dp:ghToken' };
 
 // Every tab leads with an image hero (photo, animated GIF, or animated SVG); same
 // double-rule divider underneath. `mod` adds a crop variant (e.g. 'anchor-top').
@@ -104,6 +104,14 @@ function renderAlerts(alerts) {
 }
 
 function renderWeather(w, place) {
+  if (!w) {
+    return `<div class="weather">
+      <div class="emoji" aria-hidden="true">🌡️</div>
+      <div>
+        <div class="meta">Weather temporarily unavailable · ${esc(place || 'St. Charles, MO')}</div>
+      </div>
+    </div>`;
+  }
   const now = (w.now ?? null) !== null
     ? `<div class="meta now">Now ${esc(w.now)}°F · ${esc(w.nowLabel || w.label)}</div>` : '';
   return `<div class="weather">
@@ -129,9 +137,11 @@ function renderWatch(watch) {
 const fmtNum = n => Number(n).toLocaleString('en-US', { maximumFractionDigits: 2 });
 
 // Compact index grid at the top of Finance. Up/down shown by sign + colour (not colour alone).
-function renderMarkets(quotes) {
+function renderMarkets(quotes, closed = false) {
   if (!quotes || !quotes.length) return '';
-  return `<div class="markets">` + quotes.map(q => {
+  const closedBanner = closed
+    ? '<div class="meta">Markets closed — showing latest session close</div>' : '';
+  return closedBanner + `<div class="markets">` + quotes.map(q => {
     const up = Number(q.changePct) >= 0;
     const pct = `${up ? '+' : ''}${Number(q.changePct).toFixed(2)}%`;
     return `<div class="quote ${up ? 'up' : 'down'}">
@@ -188,6 +198,93 @@ function loadHistory() {
     return historyRuns;
   })().finally(() => { historyInFlight = null; });
   return historyInFlight;
+}
+
+// ── Manual build ──────────────────────────────────────────────────────────────
+// Fires the same workflow the cron runs (a workflow_dispatch skips the 5:30 gate).
+// GitHub requires a token for that and the app has no backend, so you paste a
+// fine-grained PAT once (this repo only, Actions: read & write); it stays in this
+// browser's localStorage and is only ever sent to api.github.com.
+const ACTIONS_URL = `https://github.com/${REPO}/actions/workflows/build-digest.yml`;
+const DISPATCH_API = `https://api.github.com/repos/${REPO}/actions/workflows/build-digest.yml/dispatches`;
+// Contents API rather than raw.githubusercontent: raw is CDN-cached for 5 minutes.
+const DIGEST_API = `https://api.github.com/repos/${REPO}/contents/digest.json?ref=data`;
+let building = false;
+
+// A different generatedAt string = a new run. Comparing strings, not times, means
+// the device clock doesn't matter.
+export const isNewDigest = (d, prevIso) => Boolean(d && d.generatedAt && d.generatedAt !== prevIso);
+
+// Progress messages stay up (the build outlives any tab switch); final ones fade.
+let toastTimer;
+function toast(msg, sticky = false) {
+  const t = document.getElementById('toast');
+  if (!t) return;
+  clearTimeout(toastTimer);
+  t.textContent = msg;
+  t.hidden = false;
+  if (!sticky) toastTimer = setTimeout(() => { t.hidden = true; }, 6000);
+}
+
+// The header button: spins and disables while a build runs.
+function setBuilding(on) {
+  building = on;
+  const b = document.getElementById('build-btn');
+  if (!b) return;
+  b.disabled = on;
+  b.setAttribute('aria-label', on ? 'Building a fresh briefing…' : 'Build a fresh briefing now');
+}
+
+async function runBuild() {
+  if (building) return;
+  let token = '';
+  try { token = localStorage.getItem(LS.token) || ''; } catch { /* private mode */ }
+  if (!token) {
+    token = (prompt('Paste a GitHub fine-grained token for this repo (Actions: read & write). It is stored only on this device.') || '').trim();
+    if (!token) return;
+  }
+  const auth = { Authorization: `Bearer ${token}` };
+  const prev = live && live.generatedAt;
+  setBuilding(true);
+  toast('Starting the build…', true);
+  try {
+    const res = await fetch(DISPATCH_API, {
+      method: 'POST',
+      headers: { ...auth, Accept: 'application/vnd.github+json' },
+      body: JSON.stringify({ ref: 'main' }),
+    });
+    if ([401, 403, 404].includes(res.status)) {
+      try { localStorage.removeItem(LS.token); } catch {}
+      throw new Error(`GitHub rejected the token (HTTP ${res.status}). Tap again to enter a new one.`);
+    }
+    if (!res.ok) throw new Error(`Couldn't start the build (HTTP ${res.status}).`);
+    try { localStorage.setItem(LS.token, token); } catch {}
+    toast('Building a fresh briefing — usually about a minute. Keep reading.', true);
+    // Poll until a different digest is published. Compares generatedAt strings, so
+    // the device clock doesn't matter. ponytail: fixed 8-min cap; the job's own
+    // timeout is 15 min, check GitHub if a run is that slow.
+    for (let i = 0; i < 32; i++) {
+      await new Promise(r => setTimeout(r, 15000));
+      try {
+        const r = await fetch(DIGEST_API, { headers: { ...auth, Accept: 'application/vnd.github.raw' }, cache: 'no-store' });
+        if (!r.ok) continue;
+        const d = await r.json();
+        if (isNewDigest(d, prev)) {
+          historyRuns = null;          // the archive gained a run; History refetches it
+          viewingSha = null;           // leave any archived run: the point was the new one
+          setLive(d);
+          setBuilding(false);
+          show('local', true);
+          toast(`New briefing published — ${fmtRun(d.generatedAt)}.`);
+          return;
+        }
+      } catch { /* transient; keep polling */ }
+    }
+    throw new Error(`No new briefing after 8 minutes — check the run at ${ACTIONS_URL}`);
+  } catch (err) {
+    setBuilding(false);
+    toast(err.message);
+  }
 }
 
 function renderHistory() {
@@ -332,7 +429,7 @@ function renderTab(tab) {
   if (tab === 'finance') {
     const note = t.finance && t.finance.note;
     return archiveBanner() + tabHero('./finance-banner.svg', 'Market Pulse — finance')
-      + renderMarkets(t.finance && t.finance.quotes)
+      + renderMarkets(t.finance && t.finance.quotes, Boolean(t.finance && t.finance.quotesClosed))
       + (note ? `<div class="markets-note">${esc(note)}</div>` : '')
       + rankedBlock(t.finance && t.finance.items);
   }
@@ -388,6 +485,8 @@ function show(tab, focus = false) {
     else b.removeAttribute('aria-current');
   });
   paintBadges();
+  const bb = document.getElementById('build-btn');
+  if (bb) bb.hidden = tab !== 'history';     // "Build now" lives on the History tab only
   writeHash(tab, viewingSha);
   if (focus) main.focus();  // move SR focus to the new panel on user tab change
   // The History tab fetches its list lazily, then re-renders in place.
@@ -409,13 +508,13 @@ function fmtUpdated(iso) {
   } catch { return ''; }
 }
 
-// Briefing is built ~2x/day; if it's clearly older than a day the scheduled build
-// has likely been failing, so flag it rather than showing stale news as current.
+// Briefing is built once a day, but GitHub's cron often runs hours late (gaps of ~29h
+// have been seen); past 30h the scheduled build has likely failed, so flag it.
 function freshness(iso, now = Date.now()) {
   const t = new Date(iso).getTime();
   if (Number.isNaN(t)) return { label: '', stale: false };
   const label = fmtUpdated(iso);
-  const stale = now - t > 24 * 3.6e6;
+  const stale = now - t > 30 * 3.6e6;
   return { label: stale ? `⚠ ${label} · may be stale` : label, stale };
 }
 
@@ -431,6 +530,20 @@ const SKELETON =
 // cross-origin from GitHub raw; the service worker caches it network-first for offline.
 const DIGEST_URL = 'https://raw.githubusercontent.com/rishihjoshi/DailyPulse/refs/heads/data/digest.json';
 
+// Shared by the normal load and the manual build. While an archived run is open it
+// only swaps `live`, so "Back to latest" picks up the new briefing.
+function setLive(d) {
+  live = d;
+  loadedAt = Date.now();
+  const f = freshness(d.generatedAt);
+  const u = document.getElementById('updated');
+  u.textContent = f.label;
+  u.classList.toggle('stale', f.stale);
+  if (viewingSha) return;
+  digest = d;
+  computeNew(digest);
+}
+
 async function loadDigest() {
   const main = document.getElementById('main');
   main.setAttribute('aria-busy', 'true');
@@ -438,14 +551,7 @@ async function loadDigest() {
   try {
     const res = await fetch(DIGEST_URL, { cache: 'no-cache' });
     if (!res.ok) throw new Error(res.status);
-    live = await res.json();
-    loadedAt = Date.now();
-    digest = live;
-    computeNew(digest);
-    const f = freshness(digest.generatedAt);
-    const u = document.getElementById('updated');
-    u.textContent = f.label;
-    u.classList.toggle('stale', f.stale);
+    setLive(await res.json());
     main.removeAttribute('aria-busy');
     // Deep link wins over the default tab; an archived sha loads that run.
     const route = parseHash(hashNow());
@@ -568,6 +674,7 @@ function init() {
   if (v) v.textContent = 'v' + APP_VERSION;
   initTheme();
   registerSW();
+  document.getElementById('build-btn').addEventListener('click', runBuild);
   document.getElementById('nav').addEventListener('click', e => {
     const btn = e.target.closest('.nav-btn');
     if (btn && digest) show(btn.dataset.tab, true);

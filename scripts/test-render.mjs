@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { renderWeather, renderAlerts, renderWatch, rankedBlock, freshness,
          newsItem, topStory, parseHash, diffNew, nextTheme, fmtRun, TABS, isSha,
-         shouldRefresh } from '../docs/app.js';
+         shouldRefresh, isNewDigest } from '../docs/app.js';
 
 test('renderWeather shows °F, °C, sunrise, sunset, and wind', () => {
   const html = renderWeather({
@@ -217,4 +217,20 @@ test('renderWeather hides decorative glyphs from the accessibility tree', () => 
   for (const v of ['7:17 AM', '6:12 PM', '4 mph', 'St. Charles, MO']) {
     assert.ok(html.includes(v), `${v} must remain readable`);
   }
+});
+
+test('renderWeather handles null weather gracefully without throwing', () => {
+  const html = renderWeather(null, 'St. Charles, MO');
+  assert.ok(html.includes('Weather temporarily unavailable'));
+  assert.ok(html.includes('St. Charles, MO'));
+  assert.ok(!html.includes('undefined'));
+});
+
+test('isNewDigest fires only for a different, present generatedAt', () => {
+  const prev = '2026-12-03T12:59:53.148Z';
+  assert.equal(isNewDigest({ generatedAt: '2026-12-03T18:02:11.000Z' }, prev), true);
+  assert.equal(isNewDigest({ generatedAt: prev }, prev), false);   // same run still cached
+  assert.equal(isNewDigest({}, prev), false);
+  assert.equal(isNewDigest(null, prev), false);
+  assert.equal(isNewDigest({ generatedAt: prev }, undefined), true); // nothing loaded before
 });

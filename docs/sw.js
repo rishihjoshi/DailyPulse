@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dailypulse-v24'; // bump on any static asset change (keep in sync with APP_VERSION in app.js)
+const CACHE_NAME = 'dailypulse-v25'; // bump on any static asset change (keep in sync with APP_VERSION in app.js)
 const STATIC_ASSETS = [
   './index.html',
   './app.js',
@@ -36,6 +36,8 @@ self.addEventListener('message', e => {
 
 self.addEventListener('fetch', e => {
   const { request } = e;
+  // The "Build now" POST to the GitHub API: let it straight through (Cache.put rejects non-GET).
+  if (request.method !== 'GET') return;
   const url = new URL(request.url);
 
   // The digest + any cross-origin asset: network-first so a fresh briefing wins,

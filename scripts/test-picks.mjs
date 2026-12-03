@@ -3,7 +3,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { resolvePicks, splitOutlet, cleanHeadline, JUNK_TITLE, datedWithin,
-         coherent, contentTokens, withDeadline, outletFor } from './build-digest.mjs';
+         coherent, contentTokens, withDeadline, outletFor, srcRank,
+         collapseSyndications, dedupeAcross, isRelevantToPool, isMarketClosed,
+         validateDigest } from './build-digest.mjs';
 
 // Realistic enough to satisfy the coherence guard: these tests are about index mapping,
 // source ordering and headline fallback, not about prose/item agreement.
@@ -286,4 +288,124 @@ test('outletFor names the publisher from the article host, not the feed title', 
   assert.equal(outletFor('not-a-url', 'Fallback Feed'), 'Fallback Feed');
   assert.equal(outletFor('', ''), 'Source');
   assert.equal(outletFor(undefined, undefined), 'Source');
+});
+
+test('srcRank orders free > unknown > paid > low-trust content mills', () => {
+  assert.equal(srcRank('AP News'), 0);
+  assert.equal(srcRank('KSDK'), 0);
+  assert.equal(srcRank('Some Regional Outlet'), 1);
+  assert.equal(srcRank('The Wall Street Journal'), 2);
+  assert.equal(srcRank('The Motley Fool'), 3);
+  assert.equal(srcRank('Crypto Briefing'), 3);
+  assert.equal(srcRank('Nacionale'), 3);
+  assert.ok(srcRank('The Wall Street Journal') < srcRank('The Motley Fool'));
+});
+
+test('collapseSyndications merges identical wire reprints while keeping distinct developments', () => {
+  const items = [
+    { title: "Anthropic vs. SpaceX: Here's the Better IPO Stock to Buy Right Now", source: 'The Motley Fool', link: 'https://mf/1', snippet: 'short' },
+    { title: "Anthropic vs. SpaceX: Here's the Better IPO Stock to Buy Right Now", source: 'Yahoo Finance', link: 'https://yf/1', snippet: 'longer detailed snippet' },
+    { title: 'Nvidia CEO Jensen Huang resigns amid board investigation', source: 'Reuters', link: 'https://r/1', snippet: 'resigned' },
+    { title: 'Nvidia board reinstates Jensen Huang as CEO after review', source: 'Reuters', link: 'https://r/2', snippet: 'reinstated' },
+  ];
+  const out = collapseSyndications(items);
+  assert.equal(out.length, 3, 'syndication collapses, distinct developments remain separate');
+  assert.equal(out[0].source, 'Yahoo Finance', 'higher-trust source wins primary slot');
+  assert.equal(out[0].altSources?.[0]?.source, 'The Motley Fool');
+});
+
+test('coherent handles H-1B normalization, stemming, and vague-title snippet fallback without loosening desync checks', () => {
+  assert.equal(
+    coherent(
+      'Democratic control of Congress could reshape H-1B visa policy. Democrats gained leverage in the midterms to challenge Trump visa rules.',
+      { title: 'Can Democrats reverse Trump\'s H-1B policies? What US midterms mean' },
+    ),
+    true,
+  );
+  assert.equal(
+    coherent(
+      'She gave a valedictorian speech in spring; ICE now detains her for deportation.',
+      {
+        title: 'She gave a valedictorian speech in the spring. Now, she could be deported.',
+        snippet: 'University of Maryland valedictorian detained by ICE.',
+      },
+    ),
+    true,
+  );
+  // Same-topic off-by-one desync still fails when title is substantive (>= 4 tokens).
+  assert.equal(
+    coherent(
+      'Nvidia stock plunges 4% as CEO investigation triggers market selloff',
+      {
+        title: 'Ecopetrol Is Selling $2 Billion in Bonds in Global Markets',
+        snippet: 'Nvidia fell while Ecopetrol priced bonds.',
+      },
+    ),
+    false,
+  );
+});
+
+test('resolvePicks supports prefixed IDs and dedupeAcross removes cross-tab semantic duplicates', () => {
+  const localPool = [
+    { title: 'Jensen Huang reinstated as Nvidia CEO after Trump intervenes', link: 'https://pbs/1', source: 'PBS NewsHour' },
+    { title: 'Energy developers and lawmakers find permitting common ground', link: 'https://ap/1', source: 'AP News' },
+    { title: 'Supreme Court divided on assault-style rifle bans', link: 'https://bbc/1', source: 'BBC' },
+  ];
+  const worldPool = [
+    { title: 'Nvidia CEO Jensen Huang reinstated after Trump intervention', link: 'https://g/1', source: 'The Guardian' },
+  ];
+  const tabs = {
+    world: { items: resolvePicks(worldPool, [{ id: 'W0', sources: ['W0'], summary: 'Nvidia reinstated Huang.' }], 1, { prefix: 'W' }) },
+    india: { items: [], immigration: [] },
+    finance: { items: [] },
+    local: {
+      items: resolvePicks(localPool, [
+        { id: 'L0', sources: ['L0'], summary: 'Jensen Huang reinstated at Nvidia.' },
+        { id: 'L1', sources: ['L1'], summary: 'Permitting common ground found.' },
+      ], 2, { prefix: 'L' }),
+      stlouis: [],
+    },
+  };
+  const micro = { ai: [] };
+  dedupeAcross(tabs, micro, { world: 1, local: 1 });
+  assert.equal(tabs.world.items.length, 1);
+  assert.equal(tabs.local.items.length, 1);
+  assert.equal(tabs.local.items[0].link, 'https://ap/1', 'semantic duplicate in lower-priority tab replaced by backup');
+});
+
+test('isRelevantToPool filters unrelated Federal Register notices from immigration', () => {
+  assert.equal(isRelevantToPool('immigration', {
+    title: 'Agency Information Collection Activities; Workforce Innovation and Opportunity Act Report',
+    link: 'https://www.federalregister.gov/documents/2026/11/28/x',
+    snippet: 'Quarterly narrative report',
+  }), false);
+  assert.equal(isRelevantToPool('immigration', {
+    title: 'Modernizing the Labor Market Test in the PERM Immigrant Visa Program',
+    link: 'https://www.federalregister.gov/documents/2026/11/17/y',
+    snippet: 'DOL proposes changes to PERM labor certification',
+  }), true);
+});
+
+test('isMarketClosed detects weekends in New York and validateDigest tolerates null weather', () => {
+  assert.equal(isMarketClosed(Date.parse('2026-11-29T18:00:00Z')), true, 'Sunday');
+  assert.equal(isMarketClosed(Date.parse('2026-12-03T16:00:00Z')), false, 'Thursday');
+  assert.doesNotThrow(() => validateDigest({
+    generatedAt: '2026-12-03T11:30:00Z',
+    weather: null,
+    tabs: {
+      local: { items: [], stlouis: [] },
+      world: { items: [] },
+      india: { items: [], immigration: [] },
+      finance: { items: [], quotes: [] },
+    },
+    micro: {
+      theme: 'focus',
+      cards: [
+        { title: '1', insight: 'i', takeaway: 't' },
+        { title: '2', insight: 'i', takeaway: 't' },
+        { title: '3', insight: 'i', takeaway: 't' },
+      ],
+      ai: [],
+    },
+  }));
 });

@@ -45,7 +45,7 @@ header flags the briefing as **stale** once it is over 30 hours old. A failed bu
 
 ```
 Scheduled Action (5:30 AM CT gate) ─┐
-↻ Build now (workflow_dispatch) ────┴→ build digest → PUT to `data` branch (Vercel ignores it)
+↻ → GitHub "Run workflow" ──────────┴→ build digest → PUT to `data` branch (Vercel ignores it)
                                                               ↓
 Deployed app (on main) → fetch raw.githubusercontent.com/.../data/digest.json
 ```
@@ -63,11 +63,14 @@ a late run correct (one briefing a day), not early; use **↻ Build now** when y
 
 ### Build now (manual run from the app)
 
-On the **History** tab, the ↻ button in the header triggers the same workflow (`workflow_dispatch`,
-which skips the 5:30 gate). The first tap asks for a GitHub **fine-grained token** scoped to this repo
-only with **Actions: read & write**; it is stored in that browser's `localStorage` and only sent to
-`api.github.com`. The icon spins while the build runs (~1 minute); when the new briefing lands the
-app jumps to the USA tab and shows a toast. A rejected token is forgotten, so the next tap asks again.
+On the **History** tab, the ↻ button in the header opens the **Build daily digest** workflow on
+GitHub; tap **Run workflow** there (a `workflow_dispatch`, which skips the 5:30 gate). The app holds
+no GitHub token: starting a workflow needs one, and a static PWA has nowhere safe to keep it.
+
+While the icon spins, the app polls GitHub's public commits API for a new commit to `digest.json` on
+the `data` branch (every 20s for up to 8 minutes, well inside the 60 requests/hour keyless limit),
+then loads the digest at that commit, which bypasses raw.githubusercontent's 5-minute cache. When it
+lands (~1 minute after the run starts) the app jumps to the USA tab and shows a toast.
 
 ## Deploy (Vercel)
 
@@ -81,8 +84,6 @@ also works as an alternative static host.)
 2. **Settings → Secrets and variables → Actions** → add `ANTHROPIC_API_KEY`. (Weather and market quotes are keyless.)
 3. Connect the repo to **Vercel** (or enable **Pages** from `/docs`).
 4. **Actions** tab → run **Build daily digest** once via *Run workflow* to create the `data` branch and real data.
-5. Optional, for **↻ Build now**: create a fine-grained token (this repo only, *Actions: read & write*)
-   and paste it the first time you tap the button.
 
 ## Local development
 

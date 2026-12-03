@@ -106,7 +106,9 @@ const FREE_SRC = ['ap', 'associated press', 'reuters', 'bbc', 'npr', 'pbs', 'gua
   'times of india', 'economic times', 'indian express', 'al-monitor', 'marketwatch', 'the conversation',
   'propublica', '.gov', 'kmov', 'ksdk', 'fox 2', 'stlpr', 'st. louis public radio', 'stltoday',
   'st. louis american', 'ars technica', 'mit technology review', 'livemint', 'business standard',
-  'theprint', 'openai', 'hugging face', 'scotusblog', 'yahoo finance'];
+  'theprint', 'openai', 'hugging face', 'scotusblog', 'yahoo finance',
+  // Primary sources named by OUTLET_BY_HOST (no ".gov" in the label) and common free outlets.
+  'federal register', 'uscis', 'state dept', 'nbc news', 'usa today', 'hindustan times', 'india today'];
 const PAID_SRC = ['new york times', 'nytimes', 'wall street journal', 'wsj', 'financial times', ' ft ', 'bloomberg',
   'washington post', 'the economist', 'the atlantic', 'foreign policy', 'barron', 'business insider',
   'the information', 'seeking alpha'];
@@ -345,7 +347,8 @@ async function fetchPool(poolName, urls, maxAgeDays = NEWS_MAX_AGE_DAYS) {
         .map(it => {
           const link = String(it.link).trim();
           const { title, source } = isGoogle
-            ? splitOutlet(it.title, feedName)             // opaque redirect URL; use the suffix
+            ? splitOutlet(it.title, 'Google News')        // opaque redirect URL; use the suffix
+                                                          // (the feed title is the raw search query)
             : { title: String(it.title).trim(), source: outletFor(link, feedName) };
           return {
             title, source, link,
@@ -458,12 +461,29 @@ const MARKET_SYMBOLS = [
 ];
 const NAME_BY = Object.fromEntries(MARKET_SYMBOLS);
 
+// ponytail: hardcoded NYSE full-day holidays; extend the list each December (or swap
+// for a calendar API if it keeps getting forgotten). Early-close days count as open.
+const NYSE_HOLIDAYS = new Set([
+  '2026-01-01', '2026-01-19', '2026-02-16', '2026-04-03', '2026-05-25', '2026-06-19',
+  '2026-07-03', '2026-09-07', '2026-11-26', '2026-12-25',
+  '2027-01-01', '2027-01-18', '2027-02-15', '2027-03-26', '2027-05-31', '2027-06-18',
+  '2027-07-05', '2027-09-06', '2027-11-25', '2027-12-24',
+]);
+
 /**
- * Determine whether US equity markets are closed for the weekend in New York time.
+ * True when US equities are not trading right now (New York time): weekends, NYSE
+ * holidays, and outside 9:30-16:00. The 5:30 AM Central build is always pre-open, so
+ * its quotes are the previous session's close and must not be narrated as live moves.
  */
 export function isMarketClosed(nowMs = Date.now()) {
-  const wd = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', weekday: 'short' }).format(new Date(nowMs));
-  return wd === 'Sat' || wd === 'Sun';
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/New_York', weekday: 'short', year: 'numeric', month: '2-digit',
+    day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+  }).formatToParts(new Date(nowMs)).map(x => [x.type, x.value]));
+  if (p.weekday === 'Sat' || p.weekday === 'Sun') return true;
+  if (NYSE_HOLIDAYS.has(`${p.year}-${p.month}-${p.day}`)) return true;
+  const mins = Number(p.hour) * 60 + Number(p.minute);
+  return mins < 9 * 60 + 30 || mins >= 16 * 60;
 }
 
 async function fetchYahooQuote(symbol) {
@@ -533,7 +553,7 @@ async function fetchPreviousDigest() {
   return null;
 }
 
-function summarizeRecentHeadlines(prev) {
+export function summarizeRecentHeadlines(prev) {
   if (!prev?.tabs) return '';
   const groups = [
     ['local', prev.tabs.local?.items],
@@ -546,7 +566,8 @@ function summarizeRecentHeadlines(prev) {
   ];
   const lines = [];
   for (const [name, list] of groups) {
-    const titles = (list || []).map(x => x.title).filter(Boolean);
+    // feedTitle = the original headline, i.e. what candidates look like; title is our rewrite.
+    const titles = (list || []).map(x => x.feedTitle || x.title).filter(Boolean);
     if (titles.length) lines.push(`  ${name}: ${titles.join(' | ')}`);
   }
   return lines.length
@@ -565,7 +586,7 @@ function buildSelectionPrompt(pools, theme, quotes, marketClosed, prevDigest) {
     ? quotes.map(q => `${q.name}: ${q.price} (${q.changePct >= 0 ? '+' : ''}${q.changePct}%)`).join(', ')
     : 'unavailable';
   const marketStatus = marketClosed
-    ? 'NOTE: US equity markets are CLOSED (weekend). Frame quotes as Friday closing levels, NOT active intraday trading.'
+    ? 'NOTE: US equity markets are CLOSED right now (pre-open, after-hours, weekend or holiday). Frame quotes as the latest session close, NOT live intraday trading.'
     : 'Markets context reflects latest available session/quotes.';
 
   return `You are the editor of a personal daily briefing. Select the most important, distinct stories
@@ -622,7 +643,7 @@ function buildSummaryPrompt(batchItems, quotes, marketClosed) {
     return `[${x.id}] (${x.section}) ${x.title} — ${x.source}${x.snippet ? `\n    Snippet: ${x.snippet}` : ''}${corr}`;
   }).join('\n\n');
   const marketHint = quotes.length
-    ? `\nMarket quotes (${marketClosed ? 'weekend/closed — Friday close' : 'latest'}): ${quotes.map(q => `${q.symbol} ${q.changePct >= 0 ? '+' : ''}${q.changePct}%`).join(', ')}`
+    ? `\nMarket quotes (${marketClosed ? 'market closed — latest session close' : 'live'}): ${quotes.map(q => `${q.symbol} ${q.changePct >= 0 ? '+' : ''}${q.changePct}%`).join(', ')}`
     : '';
 
   return `Write concise, strictly grounded headlines and summaries for ONLY the pre-selected stories below.
@@ -961,7 +982,7 @@ export function validateDigest(d) {
   for (const c of d.micro.cards) assert.ok(c.title && c.insight && c.takeaway, 'micro card incomplete');
 }
 
-async function applyBriefsToSelections(client, sectionsMeta, quotes, marketClosed) {
+export async function applyBriefsToSelections(client, sectionsMeta, quotes, marketClosed) {
   // Build compact batch inputs referencing exact selected items by prefixed ID.
   const batchEntries = [];
   const lookup = new Map();
@@ -1001,7 +1022,8 @@ async function applyBriefsToSelections(client, sectionsMeta, quotes, marketClose
   const mid = Math.ceil(batchEntries.length / 2);
   const batches = [batchEntries.slice(0, mid), batchEntries.slice(mid)].filter(b => b.length);
 
-  const results = await Promise.all(batches.map(async (batch, idx) => {
+  // allSettled: one failed batch costs its summaries, not the whole briefing.
+  const settled = await Promise.allSettled(batches.map(async (batch, idx) => {
     const msg = await client.messages.create({
       model: MODEL,
       max_tokens: 4500,
@@ -1013,6 +1035,8 @@ async function applyBriefsToSelections(client, sectionsMeta, quotes, marketClose
     console.log(`  summary batch ${idx + 1}/${batches.length}: ${(out.briefs || []).length}/${batch.length} briefs`);
     return out.briefs || [];
   }));
+  for (const s of settled) if (s.status === 'rejected') console.warn(`summary batch failed (feed titles kept): ${s.reason?.message || s.reason}`);
+  const results = settled.filter(s => s.status === 'fulfilled').map(s => s.value);
 
   for (const brief of results.flat()) {
     const id = String(brief?.id || '').trim().toUpperCase();

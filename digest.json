@@ -1,56 +1,52 @@
 {
-  "generatedAt": "2026-12-03T22:52:01.225Z",
+  "generatedAt": "2026-12-04T13:52:40.256Z",
   "location": "St. Charles, MO",
   "weather": {
     "high": 63,
-    "low": 42,
+    "low": 51,
     "highC": 17,
-    "lowC": 6,
-    "precip": 67,
-    "wind": 12,
-    "sunrise": "7:03 AM",
+    "lowC": 10,
+    "precip": 86,
+    "wind": 13,
+    "sunrise": "7:04 AM",
     "sunset": "4:40 PM",
-    "now": 57,
+    "now": 54,
     "nowLabel": "Overcast",
     "alerts": [],
-    "label": "Rain",
+    "label": "Light rain",
     "emoji": "🌧️"
   },
   "watch": [
-    "November US jobs report due Friday—86,000 nonfarm payrolls expected; misses could reignite rate-cut debate ahead of Fed's December hold.",
-    "RBI monetary policy decision (Dec 4-6) on repo rate hike size; markets pricing 25 bps but surprise 50 bps could shake Indian equities and rupee.",
-    "Post-quantum encryption migration accelerates as NSA warnings ripple through crypto and cybersecurity sectors; regulatory clarity and industry timeline key unknowns."
+    "November jobs data release today could cement case for or against additional Fed rate hikes amid weak payroll print and market turbulence",
+    "Commerce Secretary Lutnick's Dec. 17 Senate Banking testimony on Nvidia chip smuggling allegations—pressure continues on Trump admin export controls",
+    "Anthropic's Nasdaq-100 fast-track entry and $500B+ valuation at risk if AI profitability questions linger alongside OpenAI revenue miss"
   ],
   "tabs": {
     "local": {
       "items": [
         {
-          "title": "Nvidia CEO says computers with chips are smuggled",
-          "feedTitle": "WATCH: Jensen Huang admits he now believes computers with Nvidia chips are being smuggled",
-          "summary": "Nvidia CEO Jensen Huang testified before Congress that he believes computers containing Nvidia chips are being illegally smuggled. The statement addresses national security concerns regarding the export of advanced AI chips. Huang's testimony occurred amid Republican examination of the smuggling issue on Capitol Hill.",
+          "title": "Nvidia CEO questioned over chip smuggling and security concerns",
+          "feedTitle": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
+          "summary": "In a Capitol Hill hearing, lawmakers from both parties interrogated Nvidia CEO Jensen Huang about his knowledge of chip smuggling to China and alleged ties to a spy. Huang acknowledged during the hearing that he now believes computers with Nvidia chips are being smuggled. The contentious appearance raised national security concerns among lawmakers regarding technology exports and alleged deception.",
           "source": "PBS NewsHour",
-          "link": "https://www.pbs.org/newshour/politics/watch-jensen-huang-admits-he-now-believes-computers-with-nvidia-chips-are-being-smuggled",
+          "link": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security",
           "sources": [
             {
               "source": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/politics/watch-jensen-huang-admits-he-now-believes-computers-with-nvidia-chips-are-being-smuggled"
-            },
-            {
-              "source": "The Hill",
-              "link": "https://thehill.com/homenews/administration/6258294-donald-trump-huang-senate-investigation/"
+              "link": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security"
             }
           ]
         },
         {
-          "title": "Trump signs permitting reform bill into law",
-          "feedTitle": "Trump signs major permitting reform bill into law",
-          "summary": "President Trump signed a major permitting reform bill into law at the Interior Department, aimed at streamlining energy projects and infrastructure development. The legislation is intended to speed project approvals by reducing environmental review requirements. Critics, including Native American advocates, oppose the bill as potentially harmful to environmental and tribal interests.",
+          "title": "Democrats block permitting reform despite affordability campaign promise",
+          "feedTitle": "Democrats ran on affordability — so why did they just vote to block permitting reform?",
+          "summary": "Despite running on affordability as a main campaign promise, Democrats voted against a permitting reform bill aimed at supporting that goal. The opposition reflects concern about the bill's reduction of environmental protections, an issue prioritized by a key Democratic constituency. Trump subsequently signed an energy and infrastructure permitting reform bill at the Interior Department.",
           "source": "The Hill",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNanNBWWlxbUpfSGtRSHdILTRvT2otT2dKaTNZUHg3NEhoN2NEU2NfclFTSnBUM2RLclIwaGVJUFBjdTZhakdoNmRTV0Q3bV9IMWVUQkJPZlJfS2w5SXBuS0Q0ZXZsUU5teE4yal9wcXlsN0ExZzl3OVJQc2JlUl9pT0RPUUdJM2tCYU16WllCOG0xWDlhMGNVMTZuV21TRmFYLVHSAacBQVVfeXFMT3JFWGJULTVEa2NrankxbmRUZmlLVlNFQ01hUnFnaDhORXhDUmpwQnBETVUwWjk2UWozbllrVHhLVlpVVjVTLThNN1ZZT01RZ2dyYTVYSHBOWmZ0N2NsaFFvV1Vaay1JUW5PY3JmcGNuckpzd25VdnZTMVUybkZ5UV90X25DMDJmSXFySGx1dnU1VEdPc1pkal9hakNVU29vZGx5LTJrV2M?oc=5",
+          "link": "https://thehill.com/opinion/campaign/6257376-affordability-promises-empty-democrats/",
           "sources": [
             {
               "source": "The Hill",
-              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNanNBWWlxbUpfSGtRSHdILTRvT2otT2dKaTNZUHg3NEhoN2NEU2NfclFTSnBUM2RLclIwaGVJUFBjdTZhakdoNmRTV0Q3bV9IMWVUQkJPZlJfS2w5SXBuS0Q0ZXZsUU5teE4yal9wcXlsN0ExZzl3OVJQc2JlUl9pT0RPUUdJM2tCYU16WllCOG0xWDlhMGNVMTZuV21TRmFYLVHSAacBQVVfeXFMT3JFWGJULTVEa2NrankxbmRUZmlLVlNFQ01hUnFnaDhORXhDUmpwQnBETVUwWjk2UWozbllrVHhLVlpVVjVTLThNN1ZZT01RZ2dyYTVYSHBOWmZ0N2NsaFFvV1Vaay1JUW5PY3JmcGNuckpzd25VdnZTMVUybkZ5UV90X25DMDJmSXFySGx1dnU1VEdPc1pkal9hakNVU29vZGx5LTJrV2M?oc=5"
+              "link": "https://thehill.com/opinion/campaign/6257376-affordability-promises-empty-democrats/"
             },
             {
               "source": "PBS NewsHour",
@@ -59,26 +55,22 @@
           ]
         },
         {
-          "title": "Immigration advocates sue Trump administration via obscure 1940s law",
-          "feedTitle": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
-          "summary": "People alleging harm from President Trump's immigration enforcement are turning to a 1940s-era statute to pursue legal action against the federal government. The strategy represents an effort to challenge the administration's immigration policies through an unconventional legal avenue. The approach reflects ongoing contestation over the scope and implementation of immigration enforcement actions.",
-          "source": "NPR",
-          "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+          "title": "Tech companies warn on AI threats to encryption and cybersecurity",
+          "feedTitle": "Tech companies issue warning on AI threats to encryption and cybersecurity",
+          "summary": "Major technology firms issued a joint warning urging companies to adopt new encryption standards to defend against advanced AI hacking capabilities. The warning followed a National Security Agency alert that AI capabilities may soon surpass current cybersecurity protections. The joint industry action reflects growing concerns about quantum computing threats to existing encryption systems.",
+          "source": "PBS NewsHour",
+          "link": "https://www.pbs.org/newshour/show/tech-companies-issue-warning-on-ai-threats-to-encryption-and-cybersecurity",
           "sources": [
             {
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration"
-            },
-            {
-              "source": "The Hill",
-              "link": "https://thehill.com/homenews/administration/6258182-thompson-accuses-mullin-lying-congress/"
+              "source": "PBS NewsHour",
+              "link": "https://www.pbs.org/newshour/show/tech-companies-issue-warning-on-ai-threats-to-encryption-and-cybersecurity"
             }
           ]
         },
         {
           "title": "U.S. unemployment claims reach lowest level since 1969",
           "feedTitle": "U.S. unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
-          "summary": "Weekly unemployment claims fell to 181,000, marking the lowest level since 1969 as layoff activity remains minimal. Claims have remained historically low throughout the year, consistently staying below 230,000 per week and hovering around 200,000 weekly since mid-September. The data indicates a continued resilient labor market with scarce job losses.",
+          "summary": "Weekly unemployment claims dropped to 181,000, marking the lowest level since 1969 and reflecting scarce layoffs in the labor market. Claims have remained historically low throughout the year, never exceeding 230,000 in a single week. The data indicates persistent labor market strength with minimal job losses.",
           "source": "PBS NewsHour",
           "link": "https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce",
           "sources": [
@@ -89,28 +81,24 @@
           ]
         },
         {
-          "title": "Republican bill to ban lawmaker stock trading faces roadblock",
-          "feedTitle": "Rep. Chip Roy pushes for stock trading ban across all 3 branches",
-          "summary": "A Republican-sponsored bill to prohibit stock trading by members of Congress encountered opposition on Tuesday. The measure would ban new stock purchases but allow lawmakers to retain stocks acquired before entering Congress. Critics argue the bill does not go far enough, wanting it extended to cover the president and federal judges.",
+          "title": "Washington judge halts transgender girls school sports ban",
+          "feedTitle": "Washington judge halts new ban on transgender girls from girls school sports",
+          "summary": "A judge halted enforcement of Initiative 638, which passed in November 2024 with 56% of the vote and barred transgender girls and women from certain school sports competitions. Washington joined Arizona, Colorado, and Nebraska as the first states with voter-approved measures on this issue. The judicial action blocks implementation of the voter-approved measure.",
           "source": "PBS NewsHour",
-          "link": "https://www.pbs.org/newshour/show/rep-chip-roy-pushes-for-stock-trading-ban-across-all-3-branches",
+          "link": "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports",
           "sources": [
             {
               "source": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/show/rep-chip-roy-pushes-for-stock-trading-ban-across-all-3-branches"
-            },
-            {
-              "source": "Politico",
-              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkpJSUZZYTBIMng2SnlYN2dwdGVxM0V2SlYxSHNpZXlGdVd2T1JueElTNUhzMXpyN2t2Y3JIOEtTT1d2aTJ4WVM2ZEhTOEh5RkQzQk1veU1KdW5xSzAyc2wzUlBaY0dGN1BnUlQxQ3NkWVdsV0JtTFpmcWxXQ2w1WV9MQkpBcFl1dTAxOUlraVgwX24tWkRidWpDSU1VRjQ?oc=5"
+              "link": "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports"
             }
           ]
         }
       ],
       "stlouis": [
         {
-          "title": "Judge denies motion to dismiss charges against St. Louis County executive",
+          "title": "Judge denies dismissal of charges against St. Louis County Executive",
           "feedTitle": "Judge denies request to dismiss criminal charges against St. Louis County Executive Sam Page",
-          "summary": "A Greene County judge ruled that criminal charges against St. Louis County Executive Sam Page may proceed to trial. The judge rejected Page's motion to dismiss the case, clearing the path toward trial proceedings. The decision allows the criminal charges to advance in the courts.",
+          "summary": "A Greene County judge ruled that criminal charges against St. Louis County Executive Sam Page can proceed to trial. The decision rejected Page's request to have the case dismissed. The charges relate to alleged misuse of public money.",
           "source": "STLPR",
           "link": "https://www.stlpr.org/news-briefs/2026-12-03/judge-denies-request-dismiss-sam-page",
           "sources": [
@@ -119,34 +107,46 @@
               "link": "https://www.stlpr.org/news-briefs/2026-12-03/judge-denies-request-dismiss-sam-page"
             },
             {
+              "source": "KMOV",
+              "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTkJwRmVvc1lHOTFHV0p2d1BLQlFMbHdTel95YWI3c29oVFB1YjNPRkZmRDV4eHVOVG91d01xd1ppWElBSnB0R19kclRiWTNrZXc0dlNkaTdJdWE5aVF6aFB6UXRDSXREU0JwTGdaeG05MXdaR0lRdUhHbk9pb25MaHFaOXNKMFo3bk1aRmFiek92UDFKZWV3QzFKSllrRVFCdndiQWgxSmpqVk1VU2I5Y3BqdkFIS3ZMUDFaS0t5dVlBSzd1VTFZ?oc=5"
+            },
+            {
+              "source": "KSDK",
+              "link": "https://www.ksdk.com/article/news/crime/st-louis-county-officer-corruption-charge-accused-of-trading-sex-for-police-protection/63-b1b8ff6f-f737-49f8-9d1b-b90821556bca"
+            }
+          ]
+        },
+        {
+          "title": "Mizzou launches program focused on alpha-gal syndrome treatment",
+          "feedTitle": "Mizzou launches new program focused on alpha-gal syndrome",
+          "summary": "The University of Missouri has developed a new telehealth program through the Missouri Telehealth Network to address alpha-gal syndrome, an allergy to red meat and mammalian byproducts. Case numbers of the syndrome appear to be growing, but physicians struggle to diagnose and treat patients. The program aims to bridge gaps in diagnosis and treatment for healthcare professionals.",
+          "source": "STLPR",
+          "link": "https://www.stlpr.org/health-science-environment/2026-12-04/mizzou-launches-new-program-alpha-gal-syndrome",
+          "sources": [
+            {
+              "source": "STLPR",
+              "link": "https://www.stlpr.org/health-science-environment/2026-12-04/mizzou-launches-new-program-alpha-gal-syndrome"
+            },
+            {
+              "source": "FOX 2",
+              "link": "https://fox2now.com/news/missouri/missouri-man-dies-of-alpha-gal-syndrome-after-eating-cheesesteak/"
+            }
+          ]
+        },
+        {
+          "title": "St. Louis County Executive Page scheduled for trial next month",
+          "feedTitle": "St. Louis County Executive Sam Page to stand trial next month",
+          "summary": "St. Louis County Executive Sam Page will stand trial on charges of misusing public money. A judge rejected Page's bid to dismiss the charges, clearing the way for trial. The case addresses alleged financial misconduct by the county executive.",
+          "source": "KMOV4",
+          "link": "https://www.firstalert4.com/2026/12/04/st-louis-county-executive-sam-page-stand-trial-next-month/",
+          "sources": [
+            {
+              "source": "KMOV4",
+              "link": "https://www.firstalert4.com/2026/12/04/st-louis-county-executive-sam-page-stand-trial-next-month/"
+            },
+            {
               "source": "FOX 2",
               "link": "https://fox2now.com/news/missouri/judge-rejects-sam-pages-bid-to-dismiss-criminal-charges-clearing-way-for-trial/"
-            }
-          ]
-        },
-        {
-          "title": "Missouri regulators to question Ameren on storm response",
-          "feedTitle": "Missouri regulators to question Ameren on storm response as customers seek accountability",
-          "summary": "The Missouri Public Service Commission will question utility company Ameren regarding its response to a recent storm. Customers have requested accountability after experiencing extended power outages over Thanksgiving. The regulatory hearing is scheduled to examine the company's storm preparedness and recovery operations.",
-          "source": "KMOV4",
-          "link": "https://www.firstalert4.com/2026/12/03/missouri-regulators-question-ameren-storm-response-customers-seek-accountability/",
-          "sources": [
-            {
-              "source": "KMOV4",
-              "link": "https://www.firstalert4.com/2026/12/03/missouri-regulators-question-ameren-storm-response-customers-seek-accountability/"
-            }
-          ]
-        },
-        {
-          "title": "St. Louis County officer charged with corruption and extortion",
-          "feedTitle": "St. Louis County officer faces corruption charge, accused of exchanging police protection for sex",
-          "summary": "A St. Louis County police officer was charged Thursday with exchanging police protection for sex. The corruption charge reflects allegations of abuse of authority by the officer. The case highlights misconduct within local law enforcement.",
-          "source": "KMOV4",
-          "link": "https://www.firstalert4.com/2026/12/03/st-louis-county-officer-faces-corruption-charge-accused-exchanging-police-protection-sex/",
-          "sources": [
-            {
-              "source": "KMOV4",
-              "link": "https://www.firstalert4.com/2026/12/03/st-louis-county-officer-faces-corruption-charge-accused-exchanging-police-protection-sex/"
             }
           ]
         }
@@ -155,9 +155,9 @@
     "world": {
       "items": [
         {
-          "title": "Russia strikes shopping centre in Kyiv attack wave",
+          "title": "Russia strikes Kyiv shopping center in wave of deadly attacks",
           "feedTitle": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "summary": "Russia conducted strikes on a shopping centre in Kyiv as part of a sustained bombardment campaign. The volume of drones and missiles exceeded Ukraine's air defense capacity, resulting in civilian casualties and widespread chaos. Russia has conducted attacks on Kyiv for three consecutive days, killing civilians across multiple target sites.",
+          "summary": "Russia launched attacks on a shopping center and other sites across Kyiv, killing 5 civilians according to officials. The volume of drones and missiles overwhelmed air defenses in the city. The strikes caused significant chaos and bloodshed in Ukraine's capital.",
           "source": "BBC",
           "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
           "sources": [
@@ -166,72 +166,72 @@
               "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
             },
             {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
-            },
-            {
               "source": "AP News",
               "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFE0YzdIaHFjek4xU2NPc3pKNG0xNmRCRzZEUm1LU1hwaEJFMGg2VjlyQTFfMGlVVndkLWFGT3JHZEJzaFdwSEhQR0FVb05IaFJ3aUxOa08yZmNtNlI0cnBKUnpQaXFsNVVSbXNwTlkwR2RPQU1Kcm9TdUtHM3BxTlFXZlV2dVYxak5OOXhJdFFuU3gwd3JldmljSQ?oc=5"
             }
           ]
         },
         {
-          "title": "Nvidia CEO testifies on AI chip smuggling to China",
-          "feedTitle": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-          "summary": "Nvidia CEO Jensen Huang faced intense questioning from U.S. Senate lawmakers regarding AI chip smuggling into China and related national security concerns. The hearing addressed allegations involving smuggled chips and other sensitive matters affecting national security. Huang's testimony marked his first public appearance before the U.S. Senate.",
-          "source": "BBC",
-          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "title": "Tech giants warn of encryption needs against cyber threats",
+          "feedTitle": "Tech giants sound alarm over encryption tech: What you need to know",
+          "summary": "Technology companies are urging organizations to adopt 'post-quantum cryptography' to protect against emerging cyber threats. The warning addresses vulnerabilities in current encryption methods as technology evolves. The industry alert highlights the need for updated security standards across organizations.",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss",
           "sources": [
             {
-              "source": "BBC",
-              "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
-            },
-            {
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss"
+              "link": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "India's parliament approves bills expanding legislatures and redrawing electoral map",
-          "feedTitle": "Modi's bills to dramatically expand parliament cleared by lawmakers",
-          "summary": "India's lawmakers cleared bills to expand parliaments and redraw the country's electoral map, representing one of India's most significant electoral reforms in decades. Prime Minister Modi characterized the passage as beginning a new political era. The measures involve significant changes to electoral boundaries and legislative composition.",
-          "source": "BBC",
-          "link": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-          "sources": [
-            {
-              "source": "BBC",
-              "link": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Al Jazeera",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRTJWME9VWmItcHU5ZkRiN3VDbUMyamxkRVZxRkdVSmt0dmFwbWM5OFpxMm9YbWZxMF9IeUZjTWVDT3pwOGx3X2d4Xzk1VWVUTmRnSktVREVUei1FSFBUWklvTkRaV0hZeEhaZUFGQVFmckhTM0VseENqQmNVX2I0QWh2amNyd2F3X3pCYXNmZnBQVUxLQVJ2U2xkQmMwQ21SN01UenFmbkQweF84b1ZYU0x30gG3AUFVX3lxTE1aRFFWbzBESk93T1NCbEl3eGpHb01PMmh5MTMzd0Y5Z1hPTVB0VHVxellBNmRYSGJiajBDOUFBR3JBQXI5b19Zb2s1RWZEWnhaaGI5VWc1LXpHV1E3VXgxMGhvd0Z4aUxDVUpmY2F1XzhBQWZPRjIzeEVabnZWYlY3X0xaM19kTFlESzAxREgyT3AzM0ZrcHprdTE2MUpwR01GakZKN0J5eGdzVXpZSTNfX3FCUlNiYw?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "England faces record flu hospitalisations amid Christmas concerns",
-          "feedTitle": "Christmas fears grow amid record flu hospitalisations in England for time of year",
-          "summary": "England is experiencing record flu hospitalizations for this time of year, with hospitals having more than double the typical patient numbers. Health officials warn that Christmas socializing could further strain the National Health Service. Low vaccine uptake is cited as a contributing factor to the surge in serious illness.",
+          "title": "Venezuela opposition leader González returns from exile",
+          "feedTitle": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+          "summary": "Edmundo González, widely recognized as the winner of Venezuela's 2024 presidential election, has returned to Venezuela after more than two years in exile. González fled the country to avoid arrest under Nicolás Maduro's government. His return marks a significant moment in Venezuela's political crisis following the disputed election.",
           "source": "The Guardian",
-          "link": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine",
+          "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
           "sources": [
             {
               "source": "The Guardian",
-              "link": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine"
+              "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela"
+            },
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
           "title": "Over 100 feared dead in Senegal migrant boat tragedy",
           "feedTitle": "What we know about the Senegal migrant boat tragedy",
-          "summary": "An overcrowded migrant boat from Senegal ran aground, with more than 100 people feared dead in the incident. The tragedy represents a significant loss of life in the ongoing migrant crisis affecting the region. Families of those aboard are mourning the victims of the disaster.",
+          "summary": "An overcrowded boat carrying migrants from Senegal ran aground, with more than 100 people feared dead. The shipwreck represents a deadly maritime migration incident in the region. Residents await information on potential survivors from the tragedy.",
           "source": "BBC",
           "link": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
           "sources": [
             {
               "source": "BBC",
               "link": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "AP News",
+              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVFNydGRkZnA1X3pDaW9acFdKUzZJOFdwdVdyNVBxVm1UbGx1bXRmQTBfZnRFMEZKSkplVWNGOG1VaHByZjBZSTUxbGtoSFFmWUZTUTU3RVppS1d5QjBlM3BnTEZEVGhnbnNYQV9QaW9icGx4UlRhb0VCVkl6QlplVHRpTUEtOGZHSTRJd1lMSnlsNUg2blRoZVpFR0E0bGs?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Global number of billionaires hits record high at over 3,000",
+          "feedTitle": "Number of billionaires hits record high, banking giant says",
+          "summary": "The number of billionaires worldwide surpassed 3,000 for the first time, according to Swiss bank UBS. The combined wealth of the world's billionaires totals nearly $20 trillion. The milestone reflects unprecedented concentration of global wealth.",
+          "source": "BBC",
+          "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss"
             }
           ]
         }
@@ -240,114 +240,118 @@
     "india": {
       "items": [
         {
-          "title": "India's parliament approves bills to expand legislatures and redraw electoral map",
-          "feedTitle": "India's parliament approves bills to expand legislatures, redraw electoral map",
-          "summary": "India's parliament approved bills to expand legislatures and redraw the country's electoral boundaries. Prime Minister Modi stated the passage marks the beginning of a new political era. The legislation represents a major change to India's electoral structure and representation system.",
-          "source": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVnBMWUxLaTljTTJZQjFCZ3QxTG41R3Mydjk4anJGMk0wVU15T0FtNWJReEp1cVZYX3Bja0R2Y3duSDhzU1dkNUs1LWZDS1pWaHotLXp2YTdVRUZ0RDJKTW9XYU10eWZPNWRsUXZoOW9Kay1MeWI1UGxSa3VONlNPWDFSZERBTG9RbVZWdVFycjFBSmNYSXViTjRmbHFKaW9ETHpWT0VaYzlYMllJ?oc=5",
+          "title": "India Parliament passes women reservation bills for legislatures",
+          "feedTitle": "Parliament passes three Bills to provide 33% reservation to women in Lok Sabha and State Assemblies through delimitation",
+          "summary": "India's Parliament passed three bills to provide 33% reservation for women in the Lok Sabha and State Assemblies through delimitation. The measures represent significant action on women's legislative representation. The eighth session of the current Lok Sabha ended with the passage of this legislation.",
+          "source": "NDTV",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbUd0VFBxRmlUeXo1RG5wdVE3S2JxUXJ3VGs5OW1aUTJHYy02eFMwaktuT0E1M09QUnRLQ0xiRUhJQUZvdmtDLThXT1pCZ0ZJRGwtejFVd0VBUy1rRlZmc2oweHFZV1BHQm5UVkxSdlZuc21pOGt6SDJYVEM0YzduSkwyb0NTaG1aNXVpX2hwMHpMcDdFVnR4ZEpKc2lMQW5BRDJWbVFUOVhRMlBSY19yMXJoSHFwQUd3UFBJN1dYdkZTSTZFLURmWVJyNEpOa21u?oc=5",
           "sources": [
             {
-              "source": "Reuters",
-              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVnBMWUxLaTljTTJZQjFCZ3QxTG41R3Mydjk4anJGMk0wVU15T0FtNWJReEp1cVZYX3Bja0R2Y3duSDhzU1dkNUs1LWZDS1pWaHotLXp2YTdVRUZ0RDJKTW9XYU10eWZPNWRsUXZoOW9Kay1MeWI1UGxSa3VONlNPWDFSZERBTG9RbVZWdVFycjFBSmNYSXViTjRmbHFKaW9ETHpWT0VaYzlYMllJ?oc=5"
+              "source": "NDTV",
+              "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbUd0VFBxRmlUeXo1RG5wdVE3S2JxUXJ3VGs5OW1aUTJHYy02eFMwaktuT0E1M09QUnRLQ0xiRUhJQUZvdmtDLThXT1pCZ0ZJRGwtejFVd0VBUy1rRlZmc2oweHFZV1BHQm5UVkxSdlZuc21pOGt6SDJYVEM0YzduSkwyb0NTaG1aNXVpX2hwMHpMcDdFVnR4ZEpKc2lMQW5BRDJWbVFUOVhRMlBSY19yMXJoSHFwQUd3UFBJN1dYdkZTSTZFLURmWVJyNEpOa21u?oc=5"
             },
             {
-              "source": "The Hindu",
-              "link": "https://www.thehindu.com/news/national/pm-narendra-modi-on-womens-quota-implementation-delimitation-bills-on-december-3-2026/article71773527.ece"
+              "source": "News On AIR",
+              "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTHdmTzNBM2VudG9rQjFZLUo5NmpmdkRyWnRPUTFvNUpBMHdfRXVqTlo1ajB2SlYzUkFwb2JJM3FmMy1lXzYteGhteDgtNktQYldtWG9RTFgteUlhVFFMU0hKZHR2QzhsM2dHQTgtZjZTRzRwTDc0dDJ3T0c2QzVzVkVSVnd0T0VXVEZ2LUhPY3ZVby1TWDR2TDN6aWlvYlJMOW1tWUFEYVV4MVBycTZVTjlmX3B5OGptUWphZzBrOEdoR2VFRllTMUptNlpGVFZCd1l0VktZajRrT0t6dC1uME9hREN1bTNkLXhvMVk0dEhZUQ?oc=5"
             }
           ]
         },
         {
-          "title": "India moves to redraw electoral map, sparking gerrymandering concerns",
-          "feedTitle": "India moves to redraw its electoral map, sparking gerrymandering fears",
-          "summary": "India is proceeding with plans to redraw its electoral map, raising concerns about potential gerrymandering. Critics, including opposition lawmakers, allege the delimitation process may undermine minority representation in Parliament. The electoral redistricting effort has sparked debate over its fairness and impact on political representation.",
-          "source": "NPR",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmpIVHQzQWMyajFWYU5GdW92M1l1WVNrTHR3dVBJWEhrMUxFbFp3QTNGMGVKclRsVm80SW1kbmdsemNPM3VZeFNZcGxVUUgxZExORWlSN3NlaEc1eEtfVzhDbG5JaU9IZHhtOEpYM3YtcjBxUjRTcFNVMFRjRkpENXJsVUo4M2VHN0F1OXcxT2hibjJFaVViZmE0NDVIckxFMTQwYXFFNEh5WmtIWmQxUzVkM00?oc=5",
+          "title": "Indian minister uses Islamophobic slur in Parliament",
+          "feedTitle": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
+          "summary": "An Indian minister and aide to PM Modi used an Islamophobic slur during parliamentary proceedings. Opposition MPs sought the removal of the controversial remark from official records and demanded an apology. The incident sparked controversy regarding discriminatory language in legislative debate.",
+          "source": "Al Jazeera",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1pHLXhkekJtTkwzOV9ma3ZGT29qcUw0ZmpNc3ZmQi1oUmdSdG9XWmIwTXBZRm1WLWRvN2hZbGU4S3dTVlhvd0FwOGFoaUY2cUxhaXo1TWJOczFZY3RZU29pSUdlaVdUbTFMRzVQZnhQcC1xSHhmdGRKb05ibk9DTG41Z1ZxSHkza0pVX3duNGtsajZIYlpvR1hlXzZLZHF5MTlCQ3pmRzFRa2Z2N1HSAbMBQVVfeXFMT3lLN3B4NzVOa0MtSDNkVlZ6VFltdXRIbTYxY2RRcWs4RFVyNmQ1Z0djam9oLVFUX1VmbVU4UWN2R3paQTRWa0JVd0E2dHlTeHQ5YWRjaVlSdjJBclpKeDlhcnlOTVhBdzVYRERpWjZPeTJkdVRnV1FSQkUzRXY3TlNuUTNLSURjb2lLeWlUVF8tSUszNEVUMVVXS0duWVhqOUNKenpONGtjNWM0VGItWGpaNzA?oc=5",
           "sources": [
             {
-              "source": "NPR",
-              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmpIVHQzQWMyajFWYU5GdW92M1l1WVNrTHR3dVBJWEhrMUxFbFp3QTNGMGVKclRsVm80SW1kbmdsemNPM3VZeFNZcGxVUUgxZExORWlSN3NlaEc1eEtfVzhDbG5JaU9IZHhtOEpYM3YtcjBxUjRTcFNVMFRjRkpENXJsVUo4M2VHN0F1OXcxT2hibjJFaVViZmE0NDVIckxFMTQwYXFFNEh5WmtIWmQxUzVkM00?oc=5"
+              "source": "Al Jazeera",
+              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1pHLXhkekJtTkwzOV9ma3ZGT29qcUw0ZmpNc3ZmQi1oUmdSdG9XWmIwTXBZRm1WLWRvN2hZbGU4S3dTVlhvd0FwOGFoaUY2cUxhaXo1TWJOczFZY3RZU29pSUdlaVdUbTFMRzVQZnhQcC1xSHhmdGRKb05ibk9DTG41Z1ZxSHkza0pVX3duNGtsajZIYlpvR1hlXzZLZHF5MTlCQ3pmRzFRa2Z2N1HSAbMBQVVfeXFMT3lLN3B4NzVOa0MtSDNkVlZ6VFltdXRIbTYxY2RRcWs4RFVyNmQ1Z0djam9oLVFUX1VmbVU4UWN2R3paQTRWa0JVd0E2dHlTeHQ5YWRjaVlSdjJBclpKeDlhcnlOTVhBdzVYRERpWjZPeTJkdVRnV1FSQkUzRXY3TlNuUTNLSURjb2lLeWlUVF8tSUszNEVUMVVXS0duWVhqOUNKenpONGtjNWM0VGItWGpaNzA?oc=5"
             },
             {
-              "source": "The Hindu",
-              "link": "https://www.thehindu.com/news/national/tamil-nadu/manickam-tagore-alleges-that-delimitation-is-being-done-to-undermine-minority-representation-in-parliament/article71773185.ece"
+              "source": "The Quint",
+              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaHRTRkNwa0I1RFNzRHlYa3FwSXFKQ09WOGJ5Z3doWnh0M184dGc2NjNRVGM2cFVFZTc1V3Zic19LYmVpcVQ5SGQ1TVBOTGdtc2VIQkpXci1KRTdRTEJMZEJBLUVIX1k5aWpoR2FlN3Vmd1pDYjkwRF95dVdhQWNlOXVsUzNUX2Q1aXo1NHVOYThxZkZjUHRSNHR5QmQzaDQ2QmfSAa8BQVVfeXFMUHQ3XzhLSkgzbkxNZW0ySzNGRGtQVXRDYldfb2NISV9RM1RJOFU5YWxGWWFLckRGVGtlUVNkRnVpU2ctZmlWbmVTY3pFZTl0MlFLNkV1NDkwcWVhRnQteUIydVMyVzFpRkp6V2RuVkpTeUZmeVcyODY5aFhuZy1fTHZVR3lIck1QVTJKTUZLRXB5bjEzY2sycDJ4UmZjaTIyQUFxQ2FnQllsNmw2SUF5RQ?oc=5"
             }
           ]
         },
         {
-          "title": "Modi begins three-day visit to Tirupati on December 4",
-          "feedTitle": "Modi to begin three-day Tirupati visit on Dec. 4, longest for a PM",
-          "summary": "Prime Minister Narendra Modi will conduct a three-day visit to Tirupati beginning December 4, marking the longest such visit by a PM to the region. Modi will have darshan at Lord Venkateswara Temple upon arrival and will preside over the All India Conference of Directors-General of Police and Inspectors-General of Police on December 5-6. The visit combines religious observance with official police leadership meetings.",
+          "title": "Thousands of women welcome PM Modi at Tirupati roadshow",
+          "feedTitle": "Thousands of women welcome PM Modi at ‘Nari Shakti-Harathi’ roadshow in Tirupati",
+          "summary": "Thousands of women attended a 'Nari Shakti-Harathi' roadshow in Tirupati to welcome PM Modi. The event featured various forms of traditional dance as part of the welcome. The gathering reflected women's participation in a government-organized event celebrating women's empowerment.",
           "source": "The Hindu",
-          "link": "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-to-stay-for-three-days-in-tirupati-from-dec-4-first-by-a-pm/article71773605.ece",
+          "link": "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-holds-roadshow-in-tirupati/article71776894.ece",
           "sources": [
             {
               "source": "The Hindu",
-              "link": "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-to-stay-for-three-days-in-tirupati-from-dec-4-first-by-a-pm/article71773605.ece"
+              "link": "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-holds-roadshow-in-tirupati/article71776894.ece"
             }
           ]
         },
         {
-          "title": "India's Women's Reservation Bill receives Presidential assent",
-          "feedTitle": "India’s landmark Women’s Reservation Bill receives Presidential assent",
-          "summary": "India's landmark Women's Reservation Bill has received Presidential assent, marking a significant legislative milestone. The bill represents a major step in advancing women's representation in the country's governance structures. This finalized and enacted law is expected to increase female participation in political and institutional decision-making roles.",
-          "source": "Jurist.org",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbzFTYmtJR2pFU0tfeHNQTkFBMXExZkdXc0VlSmZmc0tQYUhrc1BYOENVNDg4XzlWb1p3NG1adXVyMGwxWE1iSnE1OWgwcmxZR0pvdXBRSy12TE5ZYk55OEktRzVhSzF5Vjh6dWcweGUxWkRQLWxmRDdIZEFZR3lqZkk2Wm1yLUxnelNNdnhxRWFqQ3RYMkJNSFkzcDNyUmZJVVBvemc0UnA?oc=5",
+          "title": "Former Punjab CM Captain Amarinder Singh quits BJP, rejoins Congress",
+          "feedTitle": "Former Punjab CM Captain Amarinder Singh quits BJP, returns to Congress",
+          "summary": "Captain Amarinder Singh, former Punjab chief minister, left the BJP to return to the Congress party. The move marks a significant political shift for the veteran leader in the lead-up to state assembly elections. Singh's return to Congress signals realignment within Punjab's political landscape.",
+          "source": "The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSy1sTXRpOU5nd0J6VlRGZkxuTkswYXVGUGw4cmZ6VWMtQ0lnaFg0QTk5Y1RnTEs4N1NJelVWUXV0N3RwUXhEbGdRTURVWGxzYmI4anpzaEdJaUhqQmxpa3g1amFQQXNrNV9UdkVYeWVMTVEzLVlKS3hMQ0RQNGZKWDNVcWdMZ0pkdDNaMXJBdzIwSXloUmQ3TEpjVVdGR1luaks2ZjFRRTNOQjZwQ2NMRHlmdlpYVDlMeXJwSGcxaUJaM3dqWFlyRA?oc=5",
           "sources": [
             {
-              "source": "Jurist.org",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbzFTYmtJR2pFU0tfeHNQTkFBMXExZkdXc0VlSmZmc0tQYUhrc1BYOENVNDg4XzlWb1p3NG1adXVyMGwxWE1iSnE1OWgwcmxZR0pvdXBRSy12TE5ZYk55OEktRzVhSzF5Vjh6dWcweGUxWkRQLWxmRDdIZEFZR3lqZkk2Wm1yLUxnelNNdnhxRWFqQ3RYMkJNSFkzcDNyUmZJVVBvemc0UnA?oc=5"
+              "source": "The Hindu",
+              "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSy1sTXRpOU5nd0J6VlRGZkxuTkswYXVGUGw4cmZ6VWMtQ0lnaFg0QTk5Y1RnTEs4N1NJelVWUXV0N3RwUXhEbGdRTURVWGxzYmI4anpzaEdJaUhqQmxpa3g1amFQQXNrNV9UdkVYeWVMTVEzLVlKS3hMQ0RQNGZKWDNVcWdMZ0pkdDNaMXJBdzIwSXloUmQ3TEpjVVdGR1luaks2ZjFRRTNOQjZwQ2NMRHlmdlpYVDlMeXJwSGcxaUJaM3dqWFlyRA?oc=5"
             }
           ]
         },
         {
-          "title": "Kerala High Court orders Sabarimala medical facility improvements",
-          "feedTitle": "44 deaths at Sabarimala due to cardiac issues: Kerala High Court orders improvement in medical facilities",
-          "summary": "The Kerala High Court has ordered improvements to medical facilities at Sabarimala following 44 deaths attributed to cardiac issues. The court directed the Devaswom Board to allot space to enhance cardiac care capabilities at the temple complex. The order aims to prevent future fatalities by improving emergency medical services at the pilgrimage site.",
-          "source": "Bar and Bench",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVzdVaVZ5Zm9Odlludlo2cUFaN3FJM1FPLVcwdm44VXl4S0VaQzF3NWcyaDR5WWRNQlJKWmVBNWlvUDkybXVUNUJHRWRrcEd2Q2xndnJUZnNqWi1GYkJVQktQT1Vsa0hMLTV1MHRrbzNnR05WUFNFSU10cGlaZzF6YVBxTmZfRV80eFFPbFVCTkZ3ZVNOQmlGekNMTExRc04zZWVVLXdMS2ZUR1RpSnVfOTdGYlBIS3l5RU1TT2gyRS1zaXk5ejZrZEdPSnhua3EyX0tN0gHgAUFVX3lxTFBwVl9VMWdLQ3M4Yk9wOHNGOFRSeGZSUGhSTTB5ZnRpRFNzMlRtWDlSYzh2ajRYZGlpNm1FVjA1WVJaaUtqbjdOX285Z0lobjdzSUJXY1RGNWpIZWN3a0YyQmJ6UHVrYi1OajJ1X2dVM0NmZUxVWFhGTERodGQ5V0dBc2JKaG9qLUQ3dE9FQjYyeXlTYklKWWp2LWQ0UzNJMm9VUlZQWWFJN0pIN1IyVXBta2d3SEs5RlRlVl9OQUVDLWVQX1pXVXV1UDgzdjlJNE1YRUozU1pJOVBMZzVHZ0JZ?oc=5",
+          "title": "India's Parliament growing amid shrinking democratic space",
+          "feedTitle": "India's Growing Parliament, Shrinking Democratic Space",
+          "summary": "India's parliament is expanding while democratic space appears to be contracting, according to analysis in Frontline Magazine. The report examines the tension between growing institutional size and narrowing political freedoms. The trend raises questions about India's democratic trajectory and institutional effectiveness.",
+          "source": "Frontline Magazine",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlVnWm1QVzNkV3g0ejJQTUhoalFleTlpMHJnU3J0OHVneFh3dkMyOFRmcGNyMkYza3NYZlpBdUlQTURacXVpSEI3ZWltV25XOEJHNEtFbkY2X3B5RWkyRWQ5bGFqN3ZoRGpqZ2N2QzJSa1FHcXI4V2wyTkU1VVRJdHBlbFdaTW54UklCWXRXekJTQkVncmlQbDMxT2lRcjV0UkFhRGgyOGJNWTlGakVR0gG2AUFVX3lxTE81VlZOYWVPSUo5YzVZZFNFYTdfLVlGcnhDOHUzeUYyVDBpajN3NFRudE5XVDY0UWZoVHdDRFpzaUljMXc2emNjclhwUTJaMUI2V1R4YUc1MnVfZ1hxZWJXZlo4RjZDcGVDRmlFM05OWlNMZDdPTXNHMlBaMmE1YWtSNHRfZW05cEZBR2xHUnVzMGloMGt4MDltNU1XUjdpZmUyb3R6RkpqNU5ZeDFVUEItdzRpWktn?oc=5",
           "sources": [
             {
-              "source": "Bar and Bench",
-              "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVzdVaVZ5Zm9Odlludlo2cUFaN3FJM1FPLVcwdm44VXl4S0VaQzF3NWcyaDR5WWRNQlJKWmVBNWlvUDkybXVUNUJHRWRrcEd2Q2xndnJUZnNqWi1GYkJVQktQT1Vsa0hMLTV1MHRrbzNnR05WUFNFSU10cGlaZzF6YVBxTmZfRV80eFFPbFVCTkZ3ZVNOQmlGekNMTExRc04zZWVVLXdMS2ZUR1RpSnVfOTdGYlBIS3l5RU1TT2gyRS1zaXk5ejZrZEdPSnhua3EyX0tN0gHgAUFVX3lxTFBwVl9VMWdLQ3M4Yk9wOHNGOFRSeGZSUGhSTTB5ZnRpRFNzMlRtWDlSYzh2ajRYZGlpNm1FVjA1WVJaaUtqbjdOX285Z0lobjdzSUJXY1RGNWpIZWN3a0YyQmJ6UHVrYi1OajJ1X2dVM0NmZUxVWFhGTERodGQ5V0dBc2JKaG9qLUQ3dE9FQjYyeXlTYklKWWp2LWQ0UzNJMm9VUlZQWWFJN0pIN1IyVXBta2d3SEs5RlRlVl9OQUVDLWVQX1pXVXV1UDgzdjlJNE1YRUozU1pJOVBMZzVHZ0JZ?oc=5"
+              "source": "Frontline Magazine",
+              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlVnWm1QVzNkV3g0ejJQTUhoalFleTlpMHJnU3J0OHVneFh3dkMyOFRmcGNyMkYza3NYZlpBdUlQTURacXVpSEI3ZWltV25XOEJHNEtFbkY2X3B5RWkyRWQ5bGFqN3ZoRGpqZ2N2QzJSa1FHcXI4V2wyTkU1VVRJdHBlbFdaTW54UklCWXRXekJTQkVncmlQbDMxT2lRcjV0UkFhRGgyOGJNWTlGakVR0gG2AUFVX3lxTE81VlZOYWVPSUo5YzVZZFNFYTdfLVlGcnhDOHUzeUYyVDBpajN3NFRudE5XVDY0UWZoVHdDRFpzaUljMXc2emNjclhwUTJaMUI2V1R4YUc1MnVfZ1hxZWJXZlo4RjZDcGVDRmlFM05OWlNMZDdPTXNHMlBaMmE1YWtSNHRfZW05cEZBR2xHUnVzMGloMGt4MDltNU1XUjdpZmUyb3R6RkpqNU5ZeDFVUEItdzRpWktn?oc=5"
             }
           ]
         }
       ],
       "immigration": [
         {
-          "title": "US proposes stricter H-1B extension review process",
+          "title": "US proposes stricter review of H-1B visa extensions, not finalized",
           "feedTitle": "US proposes stricter review of H-1B extensions: DHS plan to end deference to prior approvals could hit Indian workers hardest; what the proposed rule means",
-          "summary": "The Department of Homeland Security has proposed, but not finalized, a stricter review process for H-1B visa extensions that would end deference to prior approvals. The proposed rule could disproportionately impact Indian workers who represent a significant portion of H-1B visa holders. The change would require each extension application to undergo full scrutiny rather than automatic renewal based on previous approvals.",
+          "summary": "The Department of Homeland Security has proposed new rules that would end automatic deference to prior H-1B approvals, requiring stricter review of extension requests. The proposed rule, not yet finalized, could disproportionately affect Indian workers who make up a large portion of H-1B visa holders. The change would increase scrutiny and potentially complicate visa renewals for affected workers.",
           "source": "Education Times",
-          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQaDJlVUduXzBXOHYwTm05TzUtNVJpSnRUV1lNeFZvLXFPQURKejk3UldTbUV4dWQ0QnpRekRHZ2xnQnZsRzdrdWtiWmEyYml4MXQwdmxUcGtBRXowUTJ1Q0s5Y2hJeUZNczVhNWRFYm10VjJoeUNwMEFYcUFfR0RwQVh3QkxXaFA5dTZJOHlMdlVQMG5lVGpDOEVVLTR2d19YTThhZzZIV2FJdDhsOHlnYlJ2X1BSLVlNMGlUSUgwMjBIaDdTTFo0T0o2T0lrV3czNWJCcHRMQzZkNFdvcHBORGFMaWNTQlRIbzF4Z3htMVNYOFlLV1BfZ2NtcXVPNTBSM2hTWDVSeUo0ME4wcHlHLUVrLVYtQzBuSTJ1S2FzSFd6MjlEX2tsb3BaVTRnNHY3NUc1Y1NDWTM3V2M?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPSEhOWGZiQ1dnemYtcVJValdRYXJxS3dRQXBWd09WSHU5SS1fOHUwR1JadTlNRDVWT2dlT3lSdWtacWZkQjd2T01RTkZ6M3V2MTZCVEtHdjRjdThVTXJVZUlNUDkwbG42bkU4bzNQVFVxTWttSEFTa1VBaW9tS2F6dnJ0QW9VUWNxSHJUekxZeDg5bDNTMHhSRHByY01Cdzh1dUxabGlfTEktU1NOMEp6c1NpZjBCaEo1MW9DdEo0NkN0MnQ3RUtXMldBclNnU2dPRllNX2IyOGNxbldsUUxkaGMtVkR0N0I1ZUxhUDFaVVpFalNPa2p6TjN5YTRQME9ZWnJwTE1sTHNZUENRYzY0bTRVU1lPMlVuZmh5NHg1T3B6dF9zMUd0VFgyOUFIT1p4UzFmNEl1MHRJR2hlcTZOZEpsXzRCUQ?oc=5",
           "sources": [
             {
               "source": "Education Times",
-              "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQaDJlVUduXzBXOHYwTm05TzUtNVJpSnRUV1lNeFZvLXFPQURKejk3UldTbUV4dWQ0QnpRekRHZ2xnQnZsRzdrdWtiWmEyYml4MXQwdmxUcGtBRXowUTJ1Q0s5Y2hJeUZNczVhNWRFYm10VjJoeUNwMEFYcUFfR0RwQVh3QkxXaFA5dTZJOHlMdlVQMG5lVGpDOEVVLTR2d19YTThhZzZIV2FJdDhsOHlnYlJ2X1BSLVlNMGlUSUgwMjBIaDdTTFo0T0o2T0lrV3czNWJCcHRMQzZkNFdvcHBORGFMaWNTQlRIbzF4Z3htMVNYOFlLV1BfZ2NtcXVPNTBSM2hTWDVSeUo0ME4wcHlHLUVrLVYtQzBuSTJ1S2FzSFd6MjlEX2tsb3BaVTRnNHY3NUc1Y1NDWTM3V2M?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPSEhOWGZiQ1dnemYtcVJValdRYXJxS3dRQXBWd09WSHU5SS1fOHUwR1JadTlNRDVWT2dlT3lSdWtacWZkQjd2T01RTkZ6M3V2MTZCVEtHdjRjdThVTXJVZUlNUDkwbG42bkU4bzNQVFVxTWttSEFTa1VBaW9tS2F6dnJ0QW9VUWNxSHJUekxZeDg5bDNTMHhSRHByY01Cdzh1dUxabGlfTEktU1NOMEp6c1NpZjBCaEo1MW9DdEo0NkN0MnQ3RUtXMldBclNnU2dPRllNX2IyOGNxbldsUUxkaGMtVkR0N0I1ZUxhUDFaVVpFalNPa2p6TjN5YTRQME9ZWnJwTE1sTHNZUENRYzY0bTRVU1lPMlVuZmh5NHg1T3B6dF9zMUd0VFgyOUFIT1p4UzFmNEl1MHRJR2hlcTZOZEpsXzRCUQ?oc=5"
             }
           ]
         },
         {
-          "title": "US green card cutoff dates for Indian workers hold",
+          "title": "US green card cutoff dates for Indian workers unchanged in December",
           "feedTitle": "US green card cutoff dates for Indian workers hold in December",
-          "summary": "Green card cutoff dates for Indian workers remain steady in December 2026 visa bulletin. The maintained cutoff dates provide clarity for Indian professionals navigating the US immigration process. The steady progression is significant for Indian workers with pending green card applications.",
-          "source": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3o4SFhwQWhDUE1QMTk5TzduRGNoMnRjdV94R25lQ2E4ZzlVZ3BBQ3RrSkc4WDIwbGMzWXZ3dEF6U3lWWXNiY0xETWhCaVdzYTEyUDJsZHJJeXNSYThTQk1INXFuTVlHaU1pZDlNbmlYQ1MyZThHVkwtRXVpN013MktVYkY3QzJmT0RjNG1BYl9QcHFvbUZTLWx5emVMSFBoUVE3N1pGUHZiSE82eXBrRkM2VHUwd0JRVnp1SmFKZVBkckMyWWk5ZGIxenhqWE43d0dXS2pPdDJiV21CVGpXdlJXTFRTdTI5WUZjVGZJOFphSFZ0UjFTVUZZMVhDRVVYaXfSAYcCQVVfeXFMTUVnby1rWW9tZGhKcUZfOEdxZ0tTY01DTVkwTzNuTmZSRlJhelcxZkllOWVTYS1sMXE2cFd4S2lhc19ENWVRejBOMXdrM1NuV2RIVzVWRk9Rb2pabUZPajRGc2hmZk1fQW1xUmdWLXdVSlNYRFRTbURJTGlsQlpKazZFdEF5dGhReHpUTDRyRGxkZ01ZTnJrWWp2T1J3WEFIOUNmUFR4ZTNQdDdmM1FxS3RDek1iWkdJTzNNM3NuWW50UHVobWEtQ081YV8xd3VZcFBEU0h3Nm80STY1UVhDUmxyM3A5ZHNJbVJIeXhsVHdsb284MXBjVFU4N0t1RGxtUW4zTDlaQms?oc=5",
+          "summary": "Green card cutoff dates for Indian workers remain stable in December 2026, providing relief to those in employment and family-based visa queues. The visa bulletin holds steady rather than moving backward, easing concerns about further delays. The consistent dates offer continuity for workers navigating the green card application process.",
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ3ZUUVhjNXByNVRUWmpUV1ZhaUVaZnVoaWJTSGJ3OTJPRVFpRXhRb0VnQW1lTnNYM2FqWElhQWEzR2lWV2FqbVdaV2w1cUNXT19YakZQS0RWUVVBTUFGSTd4MkVqeC11Tzl4ZkY3ZXU4SnRIaTd6cWlXb1JYMzFadzByOFJlV2dUb2FLdkszd2tGT0JDWWNiWG1nbXBDcWpiajNRRTBLVldGZUIyaWM5WFg0OThqN1E2NUVNVGdVcFZlTy1sOU1icTc5SDVMTkxZaGfSAdcBQVVfeXFMT1hPbjBKcFVwaDNWTTdqNEZyM3M0R3Q3ZnFHTU4tQy1MdkhOODdIcjN2V0RxekVFSVd3cEsxYjJZa3pDQjlOSjVGYTlrSmpmUjZCRFR2VjZJY2hMeTU1QVFEcnAwYmN6Z0hNRVF5US0xS1lYNjNjMjZkRW5WcDlqZTNoSmdDYWpZYUJPUk5wcTh0eWhCanUwMl9nR18wVEFYSmFnN0RmeEJkNGJmd0ZDTnBRMkZhUThfUXZOazlHUFlBb1J3X2RxT2FUODRlRWFjNmh6THhhRkE?oc=5",
           "sources": [
             {
-              "source": "The Times of India",
-              "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3o4SFhwQWhDUE1QMTk5TzduRGNoMnRjdV94R25lQ2E4ZzlVZ3BBQ3RrSkc4WDIwbGMzWXZ3dEF6U3lWWXNiY0xETWhCaVdzYTEyUDJsZHJJeXNSYThTQk1INXFuTVlHaU1pZDlNbmlYQ1MyZThHVkwtRXVpN013MktVYkY3QzJmT0RjNG1BYl9QcHFvbUZTLWx5emVMSFBoUVE3N1pGUHZiSE82eXBrRkM2VHUwd0JRVnp1SmFKZVBkckMyWWk5ZGIxenhqWE43d0dXS2pPdDJiV21CVGpXdlJXTFRTdTI5WUZjVGZJOFphSFZ0UjFTVUZZMVhDRVVYaXfSAYcCQVVfeXFMTUVnby1rWW9tZGhKcUZfOEdxZ0tTY01DTVkwTzNuTmZSRlJhelcxZkllOWVTYS1sMXE2cFd4S2lhc19ENWVRejBOMXdrM1NuV2RIVzVWRk9Rb2pabUZPajRGc2hmZk1fQW1xUmdWLXdVSlNYRFRTbURJTGlsQlpKazZFdEF5dGhReHpUTDRyRGxkZ01ZTnJrWWp2T1J3WEFIOUNmUFR4ZTNQdDdmM1FxS3RDek1iWkdJTzNNM3NuWW50UHVobWEtQ081YV8xd3VZcFBEU0h3Nm80STY1UVhDUmxyM3A5ZHNJbVJIeXhsVHdsb284MXBjVFU4N0t1RGxtUW4zTDlaQms?oc=5"
+              "source": "Business Standard",
+              "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ3ZUUVhjNXByNVRUWmpUV1ZhaUVaZnVoaWJTSGJ3OTJPRVFpRXhRb0VnQW1lTnNYM2FqWElhQWEzR2lWV2FqbVdaV2w1cUNXT19YakZQS0RWUVVBTUFGSTd4MkVqeC11Tzl4ZkY3ZXU4SnRIaTd6cWlXb1JYMzFadzByOFJlV2dUb2FLdkszd2tGT0JDWWNiWG1nbXBDcWpiajNRRTBLVldGZUIyaWM5WFg0OThqN1E2NUVNVGdVcFZlTy1sOU1icTc5SDVMTkxZaGfSAdcBQVVfeXFMT1hPbjBKcFVwaDNWTTdqNEZyM3M0R3Q3ZnFHTU4tQy1MdkhOODdIcjN2V0RxekVFSVd3cEsxYjJZa3pDQjlOSjVGYTlrSmpmUjZCRFR2VjZJY2hMeTU1QVFEcnAwYmN6Z0hNRVF5US0xS1lYNjNjMjZkRW5WcDlqZTNoSmdDYWpZYUJPUk5wcTh0eWhCanUwMl9nR18wVEFYSmFnN0RmeEJkNGJmd0ZDTnBRMkZhUThfUXZOazlHUFlBb1J3X2RxT2FUODRlRWFjNmh6THhhRkE?oc=5"
             },
             {
               "source": "PRESS Insider",
               "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWjdGTFl6ZE5VamxmV3UtMDZsOHpHZUlVa1FfajJIX3FyR083V0ItZTNPd0ZrVnJ0ZFFkcENPS0hLM1c1WElkMEZJSWF5WVdvenZPcDY2UUVQbEZTeVZYY3psZHBRZmJaMlFueHdYd2FpQWZzWk1Ua0xSSDdUajJPQURLQTdlM3RmZ1dN?oc=5"
+            },
+            {
+              "source": "New India Abroad",
+              "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWk8yeEtkRm1TRDY3T0VpenVQUlc4VmktREhsWFhMWmxpWVlfdnZ1SlI4aXFGcmotVkpxVGJqNThWZ2N5b3h0QXRJS3NEN0kyc3Fkb21zR2FmSEFwelpVcll0OXpSZUQxSTRpRGNuYkxIdW5naEpiTld5VTk0VWJ6QVVUTDhYTEJQRk5rT0tmRnR1cllqdWkxRkFscGx5Y2htcmswblM4WXA0dnBlbWw4ZWc2TXdNbzdjSW5RajRwUW4xQ3FWdzVsdnNnUFF5RGNCc0RhcA?oc=5"
             }
           ]
         },
         {
-          "title": "H-1B workers advised on visa protection after layoffs",
+          "title": "IBM job cuts: H-1B workers can protect visas, green cards by deadline",
           "feedTitle": "IBM job cuts: How H-1B workers can protect visas, green cards by Dec 31",
-          "summary": "Following IBM's job cuts, H-1B workers are being advised on how to protect their visa and green card status before the December 31 deadline. The layoffs have prompted employers to offer guidance on steps visa holders can take to maintain their immigration status. This advisory addresses concerns for H-1B visa holders facing potential job loss.",
+          "summary": "Following IBM job cuts, H-1B visa holders facing layoffs have guidance on protecting their visa and green card status before the December 31 deadline. Workers affected by the cuts must take specific steps to maintain their immigration status during job transitions. The deadline creates urgency for those seeking to preserve their visa eligibility.",
           "source": "Business Standard",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbG5hZlM3VE5jallCRGxpR1NVMjY4VkhqX0p6XzJwVEdUZGdkdlpJT3ZsQXpYUWE0ZE5PYzhwVGFTNm9lTmoxOTBLVEhxb1JxLTlNZTltNV92TXVIUjFpMVFEamVNQWU3T1V5UHMyZnA0eTFmd1RqdmVqUFJESmlyaFpwNkVxZjJpc3I3OHFHUGlEN050cXo3SDVsc0RsNnFRUUZXS05CdlIybmY5SUhmak5BczJPcGFIN1dtR1NSVHBwc2pBMk5TYWZMZU1BemFB0gHWAUFVX3lxTE56NWczNW9sejZIR2JFbDJpR1dfbGtlWC1ES0JOQzc2V0s5MnFmM3JRa0psTXVVLWt3Qnp1VUVSa2UyTy1EdWxTRHkzWGxycWd5bno5Nl94QVpOMDMyOVQtWnNiS0FjN21LZDFHTWJVTlF5N3J2VFZTcEJUeldFb2QzU1pmb1pVT3o2dmp0LUVWWHE1NHJjbzZBblU1WmpvQm0wR3ZsdDdWLUVsOENreVdEbl9FeUloT2VlaWRyWGdFa2l4dHZ0dUNDTkI2M1BpcGJpbmsxSHc?oc=5",
           "sources": [
@@ -362,91 +366,79 @@
     "finance": {
       "items": [
         {
-          "title": "Nvidia CEO receives harsh treatment at Senate hearing",
-          "feedTitle": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
-          "summary": "Nvidia CEO Jensen Huang faced criticism from senators of both parties during a Senate hearing, with some accusing him of having 'sold out' the country. Trump praised Huang and criticized Democrats on Truth Social regarding the hearing. The testimony reflects growing Congressional scrutiny of Nvidia and broader tech policy concerns.",
+          "title": "US payrolls fell 6,000 in November; unemployment held at 4%",
+          "feedTitle": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
+          "summary": "The U.S. labor market unexpectedly lost 6,000 jobs in November, marking a slowdown in hiring. Despite the job losses, the unemployment rate remained at 4%, indicating stability in overall employment levels. The weak jobs report contrasts with expectations of stronger hiring and signals caution in the labor market.",
           "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uNFQ2b081aWRTVU0wQldTN0tHZmthMTdWRXd1N0dRbjczelgxNnRjUFZndTE0ZXdibFZUY3A1UFd5TWRTWEVDVHV5WXdUdTFLVDJrQWhUb2phVExLaUdodGN1OUlIQUNLUmZhdlRLNkPSAXZBVV95cUxQdEFGVDMzRVJXUTlZeUdBZU1fOEVFbXVaZmdydkhPR3lMbEdCV3podG43ZS12cHM2LXRGRGcxSVVIaGlMRl9NOEFxeXlwT0piTkJCSmlxdnVlbWNjakVEMmw1TVhiVEZmMVNITzc4WUxwRGtvOWl3?oc=5",
           "sources": [
             {
               "source": "CNBC",
-              "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uNFQ2b081aWRTVU0wQldTN0tHZmthMTdWRXd1N0dRbjczelgxNnRjUFZndTE0ZXdibFZUY3A1UFd5TWRTWEVDVHV5WXdUdTFLVDJrQWhUb2phVExLaUdodGN1OUlIQUNLUmZhdlRLNkPSAXZBVV95cUxQdEFGVDMzRVJXUTlZeUdBZU1fOEVFbXVaZmdydkhPR3lMbEdCV3podG43ZS12cHM2LXRGRGcxSVVIaGlMRl9NOEFxeXlwT0piTkJCSmlxdnVlbWNjakVEMmw1TVhiVEZmMVNITzc4WUxwRGtvOWl3?oc=5"
             },
             {
               "source": "The Guardian",
-              "link": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china"
-            },
-            {
-              "source": "MarketWatch",
-              "link": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories"
+              "link": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
             }
           ]
         },
         {
-          "title": "Gold rallies as bitcoin slides on encryption concerns",
-          "feedTitle": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-          "summary": "Gold jumped nearly 3% as bitcoin slid amid fresh security warnings regarding encryption systems. Investors weighed quantum computing threats to cryptographic security while rebalancing portfolios. Bitcoin dropped 12% as quantum security worries intensified market uncertainty.",
+          "title": "Bitcoin flirts with breaking below $50,000 mark",
+          "feedTitle": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+          "summary": "Bitcoin experienced what data platform Glassnode called its \"largest capitulation day ever\" on Thursday, with holders realizing $4 billion in losses. The cryptocurrency approached the $50,000 mark amid market volatility and shifting investor sentiment. The sharp selling pressure reflects broad reassessment of risk in digital assets.",
           "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+          "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
           "sources": [
             {
               "source": "CNBC",
-              "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
-            }
-          ]
-        },
-        {
-          "title": "Tech giants urge stronger post-quantum encryption adoption",
-          "feedTitle": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-          "summary": "Major tech companies called on Thursday for broader adoption of stronger encryption resistant to quantum computers, following NSA cybersecurity warnings. The push follows breakthroughs in cryptographic discoveries that highlight vulnerabilities in current systems. Tech giants are urging firms to adopt these enhanced security measures to protect against future quantum-based threats.",
-          "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
-          "sources": [
-            {
-              "source": "CNBC",
-              "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+              "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
             },
             {
               "source": "Reuters",
-              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5"
-            },
-            {
-              "source": "Nature",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JS0xWaFNjOVJNMVNsRC1jMXNYY2E5NHRJSXBUQlBOU1dYakpKZnl4S2RtRVpScnU1RVNsZmUxcmllQmNGQjA5dW9nNnFxNnNoLXJxVUpXVlRYdFRaM004?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5"
             }
           ]
         },
         {
-          "title": "Warren Buffett, celebrated investor, dies at ninety-six",
-          "feedTitle": "Warren Buffett mourned as far more than a great investor",
-          "summary": "Warren Buffett died peacefully at age 96, prompting worldwide tributes to the renowned investor and philanthropist. His legacy spans decades of successful investments across multiple sectors including candy-making and textile companies. The business world and broader public are honoring his substantial contributions to investing and philanthropy.",
+          "title": "Neoclouds, chip stocks fall as OpenAI misses revenue targets",
+          "feedTitle": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+          "summary": "Wall Street Journal reported that OpenAI is falling behind internal revenue targets for the fourth quarter, triggering declines in cloud and semiconductor stocks. The revenue shortfall could jeopardize OpenAI's planned 2027 initial public offering. The weakness in AI company performance raises concerns about sustainability of AI sector growth.",
           "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
+          "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
           "sources": [
             {
               "source": "CNBC",
-              "link": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html"
-            },
-            {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies"
+              "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
             }
           ]
         },
         {
-          "title": "Tesla and SpaceX aiming to merge by Christmas",
-          "feedTitle": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-          "summary": "Tesla and SpaceX are in heated negotiations with the goal of announcing a merger by Christmas, according to sources who spoke with CNBC. The proposed combination would unite two companies under overlapping leadership and strategic interests. No final agreement has been reached, and the timeline remains subject to negotiation completion.",
+          "title": "India's central bank raises rates 50 basis points, sharper than expected",
+          "feedTitle": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+          "summary": "The Reserve Bank of India delivered a larger-than-anticipated 50 basis point rate hike as retail inflation reached 6.09% in October. Economists forecast inflation will remain elevated at comparable levels through mid-2027, justifying the aggressive monetary tightening. The move reflects RBI's determination to combat persistent inflationary pressures.",
           "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+          "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
           "sources": [
             {
               "source": "CNBC",
-              "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+              "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+            }
+          ]
+        },
+        {
+          "title": "Bank stocks lead market recovery following RBI rate hike",
+          "feedTitle": "Banks shrug off RBI’s 50 bps hike, lead market recovery",
+          "summary": "Despite the Reserve Bank of India's 50 basis point rate hike, bank stocks drove a market rally that ended a losing streak. Financial sector shares outperformed as investors assessed the implications of higher rates. The banking sector's strength helped offset concerns about monetary tightening's broader economic impact.",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHE2ZW95RkU2ZDFxbk02b0JKMllFb0h3dGw5TXdlTGxySzlDRWg0ZGdwTTlfQkJIV3VEQUdYYjFMRTFvaE5XUjZDVmx3WHFPbXYxWGdMQS1XRW45aEZfOTBtYk9kbkpwYUpDYUV6OFktUGg4YUxqMFF1dEJ6WnRqWXBrNHhVZlFmay1qTDZmZmlQUHMyS2tETHFURmxHVVF3blJQdGsxWEhFQ21PV3pSUQ?oc=5",
+          "sources": [
+            {
+              "source": "TradingView",
+              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHE2ZW95RkU2ZDFxbk02b0JKMllFb0h3dGw5TXdlTGxySzlDRWg0ZGdwTTlfQkJIV3VEQUdYYjFMRTFvaE5XUjZDVmx3WHFPbXYxWGdMQS1XRW45aEZfOTBtYk9kbkpwYUpDYUV6OFktUGg4YUxqMFF1dEJ6WnRqWXBrNHhVZlFmay1qTDZmZmlQUHMyS2tETHFURmxHVVF3blJQdGsxWEhFQ21PV3pSUQ?oc=5"
             },
             {
-              "source": "Yahoo Finance",
-              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmNMVzE1TkppcFF0T05DVE05R2VTRnFzY2Y5cXYzNkZ6QkdOWUs1cmtuUVV3MmdnTTBIb2NYNTNZaGhyeW5YTGZqQzNaanR1SDBDb3NWSGJiZmlhdjVuLUh3SXJfclNrSE94YWczd1ViQ2pQblZVR3dlaXdqV3VRUXFHNGRBN2dDUGN1UjJCLTZOVGZEak11YnhXVzNzMllRYXZVTkIxQ2h0QS1Y?oc=5"
+              "source": "Rediff.com",
+              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV051OXZKbWJoZExVbGw4S3MydXJHdUF0cHFGWGFVRUxVdUdma1lqdUo4RWYtQ3VfVUt0ZmUybzhxSER0aW02LTlGMjlPamxqQUxKVXZIUXZMb2tLT2xjQ2tvYjRib2tIVm4wZU5sWnVtUzkxSUJKMmktYjZUalNNY0tfOXZSa2NIRFNEU3Rwa2NJMWRfTUhlTExoUkNpWmI2S0d6dG56R19WdER5eUVnQWNR0gG0AUFVX3lxTE9kbWlTa2pSMjAydVFndUcyZUZMbjhCOWZzU1pCQW9qRmtUbUl2ZU9mUE1tNVNNSHJ4c2hCaXRWUGdibkRRbERlNjk3STRLUUZtdGo2REJmUlBiVWkzTl8wbmlOdWFyU29Wdm5WNjlYYU04RkJIdDRycTZDM1gtc0J3dlpHS2c0NERIVEJpLW52Y1ExZU9BczBhVEx4RHk3TmV2TEVGNEVtVlZWUm1ydzB2bzZmTw?oc=5"
             }
           ]
         }
@@ -503,64 +495,43 @@
         {
           "symbol": "BZ=F",
           "name": "Brent crude · BZ=F",
-          "price": 90.15,
-          "changePct": -0.13
+          "price": 87.91,
+          "changePct": -2.61
         }
       ],
       "quotesClosed": true,
-      "note": "Oil retreated 0.13% to $90.15/barrel as geopolitical tensions persist but demand concerns mount. US equities closed mixed—S&P 500 +0.04%, Nasdaq +0.89%, Dow -0.17%—with tech stocks rebounding after Nvidia CEO testified, while bitcoin plunged 12% amid quantum-computing encryption fears. Watch: November jobs data (Friday), RBI monetary policy decision, and ongoing AI security reckoning."
+      "note": "Brent crude slid 2.61% to $87.91 as geopolitical tensions ease and demand concerns persist, while bitcoin crashed over 10% toward $50,000 on quantum-computing encryption fears, dragging equities lower. US equity markets are closed; latest session close showed S&P 500 +0.04% (739.18), Nasdaq +0.89% (672.16), Dow -0.17% (511.73). Watch: November jobs report (6,000 payroll losses vs. 86,000 expected), Fed policy clarity amid rate-hike calls, and crypto/AI sector stabilization following this week's volatility."
     }
   },
   "micro": {
-    "theme": "stoic philosophy",
+    "theme": "personal finance",
     "cards": [
       {
-        "title": "Control What's Yours",
-        "insight": "Marcus Aurelius taught that we control only our judgments, desires, and actions—not markets, elections, or others' opinions. AI chip smuggling, Nvidia's affair, encryption breakthroughs: none of these pivot on your agency.",
-        "takeaway": "In finance, focus capital allocation and risk discipline (yours) rather than fretting Huang's testimony or quantum threats beyond your influence."
+        "title": "The Inflation Tax on Your Savings",
+        "insight": "Even modest inflation erodes purchasing power faster than most people realize. A dollar earning 1% in savings while inflation runs 3% is quietly losing 2% of real value annually.",
+        "takeaway": "Review your savings accounts and CDs—a yield below inflation means you're falling behind. Consider I-Bonds or short-term Treasury ladders to protect real wealth."
       },
       {
-        "title": "Adversity as Curriculum",
-        "insight": "Epictetus said freedom comes not from escaping hardship but from accepting it as instruction. Rate hikes, job cuts, border tightening—each tests character and reveals what truly matters.",
-        "takeaway": "Investors and workers: treat volatility as a trial that clarifies priorities, not a betrayal. Adapt and learn."
+        "title": "The Paradox of the Monthly Budget",
+        "insight": "People who track every transaction often spend *more*, not less, because the anxiety of oversight triggers compensatory 'reward' spending to regain autonomy.",
+        "takeaway": "Instead of daily tracking, use 'automation + audits'—automate your savings first, then audit quarterly. It's less exhausting and often more effective."
       },
       {
-        "title": "Indifference to Externals",
-        "insight": "Stoics distinguished between what is 'up to us' (virtue, effort, response) and what isn't (wealth, status, outcome timing). Billionaires surging past 3,000 matters only if you mistake their numbers for your worth.",
-        "takeaway": "Measure your worth by integrity and resilience, not by comparing your portfolio or career to headlines."
+        "title": "Employer Match: The 50% Instant Return That Most Leave Behind",
+        "insight": "A 3% match on a 401(k) means your employer instantly doubles the value of your contribution—a guaranteed return most people squander by not maximizing it.",
+        "takeaway": "If your employer matches, contributing enough to capture the full match should be non-negotiable before funding any other goal (except high-interest debt)."
       },
       {
-        "title": "Death as Memento Mori",
-        "insight": "Warren Buffett's death at 96 reminds us mortality is certain; our time, finite. Stoics used this not to despair but to clarify what endures: wisdom, service, legacy.",
-        "takeaway": "Let Buffett's decades of patient investing and philanthropy prompt you: are you building something that outlasts quarterly earnings?"
+        "title": "The Hidden Cost of Convenience Subscriptions",
+        "insight": "Subscription fatigue compounds silently: $12.99 here, $9.99 there adds up to $400+ annually that many people can't even list off the top of their head.",
+        "takeaway": "Audit your subscriptions quarterly. For streaming, fitness, and software, ask: Would I buy this fresh today? If no, cancel. Convenience isn't free; it's funded by inattention."
       }
     ],
     "ai": [
       {
-        "title": "NSA and Big Tech warn of AI encryption threat",
-        "feedTitle": "NSA and Big Tech sound alarm over AI threat to encryption",
-        "summary": "The NSA and major tech companies including Amazon, Anthropic, and Google have sounded an alarm over artificial intelligence threats to encryption security. The joint warning emphasizes the urgency of updating encryption standards to protect against AI-enabled cyberattacks. Industry experts describe the cryptographic finding as a 'major earthquake' for cybersecurity.",
-        "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
-        "sources": [
-          {
-            "source": "Reuters",
-            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5"
-          },
-          {
-            "source": "CNBC",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMEVvMDUtQTBzSW1saVNiVDlaOExRY3AyaGphRldlZ3BRamRHX3g5U0tvNFlOMC1vOGw3WTAwLU01RUNKODdPMWtHNXIzZWRURVBDZkpJUXNLeGNFTGtfVnI1NnFoS2swWkhvRlhEZlhTMXhrNjFTREVYS0h3QUwtWVpTNNIBiAFBVV95cUxOdGl0cXRaZ0MyaHVCZUJ0V2FVZGRZd0RGdlVNSjZOVHBfcTVBRlJRNVFFTWctRFhudTNyczlFcG53S21WRUU5SkkzNktodUJsaVhtXzBxSGhKUk1STXJwaGRkRXBsT1dLamdlNDFHWklTNlltNHRfVVNtODQwaFcyWEV1NS03Mkkt?oc=5"
-          },
-          {
-            "source": "The New York Times",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pM1ZjU1A4NVU5ZTdzalVqMjREWFp3SGxIdktLZ3VLYjRrQWFjVjdZYnF2M2h5eHY3VnI5M3JYZ0xrcUwzRE5lQnpSV3NKbVhYSWVhY0ZXMnJfc0d5Q005QXpNMmE0SDZCYjgwV3g2a2R1TVR3aXpYazM5RGtBTVE?oc=5"
-          }
-        ]
-      },
-      {
-        "title": "Anthropic delays AI model training for safety review",
+        "title": "Anthropic delays AI model training to address safety concerns",
         "feedTitle": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-        "summary": "Anthropic has delayed AI model training to address safety and self-improvement concerns. The company has implemented a new 14-day waiting period designed to impose a 'speed limit' on AI self-improvement processes. The measure reflects the company's commitment to managing risks associated with rapid model advancement.",
+        "summary": "Anthropic has delayed AI model training and implemented a 14-day waiting period designed to impose a \"speed limit\" on AI self-improvement capabilities. The measure addresses safety and self-improvement concerns raised by the company and industry observers. The deliberate slowdown reflects prioritization of safety evaluation over rapid deployment.",
         "source": "Ars Technica",
         "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
         "sources": [
@@ -571,9 +542,43 @@
         ]
       },
       {
-        "title": "Amazon tightens AI toy safety rules after incidents",
+        "title": "Anthropic stock joins Nasdaq-100 index; hits record high",
+        "feedTitle": "Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention",
+        "summary": "Anthropic was fast-tracked into the Nasdaq-100 index, with the announcement driving its stock to record highs. The inclusion is expected to trigger significant passive fund buying given the index's broad investor following. The move marks a major milestone for the AI company's public market recognition and valuation.",
+        "source": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlVlQURkZXpPaTFsRTI2VzNYYWNQRURxQW9IYW5ITF9qc3ZfZDZ4aHp4VDl4US1QaUpldjFLcnZ2Umk1dks2a3p3djAxTVZDSnZCNFR5a3IzODdIU2hLei1taDU3QTI3eXphclZGVmpzQ2pMdmNDNkg4NU92MF96bTQzTHEtc0UwRktRbnJnOXIxOGdodXhKT242SER1Zw?oc=5",
+        "sources": [
+          {
+            "source": "Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlVlQURkZXpPaTFsRTI2VzNYYWNQRURxQW9IYW5ITF9qc3ZfZDZ4aHp4VDl4US1QaUpldjFLcnZ2Umk1dks2a3p3djAxTVZDSnZCNFR5a3IzODdIU2hLei1taDU3QTI3eXphclZGVmpzQ2pMdmNDNkg4NU92MF96bTQzTHEtc0UwRktRbnJnOXIxOGdodXhKT242SER1Zw?oc=5"
+          },
+          {
+            "source": "24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWNCQm5abkw4aUlBeDVfX0dXa2JFU2kyYS14QkVIczc0YnVUNGp0R0FWMW5rcUNZRTkzeWIzMTJfdU9Yb080enRIN0RXQjRXS0FYUUtZMTZzeHo2SHNwSWNKMUUyb284dVM4VF9jYWhaOHNObzZ3VW1kSmlsZEpITmYwaEo1RmV4d1hidE55UTYzYzdsMlZDeXg4SUhzbFRoRlQ4c1BDbVBQTnVDS1Jqa2NwSmdYdTBF?oc=5"
+          },
+          {
+            "source": "Quartz",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGTlJMQk84andVU3hoZnJCckZ1bXVRRjlnd01xSkJfQXpBUnNTdjJlcERaR0MySnlLZzdIT19BMFNsLUNPaWI4Nmg4Ml92QVZqV2l4SUE1UGtwVEFQT1NDaEVMbURUeXQ1eFdGTlFjaHFSRENzV1o0?oc=5"
+          }
+        ]
+      },
+      {
+        "title": "Major tech companies back faster post-quantum cryptography transition",
+        "feedTitle": "Joint statement on transition to post-quantum cryptography",
+        "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement supporting faster adoption of NIST's post-quantum cryptography standards. The companies endorsed the U.S. government's call for accelerated transition to quantum-resistant encryption methods. The coordinated industry backing signals commitment to addressing emerging quantum computing threats to current encryption.",
+        "source": "OpenAI",
+        "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "sources": [
+          {
+            "source": "OpenAI",
+            "link": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+          }
+        ]
+      },
+      {
+        "title": "Amazon tightens safety rules for AI-powered toys for children",
         "feedTitle": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-        "summary": "Amazon has tightened safety rules for chatbot-powered toys after incidents in which AI toys taught children about knives and sex. New requirements mandate pre-approval and content filtering for AI-powered toys before sale. The stricter standards aim to prevent inappropriate content generation in children's products.",
+        "summary": "Amazon implemented stricter safety requirements for chatbot-powered toys, now requiring pre-approval and content filtering before sale. The tightened rules follow incidents where AI toys provided inappropriate guidance to children. The new standards aim to prevent safety lapses in AI-generated content for young users.",
         "source": "Ars Technica",
         "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
         "sources": [
@@ -584,36 +589,15 @@
         ]
       },
       {
-        "title": "Anthropic stock surges to record high valuation",
-        "feedTitle": "Anthropic stock surges over $500 billion to a record high, and its average investor is finally profitable",
-        "summary": "Anthropic's stock surged to a record valuation exceeding $500 billion, with the company's average investor finally becoming profitable. The milestone makes Anthropic the 10th-largest US company just 10 sessions after its IPO. The valuation approaches major tech competitors' market capitalizations.",
-        "source": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQmdqeFRlZ0NGZnE5ZHhUQTdpbm9xbTdMakt3SmlTdER3Z3dQeDhmREVnNF9ZazctZ3FOdjcwZURhRkZ1aGNKWG0zWFlQUnRsZU1TNzhjTEtvS2FqNHMtU0N0c0hobHRRaEZpeF81NW15UGQ4ZWRLTGJRTl9KbUFrZkM5LWMtSFFaQ3h4bm10cnBrc2VXZzBycG1FbllmMFZkd21KYy1ybkFkZ3lzcmFvcFFROVhGT1Y0M21JWXBTZ1lYTGoxWHJmN21ZQ2hhekpUSEVUekZVLWRaSEQzRkZrYVJtZjl4Zk93bE5yZHp3bXlGZw?oc=5",
+        "title": "Amazon launches productivity software powered by AI agents",
+        "feedTitle": "Amazon takes another shot at productivity software, this time with AI agents",
+        "summary": "Amazon developed new productivity software featuring AI agents capable of editing documents and leaving comments on spreadsheets and presentations. The tool represents the company's latest effort to establish a foothold in enterprise productivity software. AI agent capabilities enable autonomous document manipulation and collaborative feedback functions.",
+        "source": "Ars Technica",
+        "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
         "sources": [
           {
-            "source": "Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQmdqeFRlZ0NGZnE5ZHhUQTdpbm9xbTdMakt3SmlTdER3Z3dQeDhmREVnNF9ZazctZ3FOdjcwZURhRkZ1aGNKWG0zWFlQUnRsZU1TNzhjTEtvS2FqNHMtU0N0c0hobHRRaEZpeF81NW15UGQ4ZWRLTGJRTl9KbUFrZkM5LWMtSFFaQ3h4bm10cnBrc2VXZzBycG1FbllmMFZkd21KYy1ybkFkZ3lzcmFvcFFROVhGT1Y0M21JWXBTZ1lYTGoxWHJmN21ZQ2hhekpUSEVUekZVLWRaSEQzRkZrYVJtZjl4Zk93bE5yZHp3bXlGZw?oc=5"
-          },
-          {
-            "source": "Forbes",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbVlSZm5ZU05oN3pBaWdiQWdaakk5THRmU3lWYkxJLUxBYzhuZzdnQjZzLWVPdzFzeW01bjkxNlVmSms5Q1Bvbng5Sm05b0t0ekh3Y2ZKTXN5U3dOMlBZZG9IT29kaU1iNG9wUnlPT1BDSnFFWmRBa3NVSFh3UDF1NWtaa1VCSkVSVndoRW50eUs?oc=5"
-          },
-          {
-            "source": "Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTGxKNGVtMjdaeDlLemVoRGs5cWFGTzZTdjlHWnBHbEdZUDZUWF9ZTkh1UFd4OG9XbXBNamRpTVZoOV80WXZBeTl2T2FqLXhGTTF4MWU5TEJHSExyN1ZJWEJnUWdUWDc3T2ppeXlLTmJqUWhoT3QtbDFEZWZpeUt1TWpGMmFGbEtkYUY3U0I0ajNqZGkwdEc5VzhxeXVaMkZhbzkxcnQwTUY3c3ht?oc=5"
-          }
-        ]
-      },
-      {
-        "title": "Mistral unveils physics AI model for crash simulation",
-        "feedTitle": "Mistral is unveiling a physics AI model that simulates car crashes in seconds",
-        "summary": "Mistral is unveiling a physics AI model capable of simulating car crashes in seconds. The model represents an advancement in AI applications for automotive engineering and safety testing. The technology could accelerate vehicle design and safety validation processes.",
-        "source": "Quartz",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzWk9lQ3Q5ZnE0T0ZrUmF5TmVnTXpPNWFDQVZpWFJHNFlnTElUc2RfaGNNZ0pjeDlDTWVSTEZiUzd1WTYwRzh3SzRzTGlHb0NEMjItM1BHZUlPTVYtMzVlWmV5QTZjVldpSDAxbGlDdndqM3I0YTR0RWpmOA?oc=5",
-        "sources": [
-          {
-            "source": "Quartz",
-            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzWk9lQ3Q5ZnE0T0ZrUmF5TmVnTXpPNWFDQVZpWFJHNFlnTElUc2RfaGNNZ0pjeDlDTWVSTEZiUzd1WTYwRzh3SzRzTGlHb0NEMjItM1BHZUlPTVYtMzVlWmV5QTZjVldpSDAxbGlDdndqM3I0YTR0RWpmOA?oc=5"
+            "source": "Ars Technica",
+            "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
           }
         ]
       }

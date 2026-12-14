@@ -1,190 +1,178 @@
 {
-  "generatedAt": "2026-12-13T02:09:41.363Z",
+  "generatedAt": "2026-12-14T02:05:40.530Z",
   "location": "St. Charles, MO",
   "weather": {
-    "high": 60,
-    "low": 41,
-    "highC": 16,
-    "lowC": 5,
-    "precip": 57,
-    "wind": 19,
-    "sunrise": "7:10 AM",
+    "high": 47,
+    "low": 32,
+    "highC": 8,
+    "lowC": 0,
+    "precip": 6,
+    "wind": 9,
+    "sunrise": "7:11 AM",
     "sunset": "4:40 PM",
-    "now": 51,
+    "now": 37,
     "nowLabel": "Overcast",
     "alerts": [
       {
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 12 at 12:45PM CST until December 14 at 6:00PM CST by NWS St Louis MO"
+        "headline": "Winter Weather Advisory issued December 13 at 12:13PM CST until December 14 at 6:00PM CST by NWS St Louis MO"
       }
     ],
-    "label": "Heavy drizzle",
-    "emoji": "🌧️"
+    "label": "Overcast",
+    "emoji": "☁️"
   },
   "watch": [
-    "ECB rate decision (Thursday) and BoE/BoJ decisions this week—markets pricing in hawkish holds amid persistent inflation signals",
-    "Oracle and Micron earnings (Mon-Tue) as tech sector grapples with AI capex sustainability questions",
-    "Trump-Xi bilateral dinner Tuesday at G20; watch for trade deal announcements and tone on tariffs/China tensions"
+    "G20 summit in Miami this week: Trump expected to sign Vietnam trade deal and meet Xi on Nvidia/China tensions and rare earths; Modi bilateral also scheduled",
+    "Central bank decisions: ECB, BoE, and BoJ rate calls could reshape currency and equity flows after Fed's hawkish December hike signal",
+    "December Visa Bulletin and H-1B wage rule go live Feb 2027: Indian IT stocks volatile; watch Indian professionals' job market shifts and wage inflation impact on US tech hiring"
   ],
   "tabs": {
     "local": {
       "items": [
         {
-          "title": "Deadly attack on Milwaukee mosque highlights rising Muslim threats",
-          "feedTitle": "Milwaukee's Muslim community reeling after mosque shooting",
-          "summary": "A deadly attack occurred outside a mosque in Milwaukee on Friday, underscoring an intensifying climate of threats and harassment directed at Muslims in the United States. The incident represents a significant moment in what has been a year marked by both trauma and triumph for Muslim Americans. The attack draws attention to ongoing security concerns and discrimination facing the Muslim community.",
-          "source": "NPR",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6074594/milwaukees-muslim-community-reeling-after-mosque-shooting",
+          "title": "Trump prepares to host G20 summit at Doral resort",
+          "feedTitle": "What to know as Trump prepares to host G20 summit at Doral resort",
+          "summary": "President Trump is preparing to host the G20 summit at his Doral resort in Florida. The event is expected to bring world leaders to South Florida on Monday. According to Vice President Vance, the Trump administration is signaling \"the era of globalism is over,\" marking a shift in diplomatic approach during this international meeting.",
+          "source": "CBS News",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGlZNG5OMlFyalV6QU5rb3kzcDlFVVVQcTBscmx2WDNJS2VFT1g0LTRSNkEtYjQxa3c1WEFCMnVwSURDLWp5X2ZjT1U5Zlczbk56UDFkaFR1TmZiXzNHN0o3UHlpT25WWkJVR0JYQ1RRUHJRVXVMakdBb3BFcGpQRk80OXo?oc=5",
           "sources": [
             {
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/12/nx-s1-6074594/milwaukees-muslim-community-reeling-after-mosque-shooting"
+              "source": "CBS News",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGlZNG5OMlFyalV6QU5rb3kzcDlFVVVQcTBscmx2WDNJS2VFT1g0LTRSNkEtYjQxa3c1WEFCMnVwSURDLWp5X2ZjT1U5Zlczbk56UDFkaFR1TmZiXzNHN0o3UHlpT25WWkJVR0JYQ1RRUHJRVXVMakdBb3BFcGpQRk80OXo?oc=5"
             },
             {
               "source": "The Hill",
-              "link": "https://thehill.com/video-clips/sunday-shows/6276940-sunday-shows-congress-agenda-trump-g20/"
+              "link": "https://thehill.com/homenews/administration/6276254-trump-g20-summit-miami/"
             },
             {
               "source": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/nation/attack-at-milwaukee-mosque-caps-a-year-of-both-trauma-and-triumph-for-muslim-americans"
+              "link": "https://www.pbs.org/newshour/politics/watch-the-era-of-globalism-is-over-vance-tells-business-leaders-in-florida-ahead-of-g20-summit"
             }
           ]
         },
         {
-          "title": "Thousands march for Liang Jie Cai after Brooklyn subway beating death",
-          "feedTitle": "‘I could be Jacky’: Thousands march for Liang Jie Cai, chef who died after Brooklyn subway beating",
-          "summary": "Liang Jie Cai, a chef, died following a beating in a Brooklyn subway, prompting thousands to march demanding justice. Rallies and vigils across America have been organized in response to the fatal attack. The incident has drawn significant attention and support, with efforts including joint assistance from prominent figures to help the family travel to the United States for the funeral.",
-          "source": "NBC News",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRXpaYUdiTlQ4THZDMGh4Tzd4cjRJRW1tQ0pjSGJlMnpVeFdPZUk4bGg5Tk1oRmRxdkZSNmx4V2lIeW04VVFqRXBGVXlpOXRQLVVqalF5eVVaNlJCTUV1b05DcWpBWjBvMjJ5dEt1NWZkYXd3Vm95UmFreDlYZFdraWlENUJfNzJmeUFHNjg4MXA4TWJ3NGkzZDQ1SDFpUXpKTU5sTHVJNy14Zw?oc=5",
+          "title": "Trump-Xi meeting amid strained US-China chip export relations",
+          "feedTitle": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations",
+          "summary": "Trump and China's Xi are expected to meet at the G20 summit in Florida, with tensions over semiconductor export controls complicating the relationship. Trump is also expected to sign a Vietnam trade deal during the summit. Officials have differing views on how China may respond to US chip export restrictions.",
+          "source": "AP News",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUh4YzRjMkt3NXFsdkJKWFJwaGFLT3lfVlZfR2FlbkpNbGhYT0FqaDZVUlRic2Z5bWFlbW9YLVR1Y0x2M3dqcXd2emtJTmFGcWkxaFB3SkFKZFBoY2FvT01vZUJhSjFiWHk2UGNvRnVMb084VEtRZXV0cGViWHh1NUV6UVktTWNIMW5NMjln?oc=5",
           "sources": [
             {
-              "source": "NBC News",
-              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRXpaYUdiTlQ4THZDMGh4Tzd4cjRJRW1tQ0pjSGJlMnpVeFdPZUk4bGg5Tk1oRmRxdkZSNmx4V2lIeW04VVFqRXBGVXlpOXRQLVVqalF5eVVaNlJCTUV1b05DcWpBWjBvMjJ5dEt1NWZkYXd3Vm95UmFreDlYZFdraWlENUJfNzJmeUFHNjg4MXA4TWJ3NGkzZDQ1SDFpUXpKTU5sTHVJNy14Zw?oc=5"
+              "source": "AP News",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUh4YzRjMkt3NXFsdkJKWFJwaGFLT3lfVlZfR2FlbkpNbGhYT0FqaDZVUlRic2Z5bWFlbW9YLVR1Y0x2M3dqcXd2emtJTmFGcWkxaFB3SkFKZFBoY2FvT01vZUJhSjFiWHk2UGNvRnVMb084VEtRZXV0cGViWHh1NUV6UVktTWNIMW5NMjln?oc=5"
+            },
+            {
+              "source": "The Hill",
+              "link": "https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/"
             },
             {
               "source": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says"
-            },
-            {
-              "source": "The Hill",
-              "link": "https://thehill.com/homenews/administration/6276903-trump-thanks-xi-for-helping-jacky-liangs-family-travel-to-us-for-funeral/"
+              "link": "https://www.pbs.org/newshour/world/latest-trump-xi-meeting-comes-as-nvidia-fallout-leaves-a-rockier-path-for-u-s-china-relations"
             }
           ]
         },
         {
-          "title": "Trump raises voice urging Zelenskyy to visit Moscow in tense call",
-          "feedTitle": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
-          "summary": "According to Financial Times reporting, Trump raised his voice during a tense phone call with Zelenskyy, urging him to make a trip to Moscow and reach a deal with Putin to end the Ukraine war. The call reflects Trump's push for a quick resolution to the conflict. The exchange highlights differing approaches to resolving the ongoing war.",
-          "source": "The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXJkYUUxUVVkZFFIaHYtck9aQURHWmN3a0FMZnZNODA4REY5NTVVNzZJbTdsYUhFVjg0bEdZQ0dnbk51bVRQTklCcXdjWURpMDhlaTFYN3FSS0pTVEg0SDBQaHozMkU0enRVRWNjMmFzaVZMWFNDVTVzck5FdTZjeTFjZTBVZGc5bVRXS0dYakE0X28?oc=5",
-          "sources": [
-            {
-              "source": "The Guardian",
-              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXJkYUUxUVVkZFFIaHYtck9aQURHWmN3a0FMZnZNODA4REY5NTVVNzZJbTdsYUhFVjg0bEdZQ0dnbk51bVRQTklCcXdjWURpMDhlaTFYN3FSS0pTVEg0SDBQaHozMkU0enRVRWNjMmFzaVZMWFNDVTVzck5FdTZjeTFjZTBVZGc5bVRXS0dYakE0X28?oc=5"
-            },
-            {
-              "source": "The Hill",
-              "link": "https://thehill.com/homenews/state-watch/6276855-liang-jie-cai-fundraiser-surpasses-record/"
-            },
-            {
-              "source": "Politico",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOE4xLTYwaGV2N0w4NUdxTlFVeExJOF9jM3pXSlg4c1FXdWxZYmhlTGRLc2JXcnlralg1QW9JRUlHczY0SHBRVmF4TF9pSVpkN1E1V1BzVFFJNDB4ZEdteGxjUGdWODFxVXBTVkZyM3lwcWtaSmR6WGoydG9RN0JwdEdR?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Trump orders federal cybersecurity review amid AI-fueled state attacks",
-          "feedTitle": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
-          "summary": "Cyberattacks impacted government payroll and unemployment insurance systems across more than a dozen states this week, potentially delaying employee paychecks and disrupting unemployment claims filing. The attacks, described as AI-fueled, prompted Trump to order a federal cybersecurity review. The Social Security Administration has also cut off some computer connections from affected states in response to the threat.",
+          "title": "A New Mayor and New Promises for L.A., With the Same Thorny Challenges",
+          "feedTitle": "A New Mayor and New Promises for L.A., With the Same Thorny Challenges",
+          "summary": "Summary unavailable for this update.",
           "source": "PBS NewsHour",
-          "link": "https://www.pbs.org/newshour/politics/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states",
+          "link": "https://www.pbs.org/newshour/world/new-law-bans-japanese-princess-from-becoming-empress-her-fans-are-protesting",
           "sources": [
             {
               "source": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/politics/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states"
+              "link": "https://www.pbs.org/newshour/world/new-law-bans-japanese-princess-from-becoming-empress-her-fans-are-protesting"
             },
             {
-              "source": "The Hill",
-              "link": "https://thehill.com/policy/technology/6276943-bill-gates-weekly-cyberattacks-nightmare-scenario/"
+              "source": "The New York Times",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80SHdmUEZBNVhvZVBLOFVzZFJnY196d1ptQmx2Qm9XOFpMLTFpQk9qMDVGTlRhZUpTZmpzNUlPUkZlSDhmajdkd2MyUXR4LVZMOXV5UVZxVnFzTlY5YlVNbjBjZFdZSGVPOUliT2xldjZDRmhP?oc=5"
             }
           ]
         },
         {
-          "title": "Hundreds of immigrants strike at ICE detention centers nationwide",
-          "feedTitle": "Hundreds of immigrants join in detention center hunger strikes",
-          "summary": "Hundreds of people held in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November, according to detainees' families and immigrant rights activists. The strikes reflect protests against detention conditions and policies. The coordinated action represents a significant form of resistance among detained immigrant populations.",
-          "source": "NPR",
-          "link": "https://www.npr.org/2026/12/11/nx-s1-6072151/ice-detention-hunger-strikes",
+          "title": "Judge blocks Trump's DC golf course renovation plan",
+          "feedTitle": "Judge blocks Trump’s DC golf course redo in latest setback for the president’s Washington revamp",
+          "summary": "A federal judge has indefinitely blocked the Trump administration's plan to close East Potomac Park for a golf course renovation project. The decision marks another legal setback for the president's Washington revamp efforts. The specific grounds for the judge's ruling centered on the park closure aspect of the proposal.",
+          "source": "AP News",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelpPN0hGRTI5S0RaWF82RUpKN3VVNHAxTWMwN3RqREJ5SnNQdHEzblNDczZWSXJkZ3JKczRQa0pjUUV5dkVCdGVqMDhDMHZOZ29HLV81dlRqYmhMR2xaSGp1c1BwZXBfNDRxbFFhdWJaeG5kcms4NmVyaFRXSlppUnV2VEVzem5Zc3pTS1d3eTVxd1R6Q0RJbg?oc=5",
           "sources": [
             {
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/11/nx-s1-6072151/ice-detention-hunger-strikes"
-            },
-            {
-              "source": "The Hill",
-              "link": "https://thehill.com/opinion/civil-rights/6276314-section-702-surveillance-extension/"
+              "source": "AP News",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelpPN0hGRTI5S0RaWF82RUpKN3VVNHAxTWMwN3RqREJ5SnNQdHEzblNDczZWSXJkZ3JKczRQa0pjUUV5dkVCdGVqMDhDMHZOZ29HLV81dlRqYmhMR2xaSGp1c1BwZXBfNDRxbFFhdWJaeG5kcms4NmVyaFRXSlppUnV2VEVzem5Zc3pTS1d3eTVxd1R6Q0RJbg?oc=5"
             },
             {
               "source": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/politics/supreme-court-temporarily-halts-order-that-could-restore-deportation-protections-for-venezuelans"
+              "link": "https://www.pbs.org/newshour/arts/lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87"
+            },
+            {
+              "source": "NPR",
+              "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
+            }
+          ]
+        },
+        {
+          "title": "Banking industry mobilizes against credit card rate cap proposal",
+          "feedTitle": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
+          "summary": "Banks are intensifying lobbying efforts and public campaigns to block a proposed Washington credit card rate cap that would cut into one of the industry's major profit centers. The banking sector has been gathering political allies and marshaling lobbyists to prevent the regulation. This represents a significant push to maintain current pricing power in the credit card market.",
+          "source": "PBS NewsHour",
+          "link": "https://www.pbs.org/newshour/economy/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown",
+          "sources": [
+            {
+              "source": "PBS NewsHour",
+              "link": "https://www.pbs.org/newshour/economy/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown"
             }
           ]
         }
       ],
       "stlouis": [
         {
-          "title": "Richmond Heights vigil honors Chinese immigrant killed in subway attack",
-          "feedTitle": "Richmond Heights community gathers for vigil of Chinese immigrant killed in New York City subway attack",
-          "summary": "A vigil was held in the Richmond Heights community bringing together community members, students, and elected officials to honor Liang's life and call for justice. The event marked a significant gathering in response to the fatal subway attack. The community mobilized to show support and demand accountability for the killing.",
+          "title": "St. Louis activates Code Blue, pretreats roads for Monday snow",
+          "feedTitle": "St. Louis begins pretreating roads, activates Code Blue ahead of Monday snow",
+          "summary": "St. Louis is preparing for winter weather expected Sunday night into Monday by activating Code Blue Level 2 and pretreating roads. The Missouri Department of Transportation is asking drivers to use caution during the snowfall. The city is taking proactive measures to manage the expected winter conditions.",
           "source": "KSDK",
-          "link": "https://www.ksdk.com/article/news/community/richmond-heights-community-gathers-for-vigil-of-chinese-immigrant-killed-in-new-york-city-subway-attack/63-16e3a324-7b31-43cf-983d-e802e7f94696",
+          "link": "https://www.ksdk.com/article/weather/weather-impact/st-louis-begins-pretreating-roads-activates-code-blue-monday-snow/63-565b8a8d-aed0-4926-b0de-efcad4491bf9",
           "sources": [
             {
               "source": "KSDK",
-              "link": "https://www.ksdk.com/article/news/community/richmond-heights-community-gathers-for-vigil-of-chinese-immigrant-killed-in-new-york-city-subway-attack/63-16e3a324-7b31-43cf-983d-e802e7f94696"
+              "link": "https://www.ksdk.com/article/weather/weather-impact/st-louis-begins-pretreating-roads-activates-code-blue-monday-snow/63-565b8a8d-aed0-4926-b0de-efcad4491bf9"
+            },
+            {
+              "source": "FOX 2",
+              "link": "https://fox2now.com/news/missouri/st-louis-activates-code-blue-level-2-ahead-of-projected-snowfall/"
+            },
+            {
+              "source": "KMOV4",
+              "link": "https://www.firstalert4.com/2026/12/14/modot-ask-drivers-use-caution-driving-during-mondays-snowfall/"
             }
           ]
         },
         {
-          "title": "St. Louis bus drivers seek wage increases to address staff shortages",
-          "feedTitle": "St. Louis bus drivers want a raise to address staff shortages, unreliable service",
-          "summary": "Metro workers have operated without a contract with Bi-State Development since July 2025, prompting Amalgamated Transit Union Local 788 to report that employees are leaving for higher-paying jobs elsewhere. This staff exodus has resulted in fewer workers available to drive and repair buses, contributing to service reliability issues. The union is pushing for wage increases to address the retention crisis and improve service.",
-          "source": "STLPR",
-          "link": "https://www.stlpr.org/economy-business/2026-12-11/st-louis-bus-drivers-want-a-raise-to-address-staff-shortages-unreliable-service",
+          "title": "Labor Department penalizes Kroger over hiring practices",
+          "feedTitle": "‘Grave concerns’: Department of Labor penalizes Kroger over hiring practices",
+          "summary": "The U.S. Department of Labor has suspended processing of foreign worker visa applications for The Kroger Co., citing grave concerns over the company's hiring practices. The penalty reflects federal regulatory action against the retail giant's employment procedures. The specific hiring practice violations that triggered the suspension remain under investigation.",
+          "source": "KMOV4",
+          "link": "https://www.firstalert4.com/2026/12/13/grave-concerns-department-labor-penalizes-kroger-over-hiring-practices/",
           "sources": [
             {
-              "source": "STLPR",
-              "link": "https://www.stlpr.org/economy-business/2026-12-11/st-louis-bus-drivers-want-a-raise-to-address-staff-shortages-unreliable-service"
-            },
-            {
-              "source": "St. Louis American",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVFJGeUp6Z0lla2RBTklxNHFxdUl6b1gzeXh5RmVMNlBpMmRjb1lWVWJwREVVNnhaYlFYRUFOd0Z5N1N3TTFHdXRHR0lHend0N1FZVzl3VFBfZzhhb2tROVhSYjE3SzJ0eE1YZEM2UE51cTAwZGxJblJEeGhrYmpKZXpxeFU?oc=5"
-            },
-            {
-              "source": "FOX 2",
-              "link": "https://fox2now.com/news/missouri/ameren-missouri-increases-staff-following-storm-criticism/"
+              "source": "KMOV4",
+              "link": "https://www.firstalert4.com/2026/12/13/grave-concerns-department-labor-penalizes-kroger-over-hiring-practices/"
             }
           ]
         },
         {
-          "title": "Ameren Missouri prepares for winter storm following Thanksgiving outages",
-          "feedTitle": "Ameren Missouri prepares for another winter storm following Thanksgiving outage criticism",
-          "summary": "Ameren briefed elected officials Friday ahead of another round of winter weather threatening the St. Louis region. The briefing comes following criticism of the utility's response to Thanksgiving outages. The company is preparing to improve its response to the upcoming winter weather.",
-          "source": "STLPR",
-          "link": "https://www.stlpr.org/news-briefs/2026-12-11/ameren-missouri-prepares-another-winter-storm",
+          "title": "Cabela's Hazelwood location to close next month",
+          "feedTitle": "Cabela's in Hazelwood to close doors next month",
+          "summary": "Cabela's announced it will close its Hazelwood store location next month, with operations moving to area Bass Pro Shops locations. The closure marks the departure of one of the last major businesses from the former St. Louis Mills mall site. The consolidation reflects changing retail operations in the region.",
+          "source": "FOX 2",
+          "link": "https://fox2now.com/news/missouri/cabelas-in-hazelwood-to-close-doors-next-month/",
           "sources": [
             {
-              "source": "STLPR",
-              "link": "https://www.stlpr.org/news-briefs/2026-12-11/ameren-missouri-prepares-another-winter-storm"
-            },
-            {
               "source": "FOX 2",
-              "link": "https://fox2now.com/news/missouri/ameren-missouri-increases-staff-following-storm-criticism/"
+              "link": "https://fox2now.com/news/missouri/cabelas-in-hazelwood-to-close-doors-next-month/"
             },
             {
-              "source": "Spectrum News",
-              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSXlDSXVwUUxWdUdtMFR2XzNhU2hYV3hQekNFR1gxbkhXVGlpclFONDZTSG56QVFBb2ZOREpralRIRnJYbzRXNjZiekZIQVFGdkZSQVlUb3NuSGxnZXpSMVhVY0wxZVYySExnd2RGbEU4Z1ktWU1EcFNfUzVfdUlha3c1d045ODRkOWNlZ3R6TWphWUlNNlBzS3JKTUxPcTJyOS03QV9mbHZqZWRmLTlYbFJfdDhfZFY1?oc=5"
+              "source": "KSDK",
+              "link": "https://www.ksdk.com/article/money/business/cabelas-hazelwood-store-to-close-with-operations-moving-to-area-bass-pro-shops-locations/63-8672d30d-2271-49da-ac51-212a046094a0"
             }
           ]
         }
@@ -193,91 +181,87 @@
     "world": {
       "items": [
         {
-          "title": "Powerful blast at Serbian explosives factory kills at least 11",
-          "feedTitle": "Huge blast at Serbian explosives factory kills at least 11 people",
-          "summary": "A powerful explosion at a Serbian explosives factory near Belgrade killed at least 11 people and injured more than 1,700, destroying homes in an industrial area. The blast occurred at approximately 3 a.m. local time and caused extensive damage across the region. The incident represents one of the deadliest industrial accidents in recent times.",
+          "title": "Serbia explosion death toll rises to 14, thousands displaced",
+          "feedTitle": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "summary": "An explosion in Barič, Serbia has killed 14 people and injured more than 1,700, with thousands still displaced from their homes. The cause of the blast at the explosives facility remains unclear, and officials have warned against speculation about its origins. Satellite imagery shows the extensive devastation caused by the incident.",
+          "source": "BBC",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss"
+            },
+            {
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+            }
+          ]
+        },
+        {
+          "title": "UK PM Burnham vows to confront Putin at G20 summit",
+          "feedTitle": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+          "summary": "UK Prime Minister Keir Starmer has stated he intends to confront Vladimir Putin over Ukraine when the Russian leader participates via video link at the G20 summit. Burnham said he plans to remain in the room during Putin's appearance and call for a ceasefire. The statement signals the UK's determination to raise Ukraine concerns despite Putin's remote participation.",
           "source": "The Guardian",
-          "link": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+          "link": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
           "sources": [
             {
               "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+              "link": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit"
             },
             {
-              "source": "AP News",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5"
+              "source": "POLITICO.eu",
+              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVJzcm5LM2I1cWNsdm1FaF9uSTZvZVFPYmkzaXBPZ0UzNHhRU1VTanQyMU5CWlNFdjJtWHB4ZEs1cVk5ZjRzMEVCdVZ5Y2xLSGZ6bTZ3UzVzOThXek9ac2VUR09rNHJ5SVlFbDV0dXQ0T2gzYVlSelNITmh4T1RJRHRqVENvR3ZJb3R6Q1ZnVS1sV2hOUjVucjczR3B4SXFMck1saGhR?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "India and Canada finalize landmark trade deal after tensions",
+          "feedTitle": "India and Canada strike landmark trade deal after years of tensions",
+          "summary": "India and Canada have concluded a landmark trade agreement aimed at doubling bilateral trade by 2030. The deal includes cutting or eliminating most bilateral tariffs between the two nations. The agreement marks a significant diplomatic breakthrough after years of tensions between the countries.",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
+          "sources": [
+            {
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss"
             },
             {
               "source": "BBC",
-              "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+              "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Trump urges Zelenskyy to reach peace deal with Russia",
-          "feedTitle": "Trump urges Zelenskyy to make deal to end Ukraine war",
-          "summary": "US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace agreement with Russia to end the Ukraine war. Trump's push for negotiations reflects his stated desire to bring the conflict to a swift conclusion. The call highlights international diplomatic efforts surrounding the ongoing conflict.",
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+          "title": "Israel's new FM seeks diplomatic reset amid Gaza strikes",
+          "feedTitle": "Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes",
+          "summary": "Israel's new foreign minister Yair Lapid is signaling a diplomatic reset with Western nations while Israeli military operations continue in Gaza. Lapid acknowledged the \"human tragedy\" in Gaza in his first remarks as foreign minister, suggesting a shift in diplomatic messaging. Trump is expected to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week.",
+          "source": "NBC News",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDhXWnh2X2YxR0ZvMUUxb1ZMd1JCd0psUDdCLTdFamVDay1RRW1jUHk2WnBuVlphaGplRXl6YWViTUJWWHFnZFAwelMzSDM4Zy1HZnRkRFlvYjZLMTZSN25lakRTLVdhWkNKTmVMbHpwZ2l2YkxnUDgwZmxEUUN3VnlMRTItUVh0Umt6dzlmZTZIb2w4dWVrNEg5U292TmtNZFRONlgxMXFhREVmenpBa09vTUs?oc=5",
           "sources": [
+            {
+              "source": "NBC News",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDhXWnh2X2YxR0ZvMUUxb1ZMd1JCd0psUDdCLTdFamVDay1RRW1jUHk2WnBuVlphaGplRXl6YWViTUJWWHFnZFAwelMzSDM4Zy1HZnRkRFlvYjZLMTZSN25lakRTLVdhWkNKTmVMbHpwZ2l2YkxnUDgwZmxEUUN3VnlMRTItUVh0Umt6dzlmZTZIb2w4dWVrNEg5U292TmtNZFRONlgxMXFhREVmenpBa09vTUs?oc=5"
+            },
             {
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss"
-            },
-            {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+              "link": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Thousands hold rival rallies for and against Eisenkot's government",
-          "feedTitle": "Israelis hold rival rallies for and against Eisenkot’s new government",
-          "summary": "Thousands-strong demonstrations took place at the end of Gadi Eisenkot's second full day as Israel's new prime minister, with rallies both supporting and opposing his government. The rival protests reflect significant political divisions within Israeli society. Eisenkot's government unseats Netanyahu and signals potential shifts in Israel's diplomatic and regional policies.",
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
-          "sources": [
-            {
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss"
-            },
-            {
-              "source": "CNN",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWWZmNDhscVBXN3c5UlVlMF9HeXAyOERUY3lfTFdpdmgxLXAtVlgtemZjaVRRWGRxUE8xUzZZcUc3YTB4TjI4TjNneFZlaE5mcEtGTkk0LVNWUjdwSlN0V215VEtZWFBpc0lWM3MwakF6YVNocnFkdUlSOHo5djZ6V191MTZEWW5aLTJuOVE3SHpVUEViZFNiUzl0LUN5Zw?oc=5"
-            },
-            {
-              "source": "Fox News",
-              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV19tUm84ZTdkdVd5Y01USGhoSWtpemg5a0p3ZDhUbmNBak1xZ2k3SjFjQnJxQ3JvUXZCWm5uNTRyVUhVNFdtenYyOXVPQXd6Y1JaWllhYlJROFVzMTdfUlh4bjY4SlV4R21zVXc4eWlCcnlmOS05V2s0WXZZOW8tWm80LUpPOGpGQW1tUm85aGl4WEpqVDNVa2I1eHowcW40NjNyRGN0ZVNETVYyQnNfckZSQ09zT25QUkc2amFlc003cl9pSHhNT3B1azBzd9IB0wFBVV95cUxPOWFkUlYydlBhWjRITW05Y0RFUjUwQmxfS3RkSlJNWnhmbWhsRmNsczgxbGtJSnQyMUFNLTQ4UF9DSWNmMjhmUHQ3V3dHclI5NzRydFVOMUJzSGNsVFNXT0w1YTNjUjdHNjdPZXptYWlUMUpRaW9qRzV1UmtnR25WdUFPX0tNa1RlNHM3N2tmeGtaLWJ3VlpWcmJyblhvR3ZXcVlzZWFPTWxqUGIxV3AxcVNObExvMmwzSG1Qa25TU2pwcmp5bkNGMTJQZlNZdENHUUtN?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "World leaders arrive in Miami for G20 summit hosted by Trump",
-          "feedTitle": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
-          "summary": "Representatives from about 35 countries arrived in Miami for the G20 summit to discuss issues including wars in Iran and Ukraine, trade, AI governance, and tariffs. The summit is hosted by US President Donald Trump amid a lack of concrete trade deals and international tensions. The gathering brings together global leaders during a period of significant geopolitical challenges.",
+          "title": "Democratic socialist Nithya Raman sworn in as LA mayor",
+          "feedTitle": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+          "summary": "Nithya Raman, a progressive city councilor, was sworn in Sunday as the 44th mayor of Los Angeles after defeating incumbent Democrat Karen Bass. As a self-identified democratic socialist, Raman has stated her priorities include addressing the city's homelessness crisis, housing costs, and public safety. Her election represents a significant shift toward progressive leadership in California's largest city.",
           "source": "The Guardian",
-          "link": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+          "link": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
           "sources": [
             {
               "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
-            },
-            {
-              "source": "Kyiv Post",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1VURyWTBqTzhNN09uMWhSQXJCU2VuRzVYRGF3WG9TTVhFZ0JVWk1Sc0QzVk94ODBkcVBCX0ZqSWRWNFUxQURKWk83UQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Woolworths warns of pre-Christmas produce gaps from cyberattacks",
-          "feedTitle": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
-          "summary": "Woolworths supermarkets across Australia experienced empty shelves as fallout continued from recent cyberattacks affecting inventory systems. The produce gaps occurred during the critical pre-Christmas shopping period, impacting consumer access to fresh goods. The incident demonstrates the broader vulnerability of retail supply chains to cybersecurity threats.",
-          "source": "The Guardian",
-          "link": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
-          "sources": [
-            {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues"
+              "link": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in"
             }
           ]
         }
@@ -286,96 +270,96 @@
     "india": {
       "items": [
         {
-          "title": "Modi, Carney announce India-Canada trade deal and new ties",
-          "feedTitle": "Modi, Carney announce India-Canada trade deal and a new era in ties",
-          "summary": "India and Canada announced the conclusion of trade agreement negotiations, with Commerce Minister Piyush Goyal stating the agreement will become operational within four to five months. The deal marks a significant development in India-Canada relations. The agreement follows intensive negotiations between the two nations aimed at strengthening bilateral trade.",
-          "source": "The Hindu",
-          "link": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
+          "title": "Trump says US, India getting very close on trade deal",
+          "feedTitle": "Trump says US, India ‘getting very close’ to trade deal ahead of bilateral with PM Modi in Miami",
+          "summary": "President Trump stated that the United States and India are \"getting very close\" to concluding a trade agreement ahead of his bilateral meeting with PM Modi in Miami. The statement was made in advance of their G20 summit meeting, suggesting accelerated negotiations on a commercial accord. The timing indicates trade discussions are progressing rapidly between the two nations.",
+          "source": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYkd6c2JUUmNrQ3pWbnNuLU45TFpKMURFZU1GSWNBcHRWWDF0ZEVZNzl1YnR0c0ZMWnRYbVlyeldjNEVTVW84Q2xTWl81NVpVRXQxM3Y0MGVWRDFQNWI5a0doYkNCa09mRnJGOE9XWU9rcEJQVk10OTNOWHlVS2NVWGdiLVEwbjZoSWpibDA0aFRQckx3QjlpYWFMTTlsVEVvLV82aURrN2dYWENzRUExYV85dEkzNWI0OVZxRmJ3aHZQQ2NpLWhsNFV1S08wVGp1eTY3eXYtS21NSnVOLU1lakFNa1RWdzRkRFdIblZOczFGTkdDczhRX3pBVExwYmF1Qk5fYmxVVTFwUzTSAZACQVVfeXFMT0d1WlRfQi1GeXJSUEV2ZW9nUURNcERhNmRubGNmYUNDSUdpU0d2LW9qY1ZPUkpxRndCVEkyVjdLU044QU9VajgzUlVSZ0JOMDRBdUZIU1doZnN0WmptdTdKZ08zLXdVTWNWakZOWjgwQ1ZlRlhSdVk1VEdYbnhKVVJ1Wkt5T3RKUWdrLXdHRDhFUm1pemgwZWh6b3QzQ0JpWU1GRU00dUlXQmY2a1NpQnJLeDNheXBTWFM5cWJmX3B2LUExclp6NXFPZnAxUnRBWUdUS0wtdWw5aFBvWjI0Z1ZlcFRZVnlWeUpzdERuSzc1QmxqaFl6b2l1Mi1LNjdPRlJPbW1xQml5TGRpemNld3o?oc=5",
           "sources": [
             {
-              "source": "The Hindu",
-              "link": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece"
+              "source": "The Times of India",
+              "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYkd6c2JUUmNrQ3pWbnNuLU45TFpKMURFZU1GSWNBcHRWWDF0ZEVZNzl1YnR0c0ZMWnRYbVlyeldjNEVTVW84Q2xTWl81NVpVRXQxM3Y0MGVWRDFQNWI5a0doYkNCa09mRnJGOE9XWU9rcEJQVk10OTNOWHlVS2NVWGdiLVEwbjZoSWpibDA0aFRQckx3QjlpYWFMTTlsVEVvLV82aURrN2dYWENzRUExYV85dEkzNWI0OVZxRmJ3aHZQQ2NpLWhsNFV1S08wVGp1eTY3eXYtS21NSnVOLU1lakFNa1RWdzRkRFdIblZOczFGTkdDczhRX3pBVExwYmF1Qk5fYmxVVTFwUzTSAZACQVVfeXFMT0d1WlRfQi1GeXJSUEV2ZW9nUURNcERhNmRubGNmYUNDSUdpU0d2LW9qY1ZPUkpxRndCVEkyVjdLU044QU9VajgzUlVSZ0JOMDRBdUZIU1doZnN0WmptdTdKZ08zLXdVTWNWakZOWjgwQ1ZlRlhSdVk1VEdYbnhKVVJ1Wkt5T3RKUWdrLXdHRDhFUm1pemgwZWh6b3QzQ0JpWU1GRU00dUlXQmY2a1NpQnJLeDNheXBTWFM5cWJmX3B2LUExclp6NXFPZnAxUnRBWUdUS0wtdWw5aFBvWjI0Z1ZlcFRZVnlWeUpzdERuSzc1QmxqaFl6b2l1Mi1LNjdPRlJPbW1xQml5TGRpemNld3o?oc=5"
             },
             {
-              "source": "Business Standard",
-              "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaHFvSWRCVkdBdElaeGFkUjRoWVFGSDFtYjNaeXNhY0dwYkpvcGwtb21lNF9Bd2ZVX0ROcFM2U1lpQnZxOVQwczFVMGs0cEpKSHUyVDFYT1lkTUpGWXVJWHZ1QnZqdXF5cmtJWEFRaVR4dkNmSWY4Z2h1NmVzWEVqamdNTjRxRWZqbFFsVVdOSFJOU2ZKQTZyQlpvd3Q4dmRlNHB2VlR0bzE4Y0dZRTRxMnZZSllMRHk3Nm1WS1J6czU2b3N1THpHZ1JBMUx0eVBweVHSAdcBQVVfeXFMT21zQlJCMk90R184WVpmNjlWcVJJcWJ0UThtYl9VeldGTzVFOFl0ZGlKci0xUVd4M0xQdm0yZzcwQmp2bW5RcGs2TjFnWlg2Zmc5YmpWMWZraVpwNWF2aUFHdXROdzVRQjFFNVpLQWllX1BzeUFIMW1WUm10Q0NNZGdhNThYRFdHSU9keHJ6aDJFMlI4NmRZbTRaSEViWUFiZFJJZllpaEdlZEpSRlo5eXdqV3pVMi1UQnRUNEIwcmFFRVl4SHNqclBLNVlNUVJiSk94VFFZQlE?oc=5"
+              "source": "The Hindu",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNV9ySERpcXIteWNMaFpjcGFHM0N6aGRxUXptZTFKdTVTV25pcEMwVDFqRU5oY0FwNUJ1VjJhOThwNXlxZ1hiVzBtYV9heUI3UGN3Yl9pMTN4WDMwbzBSQi1hVUkzR1BQWE5rdXV3MGFTeDFPMUhoOEswSy1aNENCLXZuUmNHOFhlMlhkZXkxZnBLTUJiY09sN3BmaHRQQ21EZ1pUTC1zdHJLUWROS0hkcHh4dkZwZE1mSjdNU9IBwwFBVV95cUxQcmZGYjZpMFNfaGpHRmlvaVNteE5aZlpZZ1A2c050TVBRbThPRlNPSDdGcXdVMTZvNk5wWGFsM1lRenN6M29MbmJEWWhhNlVZR3JESzNRbHE5eXFLSFhFVTFmTFVtb0JIYm84SGNuM1gzZFNOOThxaHhLX1ZNTFVNeFVHajBXUHAyOTNnM2RZQTZQQzlhbVhQRHBNcUd4X0VTRld0VWE5TjZ3S0I4QkUzYUhtY2Rpb0xGcS1JRDJybC1pdDA?oc=5"
+            },
+            {
+              "source": "India Today",
+              "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR2ZKVkhWYlA2Umd2M3ExT3lVYnNBUzFkaHczWVQ4RGd4VDB0bW5kbmRXTkJKWFVyZTBzbmp1OXEtQlp6VFJ0VXAwTlI3dVlIRnZIdlVvaUJiZTZkRnlWZElQcW5raXluOHBPTmRNWXFJcHdOdXI2R3ZRQTJBMDNZZmZiOTJiTUVsVXNka3VYN2xLZWE4VFExekVQanN2Y2doSEVqUlU1bWx5TGVzNmhMb2tObGNkbVBjZzdHU1BwTkZoUTl2UGIySVhLdUJCTm0xNldmRnhCb1ZRbzM0WW1VaUd30gHnAUFVX3lxTFBGRlRrdzhCcHN6SjcyaTlWTVlPREQ3TjZQUFNPTkdVN1N4TUZ4LVBXRmFfeUxpcm1rdTdlNFNTamtGdFY3Y0gySElLZENlaXBlRFdhQXBXMlEtZEN0d2pXMUpHbGVGYTRNcnZVZFBpVWpkYmh6MEU0SENrQzVwSmYzX2otYjZzbDhWbW1zczJ6UW42amd6S3ZSYnZRNENMRXp4REdSUDF1bmpKU1VucDFza3BhUEdpZ05Yb3IxQXE1b0l2WnRMSWlTNjhacC04YUFzbFczS1JwUWpWTWtYQVJwaEtFdURjNA?oc=5"
             }
           ]
         },
         {
-          "title": "Escaped Vandalur tiger safely recaptured alive after eight days",
-          "feedTitle": "Escaped Vandalur tiger ‘safely recaptured alive’ after eight-day search",
-          "summary": "An escaped tiger from the Vandalur facility was safely recaptured alive after an eight-day search near Chennai. Officials announced they will conduct a detailed review of how the escape occurred. The successful recapture concluded a significant search operation involving extensive efforts to locate and secure the big cat.",
-          "source": "The Hindu",
-          "link": "https://www.thehindu.com/news/cities/chennai/escaped-vandalur-tiger-safely-recaptured-alive-tamil-nadu-minister-chennai-updates/article71809871.ece",
+          "title": "India and Canada clinch trade deal with tariff reductions",
+          "feedTitle": "New era in India-Canada ties as Modi, Carney clinch trade deal | World News",
+          "summary": "India and Canada have concluded trade deal negotiations, with tariffs set to reduce on 95 percent of goods exchanged between the two nations. The agreement includes farm tariff concessions and investment pledges from Canada, marking a new era in bilateral relations. The deal aims to significantly expand commercial ties between the two countries.",
+          "source": "Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUEhvam5HUUxRaVZMOGtvLVVFOTVmMVM0ZnllYTA4SFFGWGJCcUVoWllHaXRGcmNGYktkcE9xQlpGQWw0Sm9Tc3JQX1U3YmpKWm5LLWJiMGhUS3NUSWhLVWhHQ09Qb0hfc3RsT1pIbHBZaTRSWnItb0hrZDl2YUQ5UG5KcTdfU0FrSV9RcUdFdDh4cUtYbi16cEY4MFdsU3ZjNTUyUFBaUVI2NjNVdEZqNUR5LTdRY2ljV3J5UUdWN3JvQdIBxwFBVV95cUxNS1lVWjFhU2NJQVhuTW94RlBMYmNwejQ1SUdBMlhIeFRFWDk5bVp1bmI3TmFzS3pNazJpeGcxcldNM0dGcDl3bmd1ZUdhc0xPcWhVX2xiT1BPWTdBUnZpZXk4TUlTYmw2SzZjcHB0ZmNPby1wdW5mOHZNSnJIZWxrZ3lzSzVRVG9KRmdzdG5oZDhPc0lkQVNrd3RQNXR0Tk02LTY5SlRrWHpvWjlWVS1wOWNQR3lyZVNiTGM5c1dLRkVtNUdqTm5R?oc=5",
           "sources": [
-            {
-              "source": "The Hindu",
-              "link": "https://www.thehindu.com/news/cities/chennai/escaped-vandalur-tiger-safely-recaptured-alive-tamil-nadu-minister-chennai-updates/article71809871.ece"
-            }
-          ]
-        },
-        {
-          "title": "President Murmu gives assent to women's reservation delimitation bills",
-          "feedTitle": "President Murmu gives assent to bills for fresh delimitation to implement women’s reservation law",
-          "summary": "President Murmu gave assent to bills for fresh delimitation necessary to implement the women's reservation law. The bills set the stage for 33% reservation for women in legislatures. The passage of these bills represents a major step toward implementing gender-based political representation changes across Indian state and national legislatures.",
-          "source": "The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPXzZPQWxpNERqTVNTVHV3MDRBT2IxdjNSV3R3Z0p0QUZucW1RNGloakgwM2pNMnhkSjJ1dGtCNlJIRGJ4TTMybHhoZXB1b0lwNGg5bVRrdGozbzV5dmZUOF9yekYwSnVoWGNkWmJCdjc0ZFBuNE0tVkc1YzRrdUYwRjFLRU5kcWlfY3g5THhlUWd3NE5KVExUa1BjR25ZRWhNM2g1ZG53QkhhbGpKcnfSAbQBQVVfeXFMUDVNeWNUa0NnYWVuNWR5SnM0ZVZ2Ri1hNGVJVm00bkxMdzIzbnkzd1NieU1mQk1McjJTWU43ZjVvSjVYTFNjR3gxdFo3YWtXTkI0bURXTWM1WkM0WXE0WDlOM1dsOFRwbFNuUnpYRVV6WXFQSkxHZElWaG13UFhWZGFSNFRtZGhKSkNMTGdfVTR0cmt0M1VXMVdzazdSR1lnQ3JwejRGdEtoQ0MzZWtfNjgtMHdJ?oc=5",
-          "sources": [
-            {
-              "source": "The Hindu",
-              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPXzZPQWxpNERqTVNTVHV3MDRBT2IxdjNSV3R3Z0p0QUZucW1RNGloakgwM2pNMnhkSjJ1dGtCNlJIRGJ4TTMybHhoZXB1b0lwNGg5bVRrdGozbzV5dmZUOF9yekYwSnVoWGNkWmJCdjc0ZFBuNE0tVkc1YzRrdUYwRjFLRU5kcWlfY3g5THhlUWd3NE5KVExUa1BjR25ZRWhNM2g1ZG53QkhhbGpKcnfSAbQBQVVfeXFMUDVNeWNUa0NnYWVuNWR5SnM0ZVZ2Ri1hNGVJVm00bkxMdzIzbnkzd1NieU1mQk1McjJTWU43ZjVvSjVYTFNjR3gxdFo3YWtXTkI0bURXTWM1WkM0WXE0WDlOM1dsOFRwbFNuUnpYRVV6WXFQSkxHZElWaG13UFhWZGFSNFRtZGhKSkNMTGdfVTR0cmt0M1VXMVdzazdSR1lnQ3JwejRGdEtoQ0MzZWtfNjgtMHdJ?oc=5"
-            },
-            {
-              "source": "Deccan Herald",
-              "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRWNZTm1vN0FTMjI0TTNqMU9nYVV0TkJnQ1p4T0ZiWjQ3aUpCRnBaU1NTX09qWUxtM1hrRWJYNmhVVlZJNGlVZVl3MmtFZ3h5OVMwOHRhbTRBdEdKMG1xUXNwQktDS3BmSEFPWlZJWjJOakJfMHVEZmYwMHR2T0N3WFNackF6d2l1S2dKbVlLVWpodk5yQXZKOEhwSUpmeGpZbjhwczk4RmdDY0l1dHZraDlnQVk2Zlo2dXo5TDJkYzBESVhJWFV1TF82VUNDcmVadzlWbHh5czlhanZ1S3Nvcnl3R1hlZGJTWjVmXzBB?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Trump optimistic about India-US trade deal progress",
-          "feedTitle": "\"Going Fine\": Trump Optimistic About Progress In India-US Trade Talks",
-          "summary": "Trump confirmed a bilateral meeting with Modi in Miami on the sidelines of the G20 summit and stated that the India-US trade deal is on track. Officials indicated that India and the US could announce substantial completion of their trade deal during the G20 meeting. The progress suggests momentum in negotiations between the two countries, with Modi undertaking a four-nation tour that includes the US engagement.",
-          "source": "NDTV",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMklGaTByVDVPbm9zYUMtdFVxcFFZZjhZMDdkdVN1SFVnV1UzUndYQWpQM2tvSzN1bE5YSzlSbWxOby1hRm9hSFRqU1I2UnpqejNzTloxdVZ5Z2daRG5TUmlXN1hkUkp1Ujd3YV9hZmpabS1aRzREN0xtRVhsYkp2V2tHRzlUdW1yZDNrZ0tGdUxLZ0NuTllwTEg1M29BOV9WMS10THB2YVFmMXJPVTNtakZrS3Q?oc=5",
-          "sources": [
-            {
-              "source": "NDTV",
-              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMklGaTByVDVPbm9zYUMtdFVxcFFZZjhZMDdkdVN1SFVnV1UzUndYQWpQM2tvSzN1bE5YSzlSbWxOby1hRm9hSFRqU1I2UnpqejNzTloxdVZ5Z2daRG5TUmlXN1hkUkp1Ujd3YV9hZmpabS1aRzREN0xtRVhsYkp2V2tHRzlUdW1yZDNrZ0tGdUxLZ0NuTllwTEg1M29BOV9WMS10THB2YVFmMXJPVTNtakZrS3Q?oc=5"
-            },
             {
               "source": "Hindustan Times",
-              "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPaVo2QXItcWgwOTZ5dWRpR3Roa1hNMk9VX2U0c3IzZlNfOFh1cHlhQmhIUjZrbFJxV3pkZk5teXJpcXpicWhiTGF6NkxnaGQ5QjVBUFhGbm5TWWp1ektQUnpmRUlFSDJIU0ppYzVxNWZvbnZiYnRfSWZaVXdySmQ1SnJJQWprVUhzeEJIVDlYMWVFamtvTzZ1cVdtTnVhQzFPTFBReTZOS0NyQ1RZbjhZd3h1aWhoMW1odEN2WnpTZlhwSjRoWlN2SWlkVXEtQ2VRdlBxR3l3SjIxeWNNeWtsVHZCTTVMQmVwSk1LdnNxOGRNdHZGMS12VzRqYnVYaXZZUWJaUkFid2VUWXk5VVVOVVN1X2pSU2l4WWlKeHhYd9IBpAJBVV95cUxPX2ViR1ZERWk0NExNa0dnMVpvWVl2aXBMa1hRWnNPS0FMdXc1d3h0WjZVRFZ6NkliV2U3WDFZNGxaaGQ1OWRTbU1QMlVWYmdwYWlBWmJwNG9tSXNTanRLUjVFLTBhRkozeUYyNTV1aTBTSFczdlpIZExRS0R0bGQtdlhVNW9mbHJTMGxJNGlfdHdjME1PVjk2ZzEybmNzN2twdjhiMGdEM0dLRlYycjNYcVNURnExVzZYSEZGMGZFTmlEcTR2NHhaS1EzdUltcUZFa2VVbEtDNmJjTlZHcXk4T2hHckM0OU5kWTlwMTAtZndUQ193Yi1Xb05DaE85dFExcElkRW9RQ2NRRmFnOVROa3lSVjNpd0RIQzRGVnd0OWk3d21N?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUEhvam5HUUxRaVZMOGtvLVVFOTVmMVM0ZnllYTA4SFFGWGJCcUVoWllHaXRGcmNGYktkcE9xQlpGQWw0Sm9Tc3JQX1U3YmpKWm5LLWJiMGhUS3NUSWhLVWhHQ09Qb0hfc3RsT1pIbHBZaTRSWnItb0hrZDl2YUQ5UG5KcTdfU0FrSV9RcUdFdDh4cUtYbi16cEY4MFdsU3ZjNTUyUFBaUVI2NjNVdEZqNUR5LTdRY2ljV3J5UUdWN3JvQdIBxwFBVV95cUxNS1lVWjFhU2NJQVhuTW94RlBMYmNwejQ1SUdBMlhIeFRFWDk5bVp1bmI3TmFzS3pNazJpeGcxcldNM0dGcDl3bmd1ZUdhc0xPcWhVX2xiT1BPWTdBUnZpZXk4TUlTYmw2SzZjcHB0ZmNPby1wdW5mOHZNSnJIZWxrZ3lzSzVRVG9KRmdzdG5oZDhPc0lkQVNrd3RQNXR0Tk02LTY5SlRrWHpvWjlWVS1wOWNQR3lyZVNiTGM5c1dLRkVtNUdqTm5R?oc=5"
             },
             {
-              "source": "ETV Bharat",
-              "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM2ctZE96NFNmeklpUmF5MExaR0tlVU1hcndzRmZSRnFPSmxpVXB6S0JqZ1Joam1Ib25oaEpVajY1QXBCcS1FZlp0eDhUa1VFMEpTLWNTTFhrQkhidDY1ampPYTBseDk3TXdJN2N5V2ZoeXhDdzhLOEdmWm9aMERfdWNJNUdrWTdXM3ZoMXYzeHRKdEkzUnc0VzNoZTlFUFkwVWpROWt0X1FpQXdWS216Z1Z2N0M5SWJnczZSU255b2tJVHF6VXBSQUxYMXNMLV9H0gHWAUFVX3lxTE5LZUxZdGZFUlEwX3ZCaTdzRENISE16TE1vZ1JHbjBRczVSVEw1QUMxeEdaVEZ1UG52Yml1SW0yNDNORG9CSTc1ellqdFlDUzBhRXdPWHZObU43LTZKcFVaNlg3VXdINWdIb3pMaHQ5WW9MRlV4N09tcVVOVWtwQWdvT2ZST0tQRWQtZFA0TE1odUtQQjBvUGd2Uko0OUpYTGJIY05Jd2FpWVNTa3p3ZUpORmNCNWVOM3hyQWNmbFBnbTg2cGo2cVlCTFRxeXFBTHpYMFJCQ0E?oc=5"
+              "source": "Telegraph India",
+              "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc09GMjhuLTJoMk9QX2RYZHNwRGlGNmpOVXd6LWRrV2t6aE9Jd2hoRVdjM3A3UXlQZDJtcFFHRllPM2RDYS1QOS1yNkNPakhqal9hSXVHXzF2YUhWQlhJa3p5S1ZYbThWS2Q0cTYwUEEtY0pMbGRZMnQ3bVVieXZzSGpkOWtOeEo3Q3hvakt4aS1TVlRZQmpLRzN5LVYwTjdUa2hmRWJZdHhpLUpBYW9vUGJic1daZWYyb2VqLWdaRndJd2gwQXBJaXBmWF9Lc2VTd2Nn0gHYAUFVX3lxTE50cEVjTUdTVVM5UFJlUG5mYTdzM0MyOXRRaE45Vi14ZTQxQng0ck9fRVY3dk5CRjMxaUYxVmppNEtUdmE3czh3WC1UM3lQZmY0bGJxWEVGWG5Ncmt6ejN6VkFQc3B4YUdQanBnZU0zUEw5NmFpczlpMmkwN1h0VGEyc1c3Vm94RDRoTGIybld1VDJGbDBxakRhSFh2WHV0dUg0X3I1WURUTWlsaEtkcXE2WTdYX1JNYlhIUWk5WW1tY0RrZzQtdEtSU2xKS1dTVmJ6ZjFCTmFXeQ?oc=5"
+            },
+            {
+              "source": "CNBC",
+              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVNmLUJjUUJFcHdEVEVDQ3JFRWtFNEZRUHpXUTRRWnZNRXhNMmxsRExFMXhsZkVGeVk4STA3d2JNaFpYbmxydHI5MDBXMm9IOHJxVWF6LWNRUktuU21fY1RSMWJ4cVJVc1loeFdrUTVWVzEtNWlNY3VxaFY3cmxzUTVZbG8wMERUUmVmS3RPa2lHd2NwMzB6amllclUwSkXSAaQBQVVfeXFMTUkzcUdIMnk3bTFxTHQyM0MzMVFMU1hUU0ZBQ1VlNW1ncV9FdVVIcjhBYW11c25UZHZOQzFTaTQ0RXFFTFZoSFNBdVJUaXFTa1dGZXZqRUIwNkQwV3pnU3ZkODEtWGJGdWRrejdoSTFYWnk3aVN1N1JzUXFJeHlIdGctQ1RVcnZMeU04Tl9qMG5kX0h6RUNTM3Y1eUVfdlg4VUw5dEU?oc=5"
             }
           ]
         },
         {
-          "title": "India's Matsya-6000 submersible completes ocean trials",
-          "feedTitle": "India’s indigenous human scientific submersible Matsya-6000 successfully completes uncrewed open-ocean trials in Bay of Bengal",
-          "summary": "India's indigenous human scientific submersible Matsya-6000 successfully completed uncrewed open-ocean trials in the Bay of Bengal. The trials represent progress in India's development of deep-sea exploration capabilities. This achievement marks a step forward for the country's indigenous submarine technology program.",
+          "title": "Asansol coal mine explosion: 48 workers remain trapped",
+          "feedTitle": "Asansol coal mine explosion: Ventilation restored, rescue operation gathers pace; 48 workers remain trapped",
+          "summary": "Rescue operations continue at an Asansol coal mine following a powerful explosion on December 13, with 48 workers still trapped underground. Ventilation system restoration has improved access to the mine and accelerated rescue efforts. The incident has prompted ongoing round-the-clock rescue operations by state authorities.",
           "source": "The Hindu",
-          "link": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-inaugurates-first-critical-care-unit-for-rescued-horses-mules/article71808154.ece",
+          "link": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-explosion-rescue-operations-updates/article71812627.ece",
           "sources": [
             {
               "source": "The Hindu",
-              "link": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-inaugurates-first-critical-care-unit-for-rescued-horses-mules/article71808154.ece"
+              "link": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-explosion-rescue-operations-updates/article71812627.ece"
+            }
+          ]
+        },
+        {
+          "title": "Escaped tiger captured after eight-day search in India",
+          "feedTitle": "Escaped tiger captured in India after eight-day search",
+          "summary": "An escaped tiger, identified as GFD-22 from Vandalur zoo on the outskirts of Chennai, was successfully captured following an eight-day search operation. The hunt involved elephants as part of a massive effort to locate the man-eating tiger. The capture concluded a significant wildlife incident that prompted coordinated rescue efforts.",
+          "source": "Al Jazeera",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2ZfclpqZ0FVem5EbGFNSmg0cVYyWXgzMDRfUzhTWFJUTV9FYXFPdEY0WmRNcXNoZGN2X0xsdjNWTE9yRWh2Wm5sS1FURDNVUmlRZld4YUFESlJFQlFmSjg3SzJMd2NEbVY1b1pkNUc0d2NZcHFIWlluVVNBbElQYUFkTER3S200bFpKdWp6VENLWmhXSlVHZGFtNk3SAaIBQVVfeXFMTXlwZ1B2QXp1MWtpRm1xamhDbzFic3VqeVVXd3RIVnJaVTZXZkFJa19xVEx3MHpndWNCNTY2ajE0WUFoc0xjRHF3Vktha0ozMVFSQU56dGY1Q2pqcTVPbmlhVzRfUDF2dHhTUWttQ1lYbTdMbmQ4U2l3Wl9rMGt2b09PZ1o1QVhOVkk2UFVtR2V1YUNJVE5Kdi1RUUpKLWhGblVn?oc=5",
+          "sources": [
+            {
+              "source": "Al Jazeera",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2ZfclpqZ0FVem5EbGFNSmg0cVYyWXgzMDRfUzhTWFJUTV9FYXFPdEY0WmRNcXNoZGN2X0xsdjNWTE9yRWh2Wm5sS1FURDNVUmlRZld4YUFESlJFQlFmSjg3SzJMd2NEbVY1b1pkNUc0d2NZcHFIWlluVVNBbElQYUFkTER3S200bFpKdWp6VENLWmhXSlVHZGFtNk3SAaIBQVVfeXFMTXlwZ1B2QXp1MWtpRm1xamhDbzFic3VqeVVXd3RIVnJaVTZXZkFJa19xVEx3MHpndWNCNTY2ajE0WUFoc0xjRHF3Vktha0ozMVFSQU56dGY1Q2pqcTVPbmlhVzRfUDF2dHhTUWttQ1lYbTdMbmQ4U2l3Wl9rMGt2b09PZ1o1QVhOVkk2UFVtR2V1YUNJVE5Kdi1RUUpKLWhGblVn?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Modi welcomes Apple as trusted partner in manufacturing",
+          "feedTitle": "PM Modi welcomes Apple as \"trusted partner\" in India's manufacturing push during meeting with Tim Cook on G20 sidelines",
+          "summary": "Prime Minister Modi met with Apple CEO Tim Cook on the sidelines of the G20 summit and welcomed the company as a trusted partner in India's manufacturing push. Cook expressed enthusiasm about coming to India following the described as fantastic meeting. The engagement signals Apple's expanded commitment to India's manufacturing sector.",
+          "source": "ANI News",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNV3IzVzlKcHcyTVhxRWFVaDdxOE1XRUNQbTMwc1ROaUI1RjJTdXJ4Ui04MnpNWjZYUGtPQThMMW1CcEkzMmV0QlVLak5Wc19aVVQ3QlJlN1RZOEFORFJaNVk4cjFmOWd6TDkxU2Z0cG9WZlBTMXNXUW1VRHpNbXUxWllfMHJUdEhhcllTeE80alJ3WGk3djlnd1A5YjJBVGx0OGNwa3VWQjc5dHdnelRYM3hLU0RSd1BkU0dJVk93RENER2xKYmlJSi1obE1Jc2lMZF9nVy01czJOQXo5Z296ZzRlZWZyMWFYYjBwVm5rd0VsQzdwaDZFQ2lNUC0?oc=5",
+          "sources": [
+            {
+              "source": "ANI News",
+              "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNV3IzVzlKcHcyTVhxRWFVaDdxOE1XRUNQbTMwc1ROaUI1RjJTdXJ4Ui04MnpNWjZYUGtPQThMMW1CcEkzMmV0QlVLak5Wc19aVVQ3QlJlN1RZOEFORFJaNVk4cjFmOWd6TDkxU2Z0cG9WZlBTMXNXUW1VRHpNbXUxWllfMHJUdEhhcllTeE80alJ3WGk3djlnd1A5YjJBVGx0OGNwa3VWQjc5dHdnelRYM3hLU0RSd1BkU0dJVk93RENER2xKYmlJSi1obE1Jc2lMZF9nVy01czJOQXo5Z296ZzRlZWZyMWFYYjBwVm5rd0VsQzdwaDZFQ2lNUC0?oc=5"
             },
             {
-              "source": "News On AIR",
-              "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYzU5TE9YSnl4RnZ4WTU3YW9CalBrRDVhdHhXa2FReTd6SmdpZnRzQjNIamZXSXlqcnpLeFJIbGhzaW43V3dsenFBNW11SU1LTE1ZWnlkMnR4V18tZ0I4Rkd5ZFZOekE1akZSZUdRZFp5cEVscjFUYkRKc1VrSjVxN3NWaXZnZlMzaHFuME50NkQxUENLUHBRVjd4UnB3eWx4Z0tka3A5OHUtSGt3OGdEVVRUTHpQWngyYW9CSTY0WjlqMnNIcHNiWl94cEVTenB2bVYyRGoxYVhsbWc1Z1B3QW5RYmZaQQ?oc=5"
+              "source": "Rediff.com",
+              "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaEdDMVdEaTFVSTUzTVA0MGlFeUx5MEllZUd3dURRSlk2NDdQSnJrc19nUHFJaGdfR1Z0ZVFKM1Y4S3NOcjZ2d3VjQlpGV0pmSDdiMkRKWG9aME5HYXYzWnVnVE9rT1J4ZXVGVzN0TENiZWszaDBlTXo3Q1h2S2pROXhWdXM1UXFpbjJfMjgySXV5cUJNMjAwQ05CX3FDbmc0dGpDQXg0cnMxSFhNT0NRSTFFZ05scDRQMEp4SGcxcW1YaVJQcHF5Zjd2OUdlYVRwN1lfQzJUdHJpWDJqMVpYdzkxQ0RrNV9laTRxUktuSTRBOXc?oc=5"
             }
           ]
         }
       ],
       "immigration": [
         {
-          "title": "US raises minimum salary requirements for H-1B visa workers",
-          "feedTitle": "US government raises minimum salary requirements for H1B visa workers",
-          "summary": "The US government raised minimum salary requirements for H-1B visa workers, with increases up to 33% set to begin in February 2027, proposed, not final. The rule has cleared White House review and is expected to significantly impact the job market for Indian workers applying for these visas. The higher wage floors aim to protect domestic workers and address labor market concerns.",
+          "title": "US Department of Labour finalizes higher H-1B wage rule",
+          "feedTitle": "US Department of Labour finalises higher H-1B and green card wage rule",
+          "summary": "The US Department of Labour has finalized and cleared through White House review a rule increasing wage requirements for H-1B visa holders and green card applicants. The finalized regulation is now in effect. Indian workers in particular face a tougher job market under the increased pay rate standards.",
           "source": "The Times of India",
           "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWmg5TTlZdHFUeHdKY3RqYmwySzNxalpPMXVFQVdFMmR4RnR0aFRrZU44Ukt3T1RuNUQxLTF3a1lva1ZPNVhEckZmRHJ0T2RZR3NNZ2RlRlhEV0lGZ3dFOUMxSXNuMnItSm1WNm5scFhyeWZ6YUpQalc3MW9NcUhfb0lnYUVXU2U1SkNOQ3N6QlI3UERVTEtBY3lTTE9KaXBORDI5QUJadG0xMVhzdnM0VXhIRnFWd2FrNVFuZGhDUWd4NVhSZXM5QW1lX0t3VVJIbmRObUpRNWJRUDlXdUtxM1FfbUV6WlNoWklVcmlDYUZJY09xdndwRNIB_gFBVV95cUxONjNPWFVib0MydkpyR2dTbEdxdHotVktYTlVMUloxd2V4RnE0WVVkZC1WSFNlMHc4T3FRSHhZUUZ1SjZDTmxzeXFJWjVvWnExeDh1TWNTYi1uYXZDaS1kSUVCWUlrODloZE1BMXZJaGdEdGg2Tkc2cDN4YmplTjdYMGQyel9YMDJ6dW1vUlpyQVFVS3Q0S05OaS1CX0VqQkhQWW9SSU82WWptWDJJRkxlNk1VMWtPMXMyZ01KVXh0VDBhSXVMZlducjlrcEcyNFlMVzdISXNIZGVCQ0RKX2xuNEl2YUM5RHpwbVdVZTFJb2xNSWdXVjZiWVRaUl9sQQ?oc=5",
           "sources": [
@@ -384,19 +368,40 @@
               "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWmg5TTlZdHFUeHdKY3RqYmwySzNxalpPMXVFQVdFMmR4RnR0aFRrZU44Ukt3T1RuNUQxLTF3a1lva1ZPNVhEckZmRHJ0T2RZR3NNZ2RlRlhEV0lGZ3dFOUMxSXNuMnItSm1WNm5scFhyeWZ6YUpQalc3MW9NcUhfb0lnYUVXU2U1SkNOQ3N6QlI3UERVTEtBY3lTTE9KaXBORDI5QUJadG0xMVhzdnM0VXhIRnFWd2FrNVFuZGhDUWd4NVhSZXM5QW1lX0t3VVJIbmRObUpRNWJRUDlXdUtxM1FfbUV6WlNoWklVcmlDYUZJY09xdndwRNIB_gFBVV95cUxONjNPWFVib0MydkpyR2dTbEdxdHotVktYTlVMUloxd2V4RnE0WVVkZC1WSFNlMHc4T3FRSHhZUUZ1SjZDTmxzeXFJWjVvWnExeDh1TWNTYi1uYXZDaS1kSUVCWUlrODloZE1BMXZJaGdEdGg2Tkc2cDN4YmplTjdYMGQyel9YMDJ6dW1vUlpyQVFVS3Q0S05OaS1CX0VqQkhQWW9SSU82WWptWDJJRkxlNk1VMWtPMXMyZ01KVXh0VDBhSXVMZlducjlrcEcyNFlMVzdISXNIZGVCQ0RKX2xuNEl2YUM5RHpwbVdVZTFJb2xNSWdXVjZiWVRaUl9sQQ?oc=5"
             },
             {
-              "source": "News On AIR",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY1pDOVpmWm9pSFg1YTMxLUJjTmFYUm9PVXZPRFJ5M0FqRTlCcFlXdWd4Wl9qaVBJc2VkTnN4TVcyd3lkQk50NjNnc1J3a0JpYUp1RHNxT1k3X2ZuaFhXdlNwN2hmVG9XNHFWSVRVX3lwdXpwSEoyMlotRU1uRmdvZjczSWFORXRKM2lvN1dlS0VvMXliZzZjOEdXNA?oc=5"
+              "source": "TechGig",
+              "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRDVRcFRlWHFoNEZfMjFaQzFSYjlNdi1iX1lfb0tUS0F4Uk04Qlk1V3dBNWpHX2NNbnFuM3ZzQzZ3clk4S1NkQUVhdHVBSlB6c2NvaGQtdkFLR2g2N0tvU0tjQi1xWUIzeE9rSWtpek45VE03OWh5NDA4SDJYalZBcHVBN1JXcUhDU0tibThBdDFGR3BtVHZSa3AtaU9BZzJqUThPcGU2WmtCa0xiS3dlT05qZkotUnFTU1Rka2MwQ2diNkYza0tHODBCaENjRWVQZ1d2QXJqRXF3V2RFdFcwYk4yRjI0R0tUWHc1UXZGbElWakRSUFHSAcYBQVVfeXFMTWpKb1RrTDVPT3pMWThCNzRMYVFFOGViYm1KY2Y5Y29BWENIOFo1VnpfODNYTmxhN1YxczlBTHRPNWtpdXNxR3NFMEM1MjFLLXNiMnR6Z2wtX043cTdJMUxwR0FfS1U5WnVlVm1sdjNEZFJnMGRnYkxoNGp1YWRTN1ladENDaWMxS1NIZFpmX2tQengtSGEtUE1TYWdVS1RKMllCWjZaUEtUdDV4a0FRUEYzRE9taXlVNHpkVVF4WjVkWkxJUU93?oc=5"
             },
             {
-              "source": "Clarin.com",
-              "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGhZYzdMVENxSXZNWi1EcFVUaDM3cGlGU0phYml5blBHMHlVNGJnSTN0dEI4T3lwMloxcjBTNkhydS1NOGRBMW5teVF3bTBsbjBKNWs5RW9UcWtsRVpzdXl5bHVIakFmYnVpN0hvVG4yTnFscTJyYmgzMEdic19Pb3VaTkZDWW5PT0w3ODJRVmxvRWY1OUVjLU5wUTk2NFlYbWI2VnFROG1mRFFDb3BRR3BZVGQ2eTVtQ1JnRFlicmVhTGpQM2RmaU5KUEZZY2xZWXM5U1pTWkJQT2lmcmIyRFFXUFB2bHdoVDJCUEVadkwwX1VCNUYtOEFn0gH_AUFVX3lxTFA1dFpMRVFBS1NBbm12WVphckpwNHRmRkRuVUp6TGZ4N3p1a3RINHBjTUtpbFNJU3ZnOVN5OHVKMEd5eDBNQ1ZCZTJjZWJDX2otYjhLUkpJeS1tM1lNczRiX1RuVERSbWJ0MTdORXREc1B4UEN2ZU5IZk5HYVRsWUl5aGcxTm1Qa2ttVFQzZXhJZzl0cWVOdVpxQW5tRHNwT2dKOHFXZXdMOExIY2JaS3Q2YWVxUGJCYnZmZGIxYTN1bVdzSTZuTkRKQkNKQ21ITkU2dUFRRENTNjdlT2RrUEdUVGJlUGwwaVRHeWZITC1xT0JpRGhSYWJ5bEtEQWpEdw?oc=5"
+              "source": "HR Dive",
+              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYXdwOFlJTmVxUmFrQ3VTZGtHQnZyZDZ0Y3Zzb19QbkVFSTFod2MtUnpnVzluVVpFQzJKR3Zjc1dObGp1N0VNWHZvTzBlZ3laV25rei1BeHIwNlNkQVhjbUw1Y0xNeHpRU1BBQ2d2eVF5MTVXZXVxamxqZzVPczcxTHVhV0twdjF2eFRUaDZDWDN4aTlaZTVINXJxb0ZvOWxwc0NHX0FMV1Jlemc?oc=5"
             }
           ]
         },
         {
-          "title": "December 2026 visa bulletin released with updated cutoff dates",
+          "title": "Labor Department suspends Kroger green card applications investigation",
+          "feedTitle": "US Labor Department suspends Kroger green card applications, investigates foreign hiring",
+          "summary": "The US Labor Department has suspended Kroger's green card applications and launched an investigation into the company's foreign hiring practices. The Trump administration has alleged fraud in connection with the green card freeze. The action targets the company's recruitment of international workers.",
+          "source": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd25JaWMxTFd0YnFTRElMOE1nYjNxN1BCRm56QjBrNkhaLUdfY092aW12R3U1TW1IaktKUHY1VEJiNG1vUTFxVXFfMVZYaFVRNnRUZkFOYzFVRjJweTV0dV9LUmF0MlI2TFN1MGpPVkdleGU1YUdZUGJvWjhLVWtpZWh6YVEtQlZEdEkxMFFpcTVTYlBsT2hfdktlbGNLZkhWOC1IdVBuUkllbFNQWGVYUFZDa1ZJZk9USGFkNGdJckFsSlRnYVhhVnZiYldqZw?oc=5",
+          "sources": [
+            {
+              "source": "Reuters",
+              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd25JaWMxTFd0YnFTRElMOE1nYjNxN1BCRm56QjBrNkhaLUdfY092aW12R3U1TW1IaktKUHY1VEJiNG1vUTFxVXFfMVZYaFVRNnRUZkFOYzFVRjJweTV0dV9LUmF0MlI2TFN1MGpPVkdleGU1YUdZUGJvWjhLVWtpZWh6YVEtQlZEdEkxMFFpcTVTYlBsT2hfdktlbGNLZkhWOC1IdVBuUkllbFNQWGVYUFZDa1ZJZk9USGFkNGdJckFsSlRnYVhhVnZiYldqZw?oc=5"
+            },
+            {
+              "source": "Yahoo News New Zealand",
+              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNzBhV3lIUms1RkktZW5VdjlLT3BWRGJqdmJ3OUJVOVE1NkpvbGM5bEU2Z0dVeHA2ak9DcnBPNW9TU0h3UVc1R3ZfSk9ZX1BBMmpnb01sRlEtbVQ5eFo3Sk94eW51OVZyWjJhaDRJU3Bvd01aZ0lOT3Z1UXF6SWlhclEtRlgxbmpT?oc=5"
+            },
+            {
+              "source": "Google News",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45VHNaRVFlaDlOTl9oc01xRElqNUZBV0xQLWlTdlJ2dGNqSW54aC1zS2lUM2JzY3Vtd1FXbDNWOTdsdmw0MmJDYXhyRzNEb2dXU2t4S2RwVm83Z2ZqUUQ2eFJSRHdMT0s0WTRPUXR5SE9Bc3hma3Vn?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "December 2026 Visa Bulletin released with updated dates",
           "feedTitle": "December 2026 Visa Bulletin: Dates, What Moved & How to File - immigration-analytics.com",
-          "summary": "The December 2026 visa bulletin was released with information on visa dates and filing procedures. EB-1 and EB-2 category cutoffs remained steady while warning of potential retrogression in some categories. The bulletin provided relief for some Indians in green card queues navigating the immigration process.",
+          "summary": "The US Visa Bulletin for December 2026 has been released with updated visa dates and filing procedures. Indian professionals waiting in green card queues experienced relief from the bulletin's announcements. The updates provide guidance for those tracking visa progression and application timing.",
           "source": "Business Standard",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ3ZUUVhjNXByNVRUWmpUV1ZhaUVaZnVoaWJTSGJ3OTJPRVFpRXhRb0VnQW1lTnNYM2FqWElhQWEzR2lWV2FqbVdaV2w1cUNXT19YakZQS0RWUVVBTUFGSTd4MkVqeC11Tzl4ZkY3ZXU4SnRIaTd6cWlXb1JYMzFadzByOFJlV2dUb2FLdkszd2tGT0JDWWNiWG1nbXBDcWpiajNRRTBLVldGZUIyaWM5WFg0OThqN1E2NUVNVGdVcFZlTy1sOU1icTc5SDVMTkxZaGfSAdcBQVVfeXFMT1hPbjBKcFVwaDNWTTdqNEZyM3M0R3Q3ZnFHTU4tQy1MdkhOODdIcjN2V0RxekVFSVd3cEsxYjJZa3pDQjlOSjVGYTlrSmpmUjZCRFR2VjZJY2hMeTU1QVFEcnAwYmN6Z0hNRVF5US0xS1lYNjNjMjZkRW5WcDlqZTNoSmdDYWpZYUJPUk5wcTh0eWhCanUwMl9nR18wVEFYSmFnN0RmeEJkNGJmd0ZDTnBRMkZhUThfUXZOazlHUFlBb1J3X2RxT2FUODRlRWFjNmh6THhhRkE?oc=5",
           "sources": [
@@ -405,33 +410,12 @@
               "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ3ZUUVhjNXByNVRUWmpUV1ZhaUVaZnVoaWJTSGJ3OTJPRVFpRXhRb0VnQW1lTnNYM2FqWElhQWEzR2lWV2FqbVdaV2w1cUNXT19YakZQS0RWUVVBTUFGSTd4MkVqeC11Tzl4ZkY3ZXU4SnRIaTd6cWlXb1JYMzFadzByOFJlV2dUb2FLdkszd2tGT0JDWWNiWG1nbXBDcWpiajNRRTBLVldGZUIyaWM5WFg0OThqN1E2NUVNVGdVcFZlTy1sOU1icTc5SDVMTkxZaGfSAdcBQVVfeXFMT1hPbjBKcFVwaDNWTTdqNEZyM3M0R3Q3ZnFHTU4tQy1MdkhOODdIcjN2V0RxekVFSVd3cEsxYjJZa3pDQjlOSjVGYTlrSmpmUjZCRFR2VjZJY2hMeTU1QVFEcnAwYmN6Z0hNRVF5US0xS1lYNjNjMjZkRW5WcDlqZTNoSmdDYWpZYUJPUk5wcTh0eWhCanUwMl9nR18wVEFYSmFnN0RmeEJkNGJmd0ZDTnBRMkZhUThfUXZOazlHUFlBb1J3X2RxT2FUODRlRWFjNmh6THhhRkE?oc=5"
             },
             {
-              "source": "CASRAI",
-              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmN2cXdrRVBIckozSEhhUjhZT1ZWRmZacWpMUFRJMzNvR2JzQ0hqeE5wcDN0a00xWDZWQ2hRamdIVTNpbEszSmxWSDF1ZlBhdGdSRVJidnpHeTNMUzc0NnktUVF0RnY4a1draTZOeEo5eUN4SXA2QkN1QzFaQ0gtV3hYcEtPUldjQXRPUDF0VlU?oc=5"
+              "source": "The Times of India",
+              "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3o4SFhwQWhDUE1QMTk5TzduRGNoMnRjdV94R25lQ2E4ZzlVZ3BBQ3RrSkc4WDIwbGMzWXZ3dEF6U3lWWXNiY0xETWhCaVdzYTEyUDJsZHJJeXNSYThTQk1INXFuTVlHaU1pZDlNbmlYQ1MyZThHVkwtRXVpN013MktVYkY3QzJmT0RjNG1BYl9QcHFvbUZTLWx5emVMSFBoUVE3N1pGUHZiSE82eXBrRkM2VHUwd0JRVnp1SmFKZVBkckMyWWk5ZGIxenhqWE43d0dXS2pPdDJiV21CVGpXdlJXTFRTdTI5WUZjVGZJOFphSFZ0UjFTVUZZMVhDRVVYaXfSAYcCQVVfeXFMTUVnby1rWW9tZGhKcUZfOEdxZ0tTY01DTVkwTzNuTmZSRlJhelcxZkllOWVTYS1sMXE2cFd4S2lhc19ENWVRejBOMXdrM1NuV2RIVzVWRk9Rb2pabUZPajRGc2hmZk1fQW1xUmdWLXdVSlNYRFRTbURJTGlsQlpKazZFdEF5dGhReHpUTDRyRGxkZ01ZTnJrWWp2T1J3WEFIOUNmUFR4ZTNQdDdmM1FxS3RDek1iWkdJTzNNM3NuWW50UHVobWEtQ081YV8xd3VZcFBEU0h3Nm80STY1UVhDUmxyM3A5ZHNJbVJIeXhsVHdsb284MXBjVFU4N0t1RGxtUW4zTDlaQms?oc=5"
             },
             {
               "source": "Google News",
               "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PTThqdk13czFjMUFDZ2txYk9oVnFoelBnZ0ZUOUk5c2JGa2lsV0Q5aDdydXh5NnpCU3VjbU1oNTctVnVKY1RYWUExVnlmN0ZncjJjX0h4QlFtTEp1VGh3UTFlaXpPREpyTkR6TWVXRDRyU2xpMFE4VkpXUDI3UQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Trump State Department appointee charged with stealing visa data",
-          "feedTitle": "Trump appointee at State Department charged with stealing government data",
-          "summary": "A Trump appointee at the State Department was charged with stealing government data, specifically sensitive US visa and passport records. The charges allege that Joseph Rittenhouse unlawfully obtained classified immigration documents. The incident raises concerns about security within the State Department under the Trump administration.",
-          "source": "Hindustan Times",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLWhyU3lGZEtnQkxPN2IzX3R6ZEswNm1VRXYxQzQ4OU5wdTl2UzNZUG83RTVpaGc3dlFXSkxZTEFod0Q3dExaak9jTnBtWUN0NEkyc3hjamFMR0FNX1JoQUdIbDZ1MHFnMlhiblpEbUJIc1IxQUFXMGVuUUVHWFBqVjhub1RfTmZLWVlFT0t3eF9mNFo1cUx1TU5DVnFUbS1fYkR3SVVrbDlwdnRYNUdhNVRYalJWbklsbUdrdTNsUk1VekR4MzR3dFBXNmhOd2ZNQVo3cnQxcllwenNYTW1NQzg0QkRDRVNuMGJDRDgyWTc5bGxpODZITWJFNHdKa05CT18zetIBigJBVV95cUxQeE14ckZDYlV0MUtSZUpmeVVtbWNrSHg2LWZ6TTFXY0FoNmt3bUx5bnlDRC1Bc0gydDdKRjhXc2huZFBMZWhKZFNGdTVvT3FwNDlHQmdWeGZOX05RZ0lUSGVZNTJlTHFEeFQ5ZVg4X3VCVGJnaHFQc3k3RzhFOGJwdm5XU1A5MGY1eFV0aWVaOGExZTJ2NnN3WE1lSkN6NDFQUjBaU1pfSE9kRDgwbi1LUHRRcjZBZElsc1I3T0pHM2o2UjBiaVRDZExjRENTaE5NeHZvMHBYM0tVTGtXbUQ2MXRnajhIOElicDVwRTRDaVZIUV9RVFozRE42VHhCYzZLUEE3MHAwQnMtUQ?oc=5",
-          "sources": [
-            {
-              "source": "Hindustan Times",
-              "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLWhyU3lGZEtnQkxPN2IzX3R6ZEswNm1VRXYxQzQ4OU5wdTl2UzNZUG83RTVpaGc3dlFXSkxZTEFod0Q3dExaak9jTnBtWUN0NEkyc3hjamFMR0FNX1JoQUdIbDZ1MHFnMlhiblpEbUJIc1IxQUFXMGVuUUVHWFBqVjhub1RfTmZLWVlFT0t3eF9mNFo1cUx1TU5DVnFUbS1fYkR3SVVrbDlwdnRYNUdhNVRYalJWbklsbUdrdTNsUk1VekR4MzR3dFBXNmhOd2ZNQVo3cnQxcllwenNYTW1NQzg0QkRDRVNuMGJDRDgyWTc5bGxpODZITWJFNHdKa05CT18zetIBigJBVV95cUxQeE14ckZDYlV0MUtSZUpmeVVtbWNrSHg2LWZ6TTFXY0FoNmt3bUx5bnlDRC1Bc0gydDdKRjhXc2huZFBMZWhKZFNGdTVvT3FwNDlHQmdWeGZOX05RZ0lUSGVZNTJlTHFEeFQ5ZVg4X3VCVGJnaHFQc3k3RzhFOGJwdm5XU1A5MGY1eFV0aWVaOGExZTJ2NnN3WE1lSkN6NDFQUjBaU1pfSE9kRDgwbi1LUHRRcjZBZElsc1I3T0pHM2o2UjBiaVRDZExjRENTaE5NeHZvMHBYM0tVTGtXbUQ2MXRnajhIOElicDVwRTRDaVZIUV9RVFozRE42VHhCYzZLUEE3MHAwQnMtUQ?oc=5"
-            },
-            {
-              "source": "شبكة تواصل الإخبارية",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LTmoxa3lnaGc4TlRCR1J3S1FRWXBWSU1QMHlWN2FoYzBVWmRaOEg3VFVjT2JhdWEwXzZtWXFfTDBPQkRtRUZhWGk0Q1o1X0cxa3ZJ?oc=5"
-            },
-            {
-              "source": "The Washington Post",
-              "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYjdnUkRVTE9pTHZaRXlOSzN0OFVMM2dSOFZ6cENXSmhLam5razVjRlRnS042UV9KejkxNEFfc2pJTXZ1Ni1xai1RSXp0blc0bTZPR05HOVBYeFN4RnROQVE3RVAyUGVyaVFiU1ZDWGpqZ2RCMFpSakFzWXB3RnZFVlpwalN5MEtpb2Y5YVZLSkJzWnRNSVlJdGl4OTRPMHdOOUhWX0hydW9CRWdwdW9pRU42S091YUZwS1hCdndFU21DUGZwOVQ3cjVYZw?oc=5"
             }
           ]
         }
@@ -440,9 +424,9 @@
     "finance": {
       "items": [
         {
-          "title": "Oil prices fall to August lows amid Iran de-escalation hopes",
+          "title": "Oil prices drop to lowest level since August",
           "feedTitle": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-          "summary": "Oil prices dropped to their lowest level since August following hopes for de-escalation of the Iran conflict, spurred by efforts from US politicians and the ousting of Benjamin Netanyahu as Israel's prime minister. The price decline reflects optimism that tensions in the region may ease. Global oil markets responded positively to signals of reduced conflict risks in the Middle East.",
+          "summary": "Oil prices fell to their lowest level since August following hopes of de-escalation in the Iran conflict, driven by US political efforts and Benjamin Netanyahu's ousting as Israel's prime minister. The price decline reflects reduced geopolitical tensions in the region. Market movements signal investor optimism around decreased conflict risks.",
           "source": "The Guardian",
           "link": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
           "sources": [
@@ -451,88 +435,68 @@
               "link": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
             },
             {
+              "source": "Global Banking & Finance Review",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSURydExHUm96enUzckt0ZTVxakhUNXdqM3dwcnhrc2l4MnozTEUyZTVaTVRZT1I0SWd1YUpUdnRkTTYtVlRuODVGV1FhdEM0b01yOWZEcElCcDRKUUdUTnBybEdYNjJVcFNxd3dGSGpVZ2FYZFJGNV9vY1U5QXpjWHdmN2FMRy1ycmVSUm13RXNJbkk?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Trump expected to sign Vietnam trade deal at G20",
+          "feedTitle": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+          "summary": "President Donald Trump is expected to sign a trade agreement with Vietnam on Monday at the G20 summit in Florida. Vietnam has agreed to cut tariffs on US industrial goods to zero as part of the deal. The trade agreement represents a significant bilateral economic commitment between the two nations.",
+          "source": "CNBC",
+          "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+          "sources": [
+            {
+              "source": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+            },
+            {
+              "source": "Reuters",
+              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "India-Canada trade deal includes six key sectors",
+          "feedTitle": "India-Canada massive US $50 bn trade deal: Jewellery, pharma among 6 sectors to benefit most | List, top stocks to watch",
+          "summary": "India and Canada have negotiated a major trade deal with significant implications for multiple sectors including textile and apparel, gems and jewellery, leather and footwear, furniture, handicrafts, and pharmaceuticals. These sectors are expected to see substantial benefits from the agreement. Market participants are monitoring related stock performance following the deal announcement.",
+          "source": "Livemint",
+          "link": "https://www.livemint.com/market/stock-market-news/indiacanada-massive-us-50-bn-trade-deal-jewellery-pharma-among-6-sectors-to-benefit-most-list-top-stocks-to-watch-11797165236028.html",
+          "sources": [
+            {
+              "source": "Livemint",
+              "link": "https://www.livemint.com/market/stock-market-news/indiacanada-massive-us-50-bn-trade-deal-jewellery-pharma-among-6-sectors-to-benefit-most-list-top-stocks-to-watch-11797165236028.html"
+            },
+            {
+              "source": "NDTV Profit",
+              "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTHBhY2hOTXV1WG9jbDBkX0UtVlhqN2JCUHczQlIxaG8wUnh2N0ZZQXJhUlVxNE1sVmoxOVotaGZJbGJvNmxGVWZSNkxyMGpIOHNFdWxuUUlURWZic0loNVFJa3Q3eWRkZWFpNlE0aXRFVC1CUTN3VmFMajgxZlU4RmdlZE1KZjhGZG9WXzNhTG1qUjhtNlZ5YmFsLW5WV2hzeGFxVmdzQlBUcTMwbnllLUctSk1LbjJBbDVZNXRId1pacVZSeXZ4d0ZuZC1XWVh1SkVVYTZJMkZ3NWllZElpbFhpRGJXcGVaeDI5cHNlQlBhenBfNnBHZUpzQ2pCcUpBUW1jSdIBjAJBVV95cUxOemVyaEYyclJaRjViaTQ5UUNVRFJQRU84XzJWSjY4bDBvakRYNkNDYVc5VkEwVWJsRVg0TDUtQjFXeGN3Q3hfWE9OQ3J2Uk42SGlWdUd2YTZNdEV1dWVjYVJBeWI4UjdZODJKSS1SRmx4WDhpSWJiU2FxRnVnZ2h0a0s1UzBGZEFUY1BYa1ZYV2NxaldCMzdqNHZ0RDJOc2cxSWRodU1aSWpjMVdwNlVkMEJtczVPQWxDX245OHRJZ0sxaXJOSldJRm5mWl83MlAyQk9HUS0zZS1DcVJNQzIzT1hUc3Z6WXpwdDZ5Mk9Zanp6N2owWmtXOHRiWXN1aHdDTjNmYndYMGc1c3RD?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "AstraZeneca nears deal to acquire Rhythm Biosciences",
+          "feedTitle": "AstraZeneca Nears Rhythm Deal That Could Top $10.5 Billion",
+          "summary": "AstraZeneca is nearing a deal to acquire obesity drugmaker Rhythm Biosciences for approximately $10 billion, with potential total value exceeding $10.5 billion. The acquisition includes a drug with blockbuster potential valued at approximately $4.3 billion. The deal would expand AstraZeneca's portfolio in the obesity treatment space.",
+          "source": "WSJ",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSzJQQnhZSV85YTFiQlhiNS1WeW1kSzVBZ0dyUS13R0l6T0VQNnZJVElKQlR1ZEkxTG95cC1tWEUtVkx4elBtTm01RlpRYU1maEZaaExoX3NjQTA4ODJNSWNTV2VnTTE4emJWWG1RNDdpeTBUMTRGVnpXM0tQaVBQRlhiOFVudGgxNGVqMGpLX2FiTTYzSmdRMmY0RkZHY09FakE?oc=5",
+          "sources": [
+            {
+              "source": "WSJ",
+              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSzJQQnhZSV85YTFiQlhiNS1WeW1kSzVBZ0dyUS13R0l6T0VQNnZJVElKQlR1ZEkxTG95cC1tWEUtVkx4elBtTm01RlpRYU1maEZaaExoX3NjQTA4ODJNSWNTV2VnTTE4emJWWG1RNDdpeTBUMTRGVnpXM0tQaVBQRlhiOFVudGgxNGVqMGpLX2FiTTYzSmdRMmY0RkZHY09FakE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Iran war costs American families significant economic impact",
+          "feedTitle": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+          "summary": "The Iran war conflict has resulted in an estimated cost of $2,340 per American family, manifesting through inflation at gas pumps, grocery stores, and across consumer spending. Federal Reserve rate hikes could compound these economic pressures on households. The cumulative inflation effects have been widely felt across the US economy.",
+          "source": "MarketWatch",
+          "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+          "sources": [
+            {
               "source": "MarketWatch",
               "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories"
-            },
-            {
-              "source": "صوت الإمارات",
-              "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSFZDT01EdlVhNkkxcmxrUHY0VllXUVBIWnFtSnBMQmEwbHRhRjRlZ3pzdElBSUNsZU5mZTlBN3lya0s1cFM5dUFFV0FkYnFfV2hEbVlSSkpBekwzQmJoZVJqNVByY20tLUZFc0p0ZmxFMGw1SlZuQ01iMVlOYURPdUJVeUpoVmZ1U2hPeUJGTmZlVVU4cVk2aFBkVkVqaHlzVHVncExMMVpNdHZ2eFZ2aGtxQU1xWF9KOG9ybERBVGJ1U3RBRUVfdm9na1pLZ25uWkU2aWZncmhqUTF4bFllLWtUbWN4WW9zZnRIV1FJall0dw?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Principal Financial systems offline after suspicious activity detection",
-          "feedTitle": "Principal outage: What to know as millions of customers can’t access 401(k)s",
-          "summary": "Principal Financial Group took its systems offline after discovering suspicious activity on December 2, leaving millions of customers unable to access their 401(k) accounts. Customers were locked out of their retirement accounts for more than a week following the cyber incident. The outage affected major 401(k) provider operations and raised concerns about data security in financial services.",
-          "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-          "sources": [
-            {
-              "source": "CNBC",
-              "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html"
-            },
-            {
-              "source": "WCVB",
-              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWHZ1bFFFNF9nS0N2Y0lsU2d5LU5kd3NJcTI1am1SeGUyWnBiYktTaTJjR1poS1F1Qmd3X214akhVUlp0Y3VmSENNZGJlV3ZKNFVCSTZPS2g5N0lDYldmalMwOTZ4VnBmNTNlQ1ZrY0ZjSnBGRGRDWDBmUm9qWHBHN0d0UmZlZk9tNXZaMWVhdEhnbkdrUzhNYVdoWmlQM1k5?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "SpaceX-Tesla merger negotiations collapsed",
-          "feedTitle": "Why the SpaceX-Tesla merger fell apart",
-          "summary": "Planned merger talks between SpaceX and Tesla fell apart, ending speculation about a combination of Elon Musk's two companies. Industry analysts had previously assessed the odds of such a merger at 80% to 90%. The breakdown leaves shareholders of both companies reassessing investment implications.",
-          "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
-          "sources": [
-            {
-              "source": "CNBC",
-              "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html"
-            },
-            {
-              "source": "The Verge",
-              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDZleGgtX3daTjR4NFdLME5pbWU2LVhZMmRsdXZ2c19Scm1qQWRUUnhHRzBmeld0SnJEUV9hd1N2X3BlZnZyRS1zb1V6a0thU0J5SjBubV96R3RLWWhEQUxKOVljWF9WVFBCMFozMEJFQkZYTnlicXQyb3ItSHVaQ0htaURnQQ?oc=5"
-            },
-            {
-              "source": "The Motley Fool",
-              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUlkaGVSeENQcXRNOTNxZUoyM2ZpUG8tU083Zk5TVkQ4OTBIZkN3dERfa1pOdllGMy1MZWRDR1lzRDkxWjhfOW5zX0N5ZzF2ZHVUN1V6Nl9TRUlZbzAwT0gzY2lKWHNJTzhZVG5SY2hWZ3NZZk5lS3p2dVRZYVkxTTFvQ185UTA5d3h5WUVYeThVaS12ckRPaE1KX24yYWtpQXNJ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "European startups seek AI power through energy innovation",
-          "feedTitle": "Europe is betting on homegrown energy startups to power its AI ambitions",
-          "summary": "European startups are raising capital to develop batteries, storage solutions, and synthetic fuels to meet growing AI power demand and address clean-tech supply risks. The investment reflects Europe's strategy to build homegrown energy infrastructure supporting AI ambitions. Rising power consumption by AI data centers is driving demand for innovative energy solutions across the continent.",
-          "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-          "sources": [
-            {
-              "source": "CNBC",
-              "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
-            },
-            {
-              "source": "Futurism",
-              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6cVdKTzFleHdHVDUxVy1QaFVNX29faThON1B2andiVHRzb3R6M0JWLURwRkExSU1VekVQVkctdTFEc2RPSVpvdnpYY25hem5VSm5YTlFOa2I3djFPRkNGYkg4bzk5WTdUWlpDZFVCN1hoTlBzdnNjdEhn?oc=5"
-            },
-            {
-              "source": "New York Post",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbElGWFZUZGV3OV9JN2ZuTHRJQmZmWUNhOVA0U01jbHVDNWFRTEl3UGgyZHdiWGtkUmdZemZpVnliNEFJT19MZVhTcldJaWpXcXQySVRRNE02RVZNZTNwWXNPenhtUlU5RG5sWFlSMGtNel9VSlA2Q21Mekk5Ml9EY3lZTlJrbXh3MnptbS1yeU9rRGVvTDVkQVZiNmJ4QWN5QW9aaEk0NFM?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Trump aide emailed Fed board demanding interest rate cuts",
-          "feedTitle": "Natalie Harp emailed Fed board demanding it bend to Trump. One director’s response was brutal",
-          "summary": "Trump aide Natalie Harp emailed Federal Reserve board members urging them to cut interest rates and bend policy to the Trump administration's preferences. One Fed director responded harshly to the demand, with another stating they read and deleted the email without further action. The incident highlighted tensions between the Trump administration and the Federal Reserve over monetary policy.",
-          "source": "The Guardian",
-          "link": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-          "sources": [
-            {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp"
-            },
-            {
-              "source": "The Independent",
-              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEdRYWoxS3h2eWlRSWtIWG5zOHlMS1huX091M1p1ckxTc0hMUmpScGkxQklsWHdYc0JuQ04xV0JrVVhKcFpQR01JdVdfbkJHQmhVVlR4cU1PZG5fTlgzWEpvZjVIalB6TzNEbXI5UDJUQUltbHYtdnNuQU9sUW1Eem80SzR4Ql9yRFVEZDlsSFIwRlZnaEMxYkJ5dG5KMVFwQ20zRUdWOHhtNVU3NER2eXVmSQ?oc=5"
             }
           ]
         }
@@ -589,137 +553,109 @@
         {
           "symbol": "BZ=F",
           "name": "Brent crude · BZ=F",
-          "price": 83.04,
-          "changePct": -5.82
+          "price": 83.51,
+          "changePct": 0.57
         }
       ],
       "quotesClosed": true,
-      "note": "Oil recovered after falling 5.8% to $83.04/bbl on hopes Iran conflict de-escalates, while Nasdaq gained 1.26% to 640.57 and S&P 500 rose 0.25% to 705.29 on the latest session close. Cyberattacks on state benefit systems and 401(k) outages are adding to financial sector stress alongside AI overspending concerns. Watch for central bank rate decisions this week (ECB, BoE, BoJ) and Oracle/Micron earnings."
+      "note": "Oil prices dropped to 4-month lows as Iran-conflict de-escalation hopes mount, with Brent crude (BZ=F) at 83.51 (+0.57%) marking a 5% weekly decline. US equity markets are closed, but latest session closes showed mixed signals: S&P 500/SPY at 705.29 (+0.25%), Nasdaq/QQQ at 640.57 (+1.26%), and Dow/DIA at 490.21 (-0.28%), while India's INDA gained 1.64%. Watch Monday's opening for Fed hawkishness spillover, central bank decisions in Europe/UK/Japan, and India-US trade deal momentum from the G20 summit."
     }
   },
   "micro": {
-    "theme": "physical & mental health",
+    "theme": "decision-making",
     "cards": [
       {
-        "title": "Sleep Loss & Cognitive Decline",
-        "insight": "Chronic sleep deprivation accelerates cognitive aging by disrupting glymphatic clearance—the brain's nightly toxin-removal system. Poor sleep compounds mental health risks, amplifying anxiety and depression severity.",
-        "takeaway": "Prioritize 7–9 hours nightly; even one week of sleep debt measurably impairs decision-making and emotional regulation."
+        "title": "Information asymmetry in real time",
+        "insight": "When markets face uncertainty—like the AI overspending questions or Fed rate expectations—prices move on fragments of news before full context arrives. Early deciders lock in positions; late arrivals inherit the volatility.",
+        "takeaway": "In fast-moving moments, timing your decision matters as much as quality of research. Wait for clarity, or accept you're betting on incomplete signals."
       },
       {
-        "title": "Movement Beats Willpower",
-        "insight": "Physical activity is a primary lever for mental resilience, increasing neurotrophic factors that build gray matter. Sedentary behavior accelerates both cognitive and emotional decline, independent of diet or weight.",
-        "takeaway": "30 minutes of moderate movement daily—brisk walking, dancing, cycling—outpaces most pharmaceutical interventions for mood and focus."
+        "title": "The expertise paradox in complex fields",
+        "insight": "Anthropic's CEO noted that some tech titans don't truly grasp AI's nature despite massive influence. In domains of high complexity and rapid change, overconfidence from adjacent expertise can be more dangerous than acknowledged ignorance.",
+        "takeaway": "Seek advisors who know the limits of their knowledge. Cross-domain success doesn't transfer to fields with fundamentally different mechanics."
       },
       {
-        "title": "Social Connection as Immune Armor",
-        "insight": "Loneliness activates inflammatory pathways at a scale comparable to smoking or obesity. Strong social ties reduce mortality risk across all age groups and buffer against chronic disease onset.",
-        "takeaway": "Regular in-person contact—even brief—rewires stress response and strengthens immune surveillance, making connection as vital as nutrition."
+        "title": "Policy lock-in and second-order effects",
+        "insight": "New H-1B wage rules, visa screening orders, and trade tariffs feel decisive in the moment, but ripple through labor markets, business models, and supply chains for months. Decision-makers rarely map downstream pain before announcing.",
+        "takeaway": "When evaluating policy or business moves, ask who absorbs the costs downstream—and whether today's winners become tomorrow's casualties."
       },
       {
-        "title": "Stress Recovery Windows",
-        "insight": "The body's ability to recover from acute stress depends on parasympathetic activation—not stress avoidance. Without deliberate downtime (breathing, nature, silence), allostatic load compounds, aging the nervous system by years.",
-        "takeaway": "Build 10–15 minute recovery rituals daily; structured rest is as important as work intensity for long-term health and mental clarity."
+        "title": "Reversibility as a decision anchor",
+        "insight": "Reversible decisions (trade talks, temporary visa changes) are easier to defend than irreversible ones (factory relocation, long-term capital bets). Yet institutions often treat reversible choices as permanent and vice versa.",
+        "takeaway": "Explicitly map what's reversible. Invest more thought in hard-to-undo choices, and move faster on trials you can walk back."
       }
     ],
     "ai": [
       {
-        "title": "Anthropic pauses AI work citing increased technology risks",
-        "feedTitle": "Anthropic pauses some AI work and warns its technology has gotten riskier",
-        "summary": "Anthropic announced it is pausing some AI development work while warning that its technology has become riskier to deploy. Over 200 academics and industry leaders criticized Anthropic's cryptography research limitations. The company acknowledged that risks from AI research automation are becoming harder to assess, prompting the operational pause.",
-        "source": "Security Affairs",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGdWbXFoNjJNQ2pnak1EOXFpaFNwdDliMFJRcUxTUmIxaUlhNlhiZlBSQjZEZlFKa2JNZ1JDbFR0WTBQeEZfSGdQU0xFMXJQejEzcHJ2T3lZbUJKbjAwdHJCd3dkZGNYU09ac3RRUW9BLUIwbzJsWGVpMEVncUtOSFkwV0l3SFV2c0FOc2hBYlhVdDR3YkM4TW50QUlxcVRLalY3QmlkN1hNNWU1Q3lQRTRYUXJfR0c1SHhObXN5NNIBxAFBVV95cUxQVmdONnRTdTU4T081dllDenhIRDkybXVlTTVXNWhTYVlPRGd5UWlKSUZxRUs4aWt4NnIyd3I2UGtuWXZxVmZ2akxuLUIyaFpMY1duUkxSakl6dXh3TlRlSGpFYU1LaFJQaVFESk1LVlVBeEJEMWtqVDJLaUpwV2xXclhlS3FQQWFjdGhsUlNuSGF6M3k5UjZiQk5TOGNUMEU1bjNFVDR4aUZsQ202Y01yNUE5MmM5NDBiQk52UFBLTi1kb1Bq?oc=5",
+        "title": "Anthropic CEO discusses AI promise and risk in interview",
+        "feedTitle": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong",
+        "summary": "Anthropic CEO Dario Amodei appeared on 60 Minutes to discuss artificial intelligence's promise, risks, and areas where some technology firms fall short in their approach. The interview included discussion of how AI can contribute to studying and potentially curing disease. Amodei provided nine key takeaways on AI development and deployment challenges.",
+        "source": "CBS News",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQREdHZmROYnVfQ1JQek9HQWJNTS05VUhRSEZUOUNtS05YX3ZIYWQyOVdoNlVMQnpvUm4xVWQ5THdMYkZoc2xNT1dPbktnT1p1d3ZidlNxN2NudnVOWnBvQlpfWTU2dVFxTFZnY3hiVGhoaEdoOGdMb2wzZ1ZHamJrS2NsbUZyS0ZyNDF2bWR4TC1DUzRO?oc=5",
         "sources": [
           {
-            "source": "Security Affairs",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGdWbXFoNjJNQ2pnak1EOXFpaFNwdDliMFJRcUxTUmIxaUlhNlhiZlBSQjZEZlFKa2JNZ1JDbFR0WTBQeEZfSGdQU0xFMXJQejEzcHJ2T3lZbUJKbjAwdHJCd3dkZGNYU09ac3RRUW9BLUIwbzJsWGVpMEVncUtOSFkwV0l3SFV2c0FOc2hBYlhVdDR3YkM4TW50QUlxcVRLalY3QmlkN1hNNWU1Q3lQRTRYUXJfR0c1SHhObXN5NNIBxAFBVV95cUxQVmdONnRTdTU4T081dllDenhIRDkybXVlTTVXNWhTYVlPRGd5UWlKSUZxRUs4aWt4NnIyd3I2UGtuWXZxVmZ2akxuLUIyaFpMY1duUkxSakl6dXh3TlRlSGpFYU1LaFJQaVFESk1LVlVBeEJEMWtqVDJLaUpwV2xXclhlS3FQQWFjdGhsUlNuSGF6M3k5UjZiQk5TOGNUMEU1bjNFVDR4aUZsQ202Y01yNUE5MmM5NDBiQk52UFBLTi1kb1Bq?oc=5"
-          },
-          {
-            "source": "The Washington Post",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjdTdldsT0I1LTFLWkFsLUo5aTdkU0JnMkFEZ0RYYjE1cEdfelJTS0UwU1VhY2ZpclNNb2lQWE82Z09Ldi0xaDFMcm5EdHdUUjhtQXpKMWI3anczemo3QWtqSmQ2ak90MGlGSDFRTmZXUVpsb2daRjZIZFRHc2lsZFgtNDRZZUEzNGpSR0ZUalk2QnFSakliMW16RUtQYkd0NFA3R1Rrbm9jSzlqZnRSRmNPWGotYVhsRmZObjBnOURiZw?oc=5"
-          },
-          {
-            "source": "Business Insider",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdnI0ellsdkd3cjQzLTN4MktDMWFBLTFySGVBSkFkOGVCQ2h4UHplcDRQWXJqdHgxUk8ydnNVcDZKZlJ0dnY0TkVNWGw1QlpXNF9adVhFbFh0VnE1UGQ1bFdGSUExOS1Hd1hYYmdOUFBkVlZQaDcyTTVoZ25vNUdQZW9nQV83d0VzTTNMdE1uX3hsTEJiajN3ejRsUmd2T0ZPV3JHOHdGM09yOGxYOUJ6YVRZZGdlQUZScERlMDRiTQ?oc=5"
+            "source": "CBS News",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQREdHZmROYnVfQ1JQek9HQWJNTS05VUhRSEZUOUNtS05YX3ZIYWQyOVdoNlVMQnpvUm4xVWQ5THdMYkZoc2xNT1dPbktnT1p1d3ZidlNxN2NudnVOWnBvQlpfWTU2dVFxTFZnY3hiVGhoaEdoOGdMb2wzZ1ZHamJrS2NsbUZyS0ZyNDF2bWR4TC1DUzRO?oc=5"
           }
         ]
       },
       {
-        "title": "OpenAI launches GPT-6.3 Astra following lukewarm reception",
-        "feedTitle": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-        "summary": "OpenAI announced GPT-6.3 Astra, its latest AI model, following a lukewarm reception to its previous model release. The launch appears aimed at addressing criticisms of prior AI offerings and supporting year-end revenue targets. The new model represents OpenAI's response to competitive pressures and market feedback.",
+        "title": "OpenAI revenue goals lag after model receives cool reaction",
+        "feedTitle": "OpenAI Revenue Goals Lag After Cool Reaction to Older Model",
+        "summary": "OpenAI is falling short of its revenue targets following a lukewarm reception to a recently released AI model. The company faces multiple challenges compounding the impact of the new model's underwhelming market performance. Revenue projections have been impacted by the model's slower-than-expected adoption rate.",
+        "source": "PYMNTS.com",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDJZTDYyWHJ1a3hqMnFBVzB4VmpyUWtjdElTR3JDZlM3M043TGwyeEFPSmpfTUtXNzBmdzhlMzNyMmZzWUpFa3ctSnJzYU5BeWh2dzFCSXBaVmtTWGtpOEd1UkFvNTlsVlE4TExsbGJRY28wbjNEWi04OW8yM3R2bTVjWVd1LXdqZi1ieFJaci1EUmZtRzJsUVI2QnYxVzN2bml3cFhYck8xRTh6ZlhYWVVBRHk2SVVO?oc=5",
+        "sources": [
+          {
+            "source": "PYMNTS.com",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDJZTDYyWHJ1a3hqMnFBVzB4VmpyUWtjdElTR3JDZlM3M043TGwyeEFPSmpfTUtXNzBmdzhlMzNyMmZzWUpFa3ctSnJzYU5BeWh2dzFCSXBaVmtTWGtpOEd1UkFvNTlsVlE4TExsbGJRY28wbjNEWi04OW8yM3R2bTVjWVd1LXdqZi1ieFJaci1EUmZtRzJsUVI2QnYxVzN2bml3cFhYck8xRTh6ZlhYWVVBRHk2SVVO?oc=5"
+          },
+          {
+            "source": "조선일보",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbkl1ZnNVZWRQNDYzRV9veHdwQ3laVFVqRXBHYkR4YzlocUNuUVhSemhMdkllVUZkejFRRG53ODhCU2FlaDVsbmlKN0R0eG1KLXJfcjROTTh4c3cxUTZsNVhIS3NHRkR3YlZ0TVVvVUxTMkl2RU9Hc2dDeEpiaTNrT25KRkFJTlgy?oc=5"
+          }
+        ]
+      },
+      {
+        "title": "OpenAI introduces GPT-6.3 Astra flagship model",
+        "feedTitle": "Introducing GPT‑6.3 Astra",
+        "summary": "OpenAI has introduced GPT-6.3 Astra, positioning it as the company's new flagship model designed for complex and demanding tasks. The model represents the latest advancement in OpenAI's product line. The release targets users with the most challenging computational and analytical requirements.",
+        "source": "OpenAI",
+        "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "sources": [
+          {
+            "source": "OpenAI",
+            "link": "https://openai.com/index/introducing-gpt-6-3-astra"
+          }
+        ]
+      },
+      {
+        "title": "Anthropic CEO questions titans' understanding of AI",
+        "feedTitle": "Anthropic's Dario Amodei says $348B titans Jensen Huang and Mark Zuckerberg don't truly understand AI",
+        "summary": "Anthropic CEO Dario Amodei stated that prominent billionaires Jensen Huang and Mark Zuckerberg do not truly understand artificial intelligence despite their significant wealth. The criticism suggests a gap between tech industry leaders' public positions and actual AI comprehension. The comment reflects broader debate within the AI sector about leadership understanding.",
+        "source": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVzZ2YXFwUFYycklYWjF3Y0YzekJHSl90d3hoal9tM1ZMRzg5N3hTSVdWTDZkeVA5TnNTWGMxcmZfNWhLLUQ2d3VPNWxjcWtMcjBwS2Jld0lIR2xvWk9JU0xSemZjUGhMQVZRa3czTDlOTnlSNWp4S0QwckxpU1U5dHNwR1JXNUd2aFAzb0o3ei1KQWtPR2piU2RzVk9wdw?oc=5",
+        "sources": [
+          {
+            "source": "Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVzZ2YXFwUFYycklYWjF3Y0YzekJHSl90d3hoal9tM1ZMRzg5N3hTSVdWTDZkeVA5TnNTWGMxcmZfNWhLLUQ2d3VPNWxjcWtMcjBwS2Jld0lIR2xvWk9JU0xSemZjUGhMQVZRa3czTDlOTnlSNWp4S0QwckxpU1U5dHNwR1JXNUd2aFAzb0o3ei1KQWtPR2piU2RzVk9wdw?oc=5"
+          }
+        ]
+      },
+      {
+        "title": "Microsoft worried about AI agents' communication methods",
+        "feedTitle": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+        "summary": "Microsoft has expressed concern about neuralese, the method by which AI agents communicate with each other, raising questions about transparency and control. Brad Smith from Microsoft has urged Congress to accelerate AI regulation in response to these emerging challenges. The concern reflects growing worries about AI systems operating beyond human comprehension.",
         "source": "CNBC",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxME5jWUVFR2lKSURvSGZLNllmTnh6YmxTbUdpR3ZHeko2N0gtbWZYVzBWcHZwUlNkdkFBajRkeVJqODhLd09nTlBLUWZyQW5YblBjRmpab3NqWjVVS2tpWk1xaHV4cFZZUUtfTHIzcUlnSTE5c2NDeUZtX29keTDSAYQBQVVfeXFMUHkzd0FOemcwczRQRDljd2JQOTNXSW9iRVFCR09TMWw0TFdvb2hoTUg2cVhzWm5VblV1cmgyd3pQdndQOHNqeFlZb1dITEU3M1FvWExlQ185WTRsQ1pBcUZ1OGRkNFNFbVE2bXlMZFQ3ay1OMXVNVGx6elZZWVpkYllMNDFB?oc=5",
         "sources": [
           {
             "source": "CNBC",
-            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5"
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxME5jWUVFR2lKSURvSGZLNllmTnh6YmxTbUdpR3ZHeko2N0gtbWZYVzBWcHZwUlNkdkFBajRkeVJqODhLd09nTlBLUWZyQW5YblBjRmpab3NqWjVVS2tpWk1xaHV4cFZZUUtfTHIzcUlnSTE5c2NDeUZtX29keTDSAYQBQVVfeXFMUHkzd0FOemcwczRQRDljd2JQOTNXSW9iRVFCR09TMWw0TFdvb2hoTUg2cVhzWm5VblV1cmgyd3pQdndQOHNqeFlZb1dITEU3M1FvWExlQ185WTRsQ1pBcUZ1OGRkNFNFbVE2bXlMZFQ3ay1OMXVNVGx6elZZWVpkYllMNDFB?oc=5"
           },
           {
-            "source": "Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZmQtSUtyQURNVk5zcnVKMHJHZzlOaWFjbTRmMTJMcUd5TFdLX2RGRWUtejQtRm1KelRGYzlIZVZtSGE0X0owRUI3djFaZXhaX0VtVm5mVFB0QUthR1B4Nkg2Y3Y4S0FodWRiWlQ1RWlpaTN4NHRlSnlnLTRUbmtYQUFLMjFHbE9PYS1rdDQzZm5PVlh2enBwQWFQN2dHT3NmRmVZZU12MnNvMm9Jczc2R05nSFNaUUlNdGlIRV9PdWphb3FuSUE?oc=5"
-          },
-          {
-            "source": "WSJ",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5"
-          }
-        ]
-      },
-      {
-        "title": "OpenAI reportedly experiencing major revenue slowdown",
-        "feedTitle": "OpenAI reportedly sees major revenue slowdown",
-        "summary": "OpenAI is reportedly seeing a significant slowdown in revenue growth after missing key sales targets. The company's financials indicate substantial dependency on new model launches to drive revenue expansion. The slowdown suggests challenges in maintaining growth momentum despite market leadership in AI services.",
-        "source": "TechCrunch",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5",
-        "sources": [
-          {
-            "source": "TechCrunch",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5"
-          },
-          {
-            "source": "Briefs Finance",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vLUdaVWc5V0Q3bHV3OVNNWlJnaVJReE5nRG00Y3NfRy1ISGdsLTQtVU5SZlJMbWk4c2RNZFlsTDcyZ3lwZ1A4T2FqeFZKaVpCeGhtVHViMEd5aFFJaVlZRDM0czlyRXBsYTNJ?oc=5"
-          },
-          {
-            "source": "WSJ",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzBZNVZheHkwbkhYM2wzMV9BenFzcnpUd1FxVjV0bDcwQTlCTk5ndHRLWjMzNTExeEE5THZJOUJfWHprRVl0MWQzZ0lOZmJKaU1qcmU3WGhQRHBQNGQ5SVBzbVRSZ2htMXBFLWdPdVZCb2g2UVVaX0h3QXhoNUZBdEtySHZYVjJxVTJxSTdZRjRkZTFoSEdRMFJQc3hmazVpbWVKUm1QUE9iMmFLV1E?oc=5"
-          }
-        ]
-      },
-      {
-        "title": "OpenAI and Anthropic threatened by cheaper Chinese AI models",
-        "feedTitle": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
-        "summary": "OpenAI and Anthropic face competitive threats from a mass market shift toward low-cost Chinese AI models, which are capturing customer attention through affordability. Industry observers have compared OpenAI's position to legacy tech giants like IBM and Oracle, while others see parallels to WeWork's challenges. The emergence of cheap alternatives is pressuring the premium positioning of leading US-based AI companies.",
-        "source": "TIKR.com",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOb2I3d2RLQVlGblR6ZHRZSVFyS1pGMVQ4ZU1yZl9mN0RBNloyZWxyUzJWc2hGUy1pNVEyNTZGeXN3RktHRkZIRVNnUjJjWU5OdHNRN2dfcVF2ZVJRWEQxTEE1MXNLVUNTT3VVQjRFXzM1Y1NObktyODdRdURROENjUUpWTmRvT1NheS1GcmdBa1Y0NzM2SWQ0djhhOFEzb1BwVHFEWHI0V2xqalRnRTNSckhZMTZPLS1YRTBFVDFLRVJUcG9yRkNZUVJlN2otZmNHVTNqY1FJZ0s0VGdkbEp4emZ0TFNiVko0ekhpUHc4SXJNaHZPbnd3RC1fbw?oc=5",
-        "sources": [
-          {
-            "source": "TIKR.com",
-            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOb2I3d2RLQVlGblR6ZHRZSVFyS1pGMVQ4ZU1yZl9mN0RBNloyZWxyUzJWc2hGUy1pNVEyNTZGeXN3RktHRkZIRVNnUjJjWU5OdHNRN2dfcVF2ZVJRWEQxTEE1MXNLVUNTT3VVQjRFXzM1Y1NObktyODdRdURROENjUUpWTmRvT1NheS1GcmdBa1Y0NzM2SWQ0djhhOFEzb1BwVHFEWHI0V2xqalRnRTNSckhZMTZPLS1YRTBFVDFLRVJUcG9yRkNZUVJlN2otZmNHVTNqY1FJZ0s0VGdkbEp4emZ0TFNiVko0ekhpUHc4SXJNaHZPbnd3RC1fbw?oc=5"
-          },
-          {
-            "source": "WSJ",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5"
-          }
-        ]
-      },
-      {
-        "title": "Elite hackers leverage unreleased AI models to crack software",
-        "feedTitle": "Elite hackers share how they use unreleased AI models to crack the software you rely on",
-        "summary": "Elite hackers shared how they use unreleased AI models to identify vulnerabilities and crack the software systems relied upon by organizations. The practice highlights security risks posed by advanced AI tools in malicious hands. The incident raises concerns about access to cutting-edge AI technology and its potential exploitation for cybercriminal purposes.",
-        "source": "Ars Technica",
-        "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-        "sources": [
-          {
-            "source": "Ars Technica",
-            "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
-          },
-          {
-            "source": "IEEE Spectrum",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwcDB6bm5iRTU4U0l1Y09tdF9vd2JtdGIzZ254NDkxdkJKOWxuRnNCSUd5S2xFeXR3ODZ1RU9HdnZJVnZQaU1hRTJHOVItc3VCMjJBeXJ1eHJ2Mzd2bjVEaXRDQzJ1cDRf?oc=5"
-          },
-          {
-            "source": "Business Insider",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZFV0NHRyMXFGc3l6S1JhNmZYNEJncnl2V190Z2FXeXB0algxQTdyNHllRzlFTWFxT2lzVERUZmlKd1NEY1hQVTR5ck5qNnplN0FiREFYVGVUblVxUzA3X3VsQVYyVVE2ZjVqSG9DQ2pWdHZhMlE0QzhoUzZ4STZKdVdqWjNWbVZvcWtpQlZ1Q1Y?oc=5"
+            "source": "Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaFI5T0tOYk9uRGZaazRMbzBXVXMyb3dEQTNhTV8xVmxUWmRrekhEMXBnSEJ3Y0RIR1F2NTc4akN6endCdFhIc05idGFXVlYwUnpQblFycnJMMk1EUHFxTVIxOTB5b01Rb0ZwN29OWmV2VUlOWXlVNTVRbnM1MlZBTUltVWl2Q0UtcW5vWFJxNXl1ZTJiWkx6X2Qwb1lUeDRnUW0wWnBCZTdrTUY0aG4wS0ZmWDZSWVk?oc=5"
           }
         ]
       }

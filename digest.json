@@ -1,112 +1,116 @@
 {
-  "generatedAt": "2026-12-18T16:25:31.423Z",
+  "generatedAt": "2026-12-19T15:32:49.194Z",
   "location": "St. Charles, MO",
   "weather": {
-    "high": 40,
-    "low": 24,
-    "highC": 4,
-    "lowC": -5,
-    "precip": 3,
-    "wind": 5,
-    "sunrise": "7:14 AM",
+    "high": 48,
+    "low": 27,
+    "highC": 9,
+    "lowC": -3,
+    "precip": 0,
+    "wind": 13,
+    "sunrise": "7:15 AM",
     "sunset": "4:42 PM",
-    "now": 32,
-    "nowLabel": "Overcast",
+    "now": 36,
+    "nowLabel": "Clear",
     "alerts": [],
     "label": "Overcast",
     "emoji": "☁️"
   },
   "watch": [
-    "Triple Witching expiry Friday: $7.6 trillion in options rolling; potential volatility in final week of 2026 as portfolio hedges unwind.",
-    "Iran war escalation: Eight oil tankers hit in one day; USD shipping disruption premiums rising—watch Strait of Hormuz choke-point activity and US Navy positioning.",
-    "Fed communications and 2027 rate path: Central banks (BoJ, ECB, Fed) signaling divergent tightening; dollar strength could weigh on emerging markets and India equity flows into year-end."
+    "Christmas and New Year trading volumes: US equity markets face lower participation through Dec 31, potentially amplifying volatility or creating opportunities in key indices and mega-cap tech stocks.",
+    "Semiconductor export controls: House votes Monday on chip bills after Commerce Secretary Lutnick's Senate hearing; outcomes could reshape US-China AI competition and supply chains.",
+    "2027 economic outlook: Fed communication and upcoming jobs/inflation data could signal whether rate cuts or holds are coming, impacting fixed income and equity valuations as the Santa Claus rally plays out."
   ],
   "tabs": {
     "local": {
       "items": [
         {
-          "title": "Senate passes five-year farm bill, delays nutrition cuts",
-          "feedTitle": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump",
-          "summary": "The Senate overwhelmingly passed a five-year farm bill on Friday designed to strengthen federal agricultural support for farmers. The legislation delays looming changes to the nation's nutrition assistance program by two years, provisions that were part of a Republican tax bill from the previous year. The bill now advances to President Trump.",
+          "title": "State Department moves to deport Somali refugees",
+          "feedTitle": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+          "summary": "The State Department, under Secretary Marco Rubio, is moving to deport thousands of Somali refugees, citing them as a threat. Rubio determined that Somali refugees without permanent residency are eligible for deportation. The action has drawn criticism from humanitarian organizations and commentators who characterize it as cruel.",
           "source": "PBS NewsHour",
-          "link": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
+          "link": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
           "sources": [
             {
               "source": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump"
-            },
-            {
-              "source": "NPR",
-              "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
+              "link": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
             },
             {
               "source": "The Hill",
-              "link": "https://thehill.com/homenews/senate/6288468-senate-passes-trillion-dollar-farm-bill/"
+              "link": "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/"
+            },
+            {
+              "source": "The New York Times",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMEhUNnNSRVBBTkg5TTE0RmVMemw0T2dLYXBMVXgyN0VmUVBQNDhtU1RLUklvTGVMTWtSQlF0TE85NS1ibUtkNlVNWV9ldVh6V1FIX0JTRGhNbkhna19iV3JYejlhWTJiSVRoUFFhVHhBcDdKQzZieXE1TzAyUmRMdk8xcFI?oc=5"
             }
           ]
         },
         {
-          "title": "Ethics committee refers GOP Rep. Mills to DOJ for misconduct",
-          "feedTitle": "Ethics panel refers Cory Mills to DOJ over mystery cash, finds ‘significant misconduct’",
-          "summary": "The House Ethics Committee referred its investigation of Rep. Cory Mills (R-Fla.) to the Department of Justice on Friday. The committee found 'significant misconduct' related to $450,000 in cash deposits from an unidentified source that Mills received while in office, raising concerns about potential criminal conduct.",
+          "title": "Trump immigration crackdown causes 17 states to shrink",
+          "feedTitle": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
+          "summary": "Seventeen states experienced population declines amid Trump's immigration enforcement actions, marking the most states to shrink simultaneously since World War II. Net international migration to the U.S. has hit historic lows. The population shifts reflect the significant impact of immigration policy on state demographics.",
+          "source": "Axios",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQVY0OVpDOW4wS1JuOXFzNHhrNU01Vm1lZlNSZWJuYXBUbFZ0eFM3V2pJejdHeUV1TWNza0xHZnlWSDduTEhXMHRpc0pfSWhpUFZOM3NfQmZxSnVaYkpMT1RMQUFpZWg2RDladFd2LUF2QWF0LTNYdkhvT1lWWTFPMklTWG8?oc=5",
+          "sources": [
+            {
+              "source": "Axios",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQVY0OVpDOW4wS1JuOXFzNHhrNU01Vm1lZlNSZWJuYXBUbFZ0eFM3V2pJejdHeUV1TWNza0xHZnlWSDduTEhXMHRpc0pfSWhpUFZOM3NfQmZxSnVaYkpMT1RMQUFpZWg2RDladFd2LUF2QWF0LTNYdkhvT1lWWTFPMklTWG8?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "U.S. soldier found guilty of wire fraud over Maduro bet",
+          "feedTitle": "US soldier who bet $400K on Maduro's capture found guilty of wire fraud",
+          "summary": "A U.S. Special Forces soldier was convicted of wire fraud for allegedly profiting $400,000 through Polymarket trades related to Venezuelan President Nicolás Maduro's capture. A federal jury in Manhattan delivered the guilty verdict while acquitting him on other charges. The case highlights concerns about military personnel engaging in speculative financial trading on geopolitical events.",
           "source": "The Hill",
-          "link": "https://thehill.com/homenews/house/6290800-house-ethics-cory-mills-justice-referral/",
+          "link": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/",
           "sources": [
             {
               "source": "The Hill",
-              "link": "https://thehill.com/homenews/house/6290800-house-ethics-cory-mills-justice-referral/"
+              "link": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/"
+            },
+            {
+              "source": "Reuters",
+              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5"
             },
             {
               "source": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/politics/house-ethics-committee-refers-gop-rep-cory-mills-for-criminal-probe-over-450000-in-cash-deposits"
+              "link": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela"
             }
           ]
         },
         {
-          "title": "Air traffic controller warns FAA's AI rollout risks safety",
-          "feedTitle": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-          "summary": "A longtime air traffic controller has publicly alleged that the FAA's rushed implementation of a new AI-enhanced software system poses risks to air travelers. The whistleblower sent a letter to Congress detailing concerns about the hasty deployment of the technology.",
+          "title": "Ten Democratic governors face school choice program deadline",
+          "feedTitle": "10 Democratic governors face year-end deadline on national school choice program",
+          "summary": "Ten Democratic governors face a year-end deadline to opt into a national school choice program, with several waiting until the last minute to decide. States must opt in before 2027 for students to qualify for scholarships usable at private schools. The proposed program deadline has prompted scrutiny from Democratic leaders considering whether to participate.",
+          "source": "The Hill",
+          "link": "https://thehill.com/homenews/education/6288330-democratic-governors-national-school-choice-tax-credit-program/",
+          "sources": [
+            {
+              "source": "The Hill",
+              "link": "https://thehill.com/homenews/education/6288330-democratic-governors-national-school-choice-tax-credit-program/"
+            }
+          ]
+        },
+        {
+          "title": "Congress passes farm bill after eight-year gap",
+          "feedTitle": "Congress passes first farm bill in eight years, updating subsidies for farmers",
+          "summary": "Congress passed a farm bill for the first time in eight years, updating farm subsidies and providing farmers with clarity on federal agricultural policy. The legislation includes a two-year delay to federal SNAP cuts, balancing farm support with nutrition assistance. The passage ends a prolonged legislative stalemate on agricultural funding.",
           "source": "NPR",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6085592/congress-passes-first-farm-bill-in-eight-years-updating-subsidies-for-farmers",
           "sources": [
             {
               "source": "NPR",
-              "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk"
-            }
-          ]
-        },
-        {
-          "title": "Indiana appeals court overturns Delphi murders convictions",
-          "feedTitle": "Richard Allen's convictions overturned by state appeals court in Delphi murders case",
-          "summary": "A state appeals court in Indiana overturned the convictions of Richard Allen in the Delphi murders case of Libby German and Abby Williams, vacating his 130-year sentence. The decision reversed the prior conviction in the high-profile teen murder case.",
-          "source": "WTHR",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVjJJMjdOSmlObjJIRW55UW8xVF9rSGxOSTNtSENlNndGYVVTa1duN3U0Vkh0cWZrWFN1cUU5ZkpmcW55SXlSQUcxOW9POEJBTkZ3NVppNWNSREs2aDFRTE5KNmlBS1cxbzhXb3pzamk0Q0RFdVA0NG9iWWxCNWR0MWgwR3NnX0JyTjFIRVRxUC14RkItX0xQOWE4Y2ZucTRNVE1yVEJhT1dqYU5tcGNYU2xEeHBHWDN6MlV3ckwxb0syWFJ0X2hzTllYbnRjLVc5cEhDalk2aU0wN3hmaUFmNk1rbEZIbGtfbmttbkFvM1BfZlZjN0Z4XzBKZmVoUHRPdnVHVEQyWGdBaTBrcnRR?oc=5",
-          "sources": [
-            {
-              "source": "WTHR",
-              "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVjJJMjdOSmlObjJIRW55UW8xVF9rSGxOSTNtSENlNndGYVVTa1duN3U0Vkh0cWZrWFN1cUU5ZkpmcW55SXlSQUcxOW9POEJBTkZ3NVppNWNSREs2aDFRTE5KNmlBS1cxbzhXb3pzamk0Q0RFdVA0NG9iWWxCNWR0MWgwR3NnX0JyTjFIRVRxUC14RkItX0xQOWE4Y2ZucTRNVE1yVEJhT1dqYU5tcGNYU2xEeHBHWDN6MlV3ckwxb0syWFJ0X2hzTllYbnRjLVc5cEhDalk2aU0wN3hmaUFmNk1rbEZIbGtfbmttbkFvM1BfZlZjN0Z4XzBKZmVoUHRPdnVHVEQyWGdBaTBrcnRR?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "California regulators approve nation's first engineered-stone ban",
-          "feedTitle": "California state regulators vote to ban engineered stone",
-          "summary": "California state regulators voted to ban engineered stone products, marking the nation's first such prohibition. The ban addresses silicosis deaths and illnesses linked to artificial stone manufacturing and use.",
-          "source": "NPR",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUktIZkR1M1FTTExoel9ETnBmVC1oQzNVN085NnJBeFRhUzBONlhJeDM2OWpTdjlHQ0VKUnFrQUtwNVR4WkhIbFQtRXFJb3ByUWw0amlncC1hYlV6cUJIS3RJVlZHUVNLTkgzZGg2VGZ1VmR1YjdNMDVLRzRaYmNVVFZsVzlEMm1PaXhXX2NuNmxzZDUzb3JYSms5ODhsZGVHWG5V?oc=5",
-          "sources": [
-            {
-              "source": "NPR",
-              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUktIZkR1M1FTTExoel9ETnBmVC1oQzNVN085NnJBeFRhUzBONlhJeDM2OWpTdjlHQ0VKUnFrQUtwNVR4WkhIbFQtRXFJb3ByUWw0amlncC1hYlV6cUJIS3RJVlZHUVNLTkgzZGg2VGZ1VmR1YjdNMDVLRzRaYmNVVFZsVzlEMm1PaXhXX2NuNmxzZDUzb3JYSms5ODhsZGVHWG5V?oc=5"
+              "link": "https://www.npr.org/2026/12/19/nx-s1-6085592/congress-passes-first-farm-bill-in-eight-years-updating-subsidies-for-farmers"
             }
           ]
         }
       ],
       "stlouis": [
         {
-          "title": "Nine-year-old girl found dead in St. Louis school HVAC",
+          "title": "Nine-year-old girl dies in school HVAC system",
           "feedTitle": "Police identify 9-year-old girl killed in St. Louis school HVAC",
-          "summary": "Police identified 9-year-old Carter Boleyjack as the child who died Wednesday after being discovered inside an HVAC system at Mann Elementary in St. Louis. The death prompted investigation by school and law enforcement officials.",
+          "summary": "Police identified 9-year-old Carter Boleyjack as the child who died Wednesday after being found inside an HVAC system at St. Louis' Mann Elementary School. The circumstances surrounding how the child came to be in the HVAC system remain unclear. The incident has raised questions about school safety protocols.",
           "source": "FOX 2",
           "link": "https://fox2now.com/news/missouri/police-identify-9-year-old-girl-killed-in-st-louis-school-hvac/",
           "sources": [
@@ -115,19 +119,19 @@
               "link": "https://fox2now.com/news/missouri/police-identify-9-year-old-girl-killed-in-st-louis-school-hvac/"
             },
             {
-              "source": "KMOV4",
-              "link": "https://www.firstalert4.com/2026/12/16/child-dies-after-being-found-schools-hvac-system-officials-say/"
+              "source": "CBS News",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTkt0Zzd0U2lPVWdOMmh4cUYxeG1WbWV0UzJyVlpNTC1PdTdYdzVRMWlKWDlVSXhVTmJoc0stRHBpT3c4ck5lRnRLOG5PNmVCVFpCeXFiY09kQzdMUnFuUmZlX2o3cjh6ZVc4ZEphUEFFSXpSUVFoQXRVOTl2aXRaUXQyd1U?oc=5"
             },
             {
-              "source": "KSDK",
-              "link": "https://www.ksdk.com/article/news/local/girl-identified-died-elementary-school-hvac-system-st-louis/63-4da7bbf1-83f8-485d-b1e9-3dd91c4837b0"
+              "source": "Google News",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTHp3a0pVeWllaXh1WDhOX2owZFdpQmN5UnRzY2F0aHZZd0ljbUtqa2hYc1E3STcwYXhSSzVLTkExVDRBbzBSX05HdXlPWVRfcmMydU9IVXhPTHFLa2JqUWZYalJOSTIyYjZjZU1BWmhOSGs0U1FFT3FncU1xYmRKeWg4QkdyOFp2U3NUSE5WX2RfVUc2cTNENlZ1U0oxejBzWVRaLUt5UlBYU2NWU3ZTU0ttQTM?oc=5"
             }
           ]
         },
         {
-          "title": "St. Louis County tax offices turn away taxpayers amid staffing shortages",
+          "title": "St. Louis County tax offices turn away taxpayers again",
           "feedTitle": "St. Louis County tax offices turn away taxpayers for second straight day as deadline nears",
-          "summary": "St. Louis County tax offices turned away taxpayers for the second consecutive day as long lines and limited office hours created bottlenecks ahead of the December 31 deadline. City council members have questioned staffing levels as taxpayers scramble to meet the year-end filing deadline.",
+          "summary": "St. Louis County tax offices turned away taxpayers for a second consecutive day due to long lines and limited office hours as the December 31 deadline approaches. Council members have questioned staffing levels at the tax offices. The situation has left taxpayers scrambling to meet year-end filing requirements.",
           "source": "KSDK",
           "link": "https://www.ksdk.com/article/news/politics/another-day-of-property-tax-line-cutoffs-sparks-new-pushback-from-council-liaison/63-b55463c0-0600-4731-9797-c390c28d5929",
           "sources": [
@@ -140,17 +144,13 @@
         {
           "title": "Kirkwood approves $325,000 forensic audit of Electric Department",
           "feedTitle": "Kirkwood City Council approves $325,000 plan to conduct 5-year forensic audit of Electric Department",
-          "summary": "Kirkwood City Council approved a $325,000 five-year forensic audit of the city's Electric Department following a $15.6 million overspending scandal. The budget shortfall prompted the city to raise electric rates by nearly 15% and led Moody's to downgrade Kirkwood's bond rating by two notches.",
+          "summary": "Kirkwood City Council approved a $325,000 five-year forensic audit of the city's Electric Department following a $15.6 million overspending scandal the previous year. The overspending led to nearly 15% electric rate increases and triggered a two-notch downgrade of Kirkwood's bond rating by Moody's. The audit aims to investigate the fiscal mismanagement.",
           "source": "STLPR",
           "link": "https://www.stlpr.org/government-politics-issues/2026-12-18/kirkwood-approves-forensic-audit-electric-department",
           "sources": [
             {
               "source": "STLPR",
               "link": "https://www.stlpr.org/government-politics-issues/2026-12-18/kirkwood-approves-forensic-audit-electric-department"
-            },
-            {
-              "source": "FOX 2",
-              "link": "https://fox2now.com/news/missouri/kirkwood-weighs-300k-audit-after-15m-shortfall/"
             }
           ]
         }
@@ -159,91 +159,71 @@
     "world": {
       "items": [
         {
-          "title": "Ukraine strikes Kerch Bridge in Crimea again",
-          "feedTitle": "Ukraine strikes the Kerch Bridge in Crimea again, a Russia-appointed official says",
-          "summary": "Ukraine struck the Kerch Bridge in Crimea again, according to a Russia-appointed official's statement. The bridge connects the annexed Crimea peninsula to mainland Russia and has been a repeated target of Ukrainian military operations.",
-          "source": "AP News",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5",
+          "title": "Ukraine strikes Russian bridge to Crimea",
+          "feedTitle": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "summary": "Ukrainian forces struck a Russian bridge connecting mainland Russia to Crimea, according to Russia's transport ministry. Train services were temporarily suspended following the attack, though the extent of damage remains unclear. The strike represents continued Ukrainian military operations against Russian infrastructure.",
+          "source": "BBC",
+          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
           "sources": [
-            {
-              "source": "AP News",
-              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5"
-            },
             {
               "source": "BBC",
               "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
             },
             {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+              "source": "AP News",
+              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB?oc=5"
             }
           ]
         },
         {
-          "title": "At least 15 migrants die as dinghy hits rocks off Italy",
-          "feedTitle": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-          "summary": "A migrant dinghy struck rocks off an Italian island, killing at least 15 people, including eight women and seven children. Rescuers recovered 32 survivors, though several others remain missing in the incident off the coast.",
-          "source": "BBC",
-          "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+          "title": "Nineteen migrants dead after boat sinks off Italy",
+          "feedTitle": "19 migrants dead after boat sinks off Italian island: \"Small children lying lifeless on the beach\"",
+          "summary": "A migrant boat sank off the Italian island of Lampedusa, killing 19 people including at least nine children. The dinghy hit rocks near the migrant hub, leaving small children dead on the beach according to eyewitness accounts. The incident represents the latest tragedy in the Mediterranean migration crisis.",
+          "source": "CBS News",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTzhiYXYwdVRXQUtLdU9TcE9zTzYzclFYeWZSN09FcElVVTY2MDNpTzBwbE03ZXBVU2phV2xMY0p3My11ZjJsck1QUU8wMGpJNFVPdUVNLUFLU01Qc3dEejdWeFF1dUg4NFhHVGlqMXhPdDhXZklHcjc1YUlTY2tIQlVR?oc=5",
           "sources": [
             {
-              "source": "BBC",
-              "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss"
-            },
-            {
-              "source": "CNN",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRzMzcEI2ZTFyYlcxTkd0NXVXYS1KaWdwRjdOUWJkUFVRX01jczhjZnVUeUlTQ2VGUFY3SzZpNDlJXzNIWkUzTlM2XzVraXM0REk0LUhMTG1aUWZPMy1jdjZJQndINmQxNkRWcUhnZzc1bWQwRDNtM3VVR042SDdweg?oc=5"
+              "source": "CBS News",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTzhiYXYwdVRXQUtLdU9TcE9zTzYzclFYeWZSN09FcElVVTY2MDNpTzBwbE03ZXBVU2phV2xMY0p3My11ZjJsck1QUU8wMGpJNFVPdUVNLUFLU01Qc3dEejdWeFF1dUg4NFhHVGlqMXhPdDhXZklHcjc1YUlTY2tIQlVR?oc=5"
             }
           ]
         },
         {
-          "title": "German states vote to examine far-right AfD party ban",
-          "feedTitle": "German states appoint working group to examine possible AfD ban",
-          "summary": "Twelve of 16 German federal states voted in the Bundesrat to establish a working group examining constitutional grounds for banning the far-right Alternative für Deutschland party. Officials noted concerns that such action could potentially bolster support for the party.",
-          "source": "The Guardian",
-          "link": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
-          "sources": [
-            {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
-            },
-            {
-              "source": "DW.com",
-              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUTRVcWxHU3NyekI3MWxzU01mSEp6NHpTZWlhaVluUGo5SnJWWFhFQzlJTzZHYTE2cm01cHBvOElDLWo4Zy16MDV0bk4yd0FEQ2hqaG4xMFlpN1FGd0Vtdzd0Ni1HUkQwTWxILXFYbmhodTh1NlhhbThCalZCdHBkSVUzQUJXTmNSZVJobzZNN21qZm5VczBEelNPOFpyTzjSAZ8BQVVfeXFMUEdxaWUtakJ3QmVYSFV4T0VHUzJQSjRiaGhzb3pCVTJOTlA2cWVUMHpENy11Y1duaWNmSzlCQlNwUmZQWERBZVczSkg4VVhrdW1jRmVDUmRiOVMwSC1RdlRKUzdTTGJ4WUpSZDU2RFQ3UkszdnUtdTJTZnVhVGNIa1JhZjZGWFhmY0twUmkwNmZYN2dvZXl0TVVuaFd5VHZj?oc=5"
-            },
-            {
-              "source": "BBC",
-              "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Month-old baby dies from extreme cold in Gaza",
-          "feedTitle": "1-month-old baby dies from extreme cold in Gaza",
-          "summary": "A 33-day-old infant, Rajaa Abu Hatab, died from extreme cold in Gaza after six days in intensive care. The death highlights the humanitarian crisis and lack of adequate heating and supplies amid ongoing conflict.",
+          "title": "Israel launches military operation in occupied West Bank",
+          "feedTitle": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+          "summary": "Israeli forces launched raids across the occupied West Bank, disrupting life for over two million Palestinians. The military operation included road closures and tightened restrictions throughout the territory. The scale and intensity of operations prompted international attention to the humanitarian situation.",
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
           "sources": [
             {
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss"
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Major blockbuster films released on same day in US",
-          "feedTitle": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-          "summary": "Two major blockbuster films—Avengers: Doomsday and Dune: Part Three—were released on the same day, creating a significant box office showdown. The simultaneous release echoes the 'Barbenheimer' phenomenon from 2023, when competing major films drew audiences simultaneously.",
-          "source": "BBC",
-          "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+          "title": "Japan warns of possible major earthquake after magnitude 7.4 quake",
+          "feedTitle": "Japan warns of possible major earthquake after magnitude 7.4 quake off Hokkaido",
+          "summary": "A magnitude 7.4 earthquake struck off Hokkaido in northern Japan along the Pacific Ring of Fire, prompting warnings of a possible larger earthquake. The quake initially triggered tsunami warnings, though the threat was later lifted. Japan's meteorological authorities have advised residents to prepare for potential aftershocks and additional seismic activity.",
+          "source": "AP News",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUJLRUJBMGhwZjBOWmFLZTQ5dWt6aUs1alRLMWprcmw1ekJjd2pEMGZaYkZvUkNVRG5XVTE3VnZPRV8tUWRCY2pndmpoY2ZUMkVod0g2dUFycHAxYzdyNlNHSi1lMU1mWXVTYWRGcks1OHEwZ2ctbTJlNG42OWlEZUZMTTBvU2RzZTdweElrdm5GUQ?oc=5",
           "sources": [
             {
-              "source": "BBC",
-              "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss"
+              "source": "AP News",
+              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUJLRUJBMGhwZjBOWmFLZTQ5dWt6aUs1alRLMWprcmw1ekJjd2pEMGZaYkZvUkNVRG5XVTE3VnZPRV8tUWRCY2pndmpoY2ZUMkVod0g2dUFycHAxYzdyNlNHSi1lMU1mWXVTYWRGcks1OHEwZ2ctbTJlNG42OWlEZUZMTTBvU2RzZTdweElrdm5GUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "France passes 2027 budget amid protests and fiscal crisis",
+          "feedTitle": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+          "summary": "France passed its 2027 budget, described as President Macron's final budget before the upcoming presidential election. The budget passage came after the government survived multiple no-confidence votes amid widespread protests and fiscal concerns. The adoption provides France with fiscal clarity ahead of the election year.",
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFWMkdYMjEzUmhkVlVRcWo3MGhMSEp1enBtNWZMamZFUUlrT1VsNVVlRUxlT1VUZ3pPUGE1N2lzZVRYdkdlWmxOelNIUndicTI0TnNDRVp4Tmd3NjBVVmRwbG5Pc3VfUHhpalRnQjA2TUR2TFg5a3ZTV3p2dXNOWEZJTXlydi04R2c?oc=5",
+          "sources": [
+            {
+              "source": "The New York Times",
+              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFWMkdYMjEzUmhkVlVRcWo3MGhMSEp1enBtNWZMamZFUUlrT1VsNVVlRUxlT1VUZ3pPUGE1N2lzZVRYdkdlWmxOelNIUndicTI0TnNDRVp4Tmd3NjBVVmRwbG5Pc3VfUHhpalRnQjA2TUR2TFg5a3ZTV3p2dXNOWEZJTXlydi04R2c?oc=5"
             }
           ]
         }
@@ -252,128 +232,124 @@
     "india": {
       "items": [
         {
-          "title": "India coal mine blast kills 42 workers",
-          "feedTitle": "India coal mine blast kills 42, few hopes left for trapped workers",
-          "summary": "A coal mine blast in India killed 42 workers, with few remaining hopes for those still trapped underground. The disaster highlights ongoing safety concerns within India's coal mining operations.",
+          "title": "India coal mine death toll rises to fifty",
+          "feedTitle": "India coal mine death toll rises to 50, eight still missing",
+          "summary": "The death toll from an Indian coal mine incident rose to 50, with eight workers still missing. Grief and anger have mounted among families and communities affected by the disaster. Rescue and recovery operations continue as authorities investigate the cause of the incident.",
           "source": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdlNVWlJ2RlV5dW81b0pZYTJKS2FxblM4ak96S2dQdVVuN0liNGhGSXZmTjBwRG00SUdKakNwdWtUcFUwRWd4ajJJZm51X211OFVmV1dadXhmNFBKendPem1oQjU0NDhhRzQwMDlDLXRlN1EzaFd4UURBUl9sMGw4cVZiWVNlckQ2dE9ORmY5RnFkWVVMaDNyZEtUYXJRUlRSOTNpOHR3?oc=5",
           "sources": [
             {
               "source": "Reuters",
-              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdlNVWlJ2RlV5dW81b0pZYTJKS2FxblM4ak96S2dQdVVuN0liNGhGSXZmTjBwRG00SUdKakNwdWtUcFUwRWd4ajJJZm51X211OFVmV1dadXhmNFBKendPem1oQjU0NDhhRzQwMDlDLXRlN1EzaFd4UURBUl9sMGw4cVZiWVNlckQ2dE9ORmY5RnFkWVVMaDNyZEtUYXJRUlRSOTNpOHR3?oc=5"
+            },
+            {
+              "source": "U.S. News & World Report",
+              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORHZJSkFHcWNUWV9helFwdTR1MUFiOVhISWo0dGJKUDZhaWlRS2d0bm85eW5hbUpPVUk4UG1uWmRCRDFlWEZKSVZJOFhCSER3UlkyaWxxQ0JEc00wNVB5a2lYd0RMQmxXY2FkVWVIeUVXSmpMVVY5OXgxN3BTZmFXSzFBV2VCSk5wQ19iNVJWOGVUWktFTG9LY2FoNWgyUmVReGNtR0g3d3hUYUo5Y3VkNkdR?oc=5"
             }
           ]
         },
         {
-          "title": "India plans sustainable aviation fuel policy by February",
-          "feedTitle": "India plans SAF policy draft by February 15; eyes global market",
-          "summary": "India announced plans to draft a Sustainable Aviation Fuel (SAF) policy by February 15, targeting the global market. The Union Oil Minister stated that the volume requirement for a 5% SAF blending target by 2030 is achievable.",
+          "title": "India's trade deals could boost labour-intensive sectors",
+          "feedTitle": "India's trade deals with US, EU and Canada could boost labour-intensive sectors: CII Odisha Vice Chairman",
+          "summary": "According to CII Odisha's Vice Chairman, India's trade agreements with the United States, European Union, and Canada could enhance labour-intensive manufacturing and service sectors. The proposed deals are expected to create employment opportunities and strengthen India's export competitiveness. Trade analysts view the agreements as beneficial for sectors reliant on skilled and semi-skilled labor.",
+          "source": "ANI News",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQREZaV3BRekp3Zmxvb1NZa0NtNGpGdVBmNURHVlZRb2l3WE1tdXh5SmdrUkdidHpVaW5wWFU3UGV6Snk0c3FtTlIzR1YtaFA1TDJTNVlfTS04OFJEX1MydzZtTzd5U2R6QzJDTTlWSXNWSGQtU0tRMXlJZU1PWVIwX1BRM2swclpUYzNRLUlnZ2pZMS1mTlJTRFBGU1NrZjM3MXRzZ1RCX3BzRG56dzZSOFF6blE2TVVmRG1vUFlhMWtLQWxOSnlCdFZodnhmX24tSFJEd1gxZmJ2Q01HSkgydV8yT2J4Um52V2c?oc=5",
+          "sources": [
+            {
+              "source": "ANI News",
+              "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQREZaV3BRekp3Zmxvb1NZa0NtNGpGdVBmNURHVlZRb2l3WE1tdXh5SmdrUkdidHpVaW5wWFU3UGV6Snk0c3FtTlIzR1YtaFA1TDJTNVlfTS04OFJEX1MydzZtTzd5U2R6QzJDTTlWSXNWSGQtU0tRMXlJZU1PWVIwX1BRM2swclpUYzNRLUlnZ2pZMS1mTlJTRFBGU1NrZjM3MXRzZ1RCX3BzRG56dzZSOFF6blE2TVVmRG1vUFlhMWtLQWxOSnlCdFZodnhmX24tSFJEd1gxZmJ2Q01HSkgydV8yT2J4Um52V2c?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "India and Arab nations seek closer energy partnerships",
+          "feedTitle": "India, Arab nations seek to boost ties with partnerships in energy, manufacturing",
+          "summary": "India and Arab nations are pursuing deeper ties through partnerships focused on energy and manufacturing sectors. The collaborative efforts aim to strengthen bilateral economic relationships and increase trade cooperation. Such partnerships reflect mutual interests in developing strategic economic connections.",
+          "source": "Arab News",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVDlaSmVkWlJMQjZ6TDJ2OFoyUjVaZ3hrZmZQVEJORzQzZDJqN1g2V3RnTEp3dU9iT3NmMktSYkNORk5JY1dmZjB4YVdxN1BmMnJndTN6aGlGWUZyQ0oyQTRvMjNRVmVqbVlHR2d5X1JGbEtreGtsLS1XOS1sdjc2cGZvUHhtWXczUU1XakkwbGpoTGVJOVNSTW5HZXI0U1o2elZIeGszUm5qWVBNVWJUZWVkYzFhTERKZWc?oc=5",
+          "sources": [
+            {
+              "source": "Arab News",
+              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVDlaSmVkWlJMQjZ6TDJ2OFoyUjVaZ3hrZmZQVEJORzQzZDJqN1g2V3RnTEp3dU9iT3NmMktSYkNORk5JY1dmZjB4YVdxN1BmMnJndTN6aGlGWUZyQ0oyQTRvMjNRVmVqbVlHR2d5X1JGbEtreGtsLS1XOS1sdjc2cGZvUHhtWXczUU1XakkwbGpoTGVJOVNSTW5HZXI0U1o2elZIeGszUm5qWVBNVWJUZWVkYzFhTERKZWc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "India's AI ambitions hinge on compute infrastructure",
+          "feedTitle": "Who will power India’s AI ambitions? The compute question",
+          "summary": "An article examines the computational infrastructure needed to support India's artificial intelligence development. The piece addresses the question of what infrastructure and resources will power India's AI advancement, highlighting the critical role of compute capacity in the nation's technology strategy.",
+          "source": "Fortune India",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT1BnZTUzbDJ5RkpPb1ZQcHk4WXBBMm40V0lqLTlWY0FpLUVBYVoxbTcwNWNkaGREZF9VZElHTlkxT1lsbjJnQnRqMkk0TE9RclY5NU56aHRMVThPQXE1NzdXS09pTjRRYzJieURFTXJkbjdMNlY5dnBfMnlTQnJRYUlFVHJwa2w3ck9IWUEyREE2MkhIYUkwRVdVdTZ3dmhV0gGuAUFVX3lxTE9qcUgzbmo5UHl1UnpuV0V3YzdOT2E4MDhBVVkzVVRHNm1jaV9rRF9zTnh0T1EzYkhrZ2J5NmEwa1dnS1FsdWNud1MxOEhmYkJtT2xDa0lzNXdYNzlMakU2eFZLY0F6LTFlSVpLN1hyTnJ4UDVWLTJEU2xOZGVrcGl6MW5EWnRJM2xnSmhaTU04amZOUzhSY3BrR0NfR2FINVpuNWRlQ1YtMWY4SXpyUQ?oc=5",
+          "sources": [
+            {
+              "source": "Fortune India",
+              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT1BnZTUzbDJ5RkpPb1ZQcHk4WXBBMm40V0lqLTlWY0FpLUVBYVoxbTcwNWNkaGREZF9VZElHTlkxT1lsbjJnQnRqMkk0TE9RclY5NU56aHRMVThPQXE1NzdXS09pTjRRYzJieURFTXJkbjdMNlY5dnBfMnlTQnJRYUlFVHJwa2w3ck9IWUEyREE2MkhIYUkwRVdVdTZ3dmhV0gGuAUFVX3lxTE9qcUgzbmo5UHl1UnpuV0V3YzdOT2E4MDhBVVkzVVRHNm1jaV9rRF9zTnh0T1EzYkhrZ2J5NmEwa1dnS1FsdWNud1MxOEhmYkJtT2xDa0lzNXdYNzlMakU2eFZLY0F6LTFlSVpLN1hyTnJ4UDVWLTJEU2xOZGVrcGl6MW5EWnRJM2xnSmhaTU04amZOUzhSY3BrR0NfR2FINVpuNWRlQ1YtMWY4SXpyUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "India proposes draft guidelines restricting children's social media use",
+          "feedTitle": "NCPCR releases draft guidelines on social media use by children; seeks public comments",
+          "summary": "India's child rights body released draft guidelines proposing restrictions on social media and gaming for children, potentially requiring parental consent for users under 13. The guidelines also propose curbs on AI companions for children, drawing expert support though some flag associated risks. The proposals are open for public comment, not yet finalized.",
           "source": "The Hindu",
-          "link": "https://www.thehindu.com/business/Industry/india-plans-saf-policy-draft-by-february-15-eyes-global-market/article71832260.ece",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQTFIVnF3ME9Sa0lMRFJDbHctNDh1N0RVVjZ1YWFpMXNfdzZRYW9oLUNuY19hN01aT0J2T1lGcHBKdDBkUmhHVEpwNndra3dwTnBES0N1U1dWSVlNUDVkUmFjczloMnNxZWV1VDZMRy16SGJLeG1RTlpmdWM4NWotQlpTNDlVSkZSOHRBNUdxemNiUHo2QmRKdUZRbC1WZXpwNllOaDM2RjladXFCa242bnRiLTd0ck9BTWx3aE5LeWRJak9vVXhOLThmYkJQVzJacmlnckh1b1JlbzRJ?oc=5",
           "sources": [
             {
               "source": "The Hindu",
-              "link": "https://www.thehindu.com/business/Industry/india-plans-saf-policy-draft-by-february-15-eyes-global-market/article71832260.ece"
+              "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQTFIVnF3ME9Sa0lMRFJDbHctNDh1N0RVVjZ1YWFpMXNfdzZRYW9oLUNuY19hN01aT0J2T1lGcHBKdDBkUmhHVEpwNndra3dwTnBES0N1U1dWSVlNUDVkUmFjczloMnNxZWV1VDZMRy16SGJLeG1RTlpmdWM4NWotQlpTNDlVSkZSOHRBNUdxemNiUHo2QmRKdUZRbC1WZXpwNllOaDM2RjladXFCa242bnRiLTd0ck9BTWx3aE5LeWRJak9vVXhOLThmYkJQVzJacmlnckh1b1JlbzRJ?oc=5"
             },
             {
-              "source": "News On AIR",
-              "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQM0c3Ry0tUG9lSnNPbWJjZmNRaDllZ251SUFLZzFBWFRycVV3UVRfOGMtMlk3eFE4YWNqdmtNVmVnZkd0bkNKa05wQVJFZkJoT1ZxdWpHazhtSzQ0M1BkMll2eGNpeGpvOVZNc0JWVTZRZEtPS3lEeURLeGxGU1RsOXJISVlUMnY2SGh4bmZnNlpqTmFZNVpKS3Y2TE45VlQ4ZTd5NHBuX25KYks1VVV3RlFPN21Nc2lyWFROcHdJN2lHOUtHX0FCZl9rX3o2ZGc?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "United States and India reach interim trade agreement milestone",
-          "feedTitle": "United States and India Reach “Substantial Conclusion” in Interim Bilateral Trade Agreement Negotiations",
-          "summary": "The United States and India reached a 'substantial conclusion' in interim bilateral trade agreement negotiations. The development marks significant progress in ongoing trade discussions between the two nations.",
-          "source": "www.thompsonhinesmartrade.com",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX0RVNU5WWEE3dHhELUlTRi1zajFTNWp2dnduZ1hsTkxLOW8xdjdmOVRwU0lvbVZjZ2RfUTdtcUwtaDR2RE5UZW4zT3ZGd2hUa0JBYWpWeGtiZjNrdFRvTnpCSnhQTHFJNXlBUlppMkYzTDgyN29sd3BEbHhVVmRVTUJ6eVV4MDByMkZ4Ym44TFhlckpYRkdiN3ZwcHBSWW1zUHhWWVdYVWZGMFhpY2NxaVpyQ3dObjdUWmhNbUNsLVo0NzFjTG0zWW1UVFB2cXl5ZXpfMXQ3MEkwMXNVOUZmRU9Wbw?oc=5",
-          "sources": [
-            {
-              "source": "www.thompsonhinesmartrade.com",
-              "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX0RVNU5WWEE3dHhELUlTRi1zajFTNWp2dnduZ1hsTkxLOW8xdjdmOVRwU0lvbVZjZ2RfUTdtcUwtaDR2RE5UZW4zT3ZGd2hUa0JBYWpWeGtiZjNrdFRvTnpCSnhQTHFJNXlBUlppMkYzTDgyN29sd3BEbHhVVmRVTUJ6eVV4MDByMkZ4Ym44TFhlckpYRkdiN3ZwcHBSWW1zUHhWWVdYVWZGMFhpY2NxaVpyQ3dObjdUWmhNbUNsLVo0NzFjTG0zWW1UVFB2cXl5ZXpfMXQ3MEkwMXNVOUZmRU9Wbw?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Taiwan's first indigenously-built submarine nears delivery",
-          "feedTitle": "Taiwan’s first indigenously-built submarine nears delivery. Help comes from US, India & other allies",
-          "summary": "Taiwan is approaching delivery of its first domestically-constructed submarine, with assistance from the United States, India, and other allied nations. The project represents a significant milestone in Taiwan's military self-sufficiency and defense capabilities. International support underscores the strategic importance of regional stability.",
-          "source": "ThePrint",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWWNhMktMQ0Z6ZkxIUG9Sc0E1Z2F5UmV3X2ZNdVhqRjNMLXFRcXd1VnZqVlp4Njg2V2VfQTBVZFlQS0RUSEJZTzIzOHhTNGNBZUstd3BLdUJMMlF2T0lxMUd5Tk5FREoyZHBBUVBjVXVDdFUxS010NkpFMTdIYUtNdURCdHlfWlFPblRrY2lod0h0czdPSzNzdDctNjRheHdZODNxUG5vTDY2SnNtTGxBcDI1em5jTFplUERVdHlSdGJiT1FYeTRHRGlNZXrSAdIBQVVfeXFMTTNVdlBMamhyRWpEQ2dBRExRTDh6Ulp3Tm9Rekd5UFM3ZlMyRkl4bWc1bnZyZ2hzWm53Nkg4TFhTZDNlRjBPekNPWnBublRNRXpyVjY3QTRaSFhldkhyejNlOWxtMUlQM3VXTkVHd3pSam0xLXQ4WDRvZTFVc1F5RFU1ZExGS0hnck1yN3UwQlQyV0lpUi1TODRlWGszeWctMS1xVzcxdkY0Z19lZUFtc2llUmZqTi1tYUN6LXBmNGVFTkdya2twczNFOEI4MFhlZHd3?oc=5",
-          "sources": [
-            {
-              "source": "ThePrint",
-              "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWWNhMktMQ0Z6ZkxIUG9Sc0E1Z2F5UmV3X2ZNdVhqRjNMLXFRcXd1VnZqVlp4Njg2V2VfQTBVZFlQS0RUSEJZTzIzOHhTNGNBZUstd3BLdUJMMlF2T0lxMUd5Tk5FREoyZHBBUVBjVXVDdFUxS010NkpFMTdIYUtNdURCdHlfWlFPblRrY2lod0h0czdPSzNzdDctNjRheHdZODNxUG5vTDY2SnNtTGxBcDI1em5jTFplUERVdHlSdGJiT1FYeTRHRGlNZXrSAdIBQVVfeXFMTTNVdlBMamhyRWpEQ2dBRExRTDh6Ulp3Tm9Rekd5UFM3ZlMyRkl4bWc1bnZyZ2hzWm53Nkg4TFhTZDNlRjBPekNPWnBublRNRXpyVjY3QTRaSFhldkhyejNlOWxtMUlQM3VXTkVHd3pSam0xLXQ4WDRvZTFVc1F5RFU1ZExGS0hnck1yN3UwQlQyV0lpUi1TODRlWGszeWctMS1xVzcxdkY0Z19lZUFtc2llUmZqTi1tYUN6LXBmNGVFTkdya2twczNFOEI4MFhlZHd3?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Japan commits Rs. 6,624.22 crore ODA for Delhi Metro Phase 5A",
-          "feedTitle": "Japan commits Official Development Assistance (ODA) of Rs. 6,624.22 crore to India for Delhi Mass Rapid Transport System Project (Phase 5A) (I)",
-          "summary": "Japan has committed Official Development Assistance (ODA) totaling Rs. 6,624.22 crore to India for the Delhi Mass Rapid Transport System Project Phase 5A. This funding represents continued Japanese investment in India's public transportation infrastructure. The project aims to expand rapid transit capacity in the Indian capital.",
-          "source": "Press Information Bureau",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sTzhfb2ZVbzh0a1RuanZyek9SVUdLbTk4TEFJWHpBaDNESU92U1BKRHlzTk9xdmtFYlZaV1c1R0syTWRhenJLYi1Wb1lhUzM1UlJGRjNSSEhvdzBRUDdEaGt2cnZNRjBWRlJ3?oc=5",
-          "sources": [
-            {
-              "source": "Press Information Bureau",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sTzhfb2ZVbzh0a1RuanZyek9SVUdLbTk4TEFJWHpBaDNESU92U1BKRHlzTk9xdmtFYlZaV1c1R0syTWRhenJLYi1Wb1lhUzM1UlJGRjNSSEhvdzBRUDdEaGt2cnZNRjBWRlJ3?oc=5"
+              "source": "Open Magazine",
+              "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMFEwNmJJUTVFM3hTOUVvaGJya2lkb1RsRnBfSl9qZXFqQVhFMlJjWFV6UGRBYkh4T2EtQll0MzdqbmFiUHZlSFEzS1NyNkNId2VqSjl2QjdsN1ZsbTJHUFZIN0FNVUpqX0FKYXpNekl6Rk5xUHh2Qm5abm1zbHhLR1VGYmZ6RHU1YmVNSVhCaXo3RWtUVEN6RloxcF8zSTFtU1hjSWpNdERuYnZ4R1dNX081MWdURGFZSlFxOE5fMDZrU0o1Z2NVNGtKWGM1NTRrWERFYVhnRXBZS1ZnQllqYw?oc=5"
             }
           ]
         }
       ],
       "immigration": [
         {
-          "title": "H-1B hiring costs US employers up to $39,400 proposed",
-          "feedTitle": "Hiring an H-1B worker could cost US employers up to $39,400, green card sponsorship may push bill to $55,000 | Hindustan Times",
-          "summary": "Hiring an H-1B worker could cost US employers up to $39,400, with green card sponsorship potentially raising the total bill to $55,000. These figures reflect proposed changes to H-1B wage benchmarks, with material impacts on the cost structure for US employers seeking to hire foreign professionals. Indian professionals seeking US employment may face increased competition due to higher sponsorship costs.",
-          "source": "Hindustan Times",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hZZE1DcU92N2JUaHhlQi00OUVldzRTWUtjcXRCeWYxM19zUkEzZmNuTFk2MkI0RHhoaGt0M2xfWWx5QXppOE9YdUc4UF9tZVJnV1ZvYktmRHNTT0dPdTduX1BsMHZtWXBkb3VkZ1ZmZGNsWEdjb0R1VzlmSkhsV3czZ2g3VFU3V3VYXzVxNXEzbG5nM2tma0hjS2V4VUl6TGE2ZVVWT2lFRE0wTnU2M1FydVFMQ0pTOWI4Y1E3dnRPWGVoeV8xdU5fWVM0M0Nla3dGeDJXSDVaUkIwV3RuT9IB5gFBVV95cUxOVHRZX2hxUjV2clJGekR0S2JBekh6Z3FIZkt6OGF5VmtsV2xNcEk2eGFRVTRQTkhpUGpUWV9hRFZBUGIybzFBbkllczc5eFhHMHVHSXFsUWlJMGNVTG1qcGM1R2lGVTN6dUhGbTZfV3hNa1BxV1M0UFVtNDJTNmxJVGNkS2hLVkZrNmJVTU5haE82RXM2Q3FlcHVZWU16dXRqOVpTT2NYTFZBUWZESXlXbnNjZHdFUUQzcGE1WU9LeXM0TVEteVRZWFFHTWlaaWo4VnZnVFJ5OHJVdThuVXNOZEhkbkg5dw?oc=5",
+          "title": "USCIS now requires five years of social media history from citizenship applicants",
+          "feedTitle": "Applying for US citizenship? USCIS now wants five years of your social media history",
+          "summary": "The U.S. Citizenship and Immigration Services (USCIS) implemented a new policy requiring applicants for U.S. citizenship to provide five years of social media history as part of background checks. This finalized rule, effective January 2027, represents a significant expansion of documentation required during the citizenship application process.",
+          "source": "The American Bazaar",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQekxaYkxUX094U0xXaHNMZWVFTWNBb2FfcUF1aUUyMUM0dmFZZUVkMV96ZThJa3VQVGZzQUZwTnUwbThxV1Z1M3dWQ2pjR2J3bzdtYk9VcktuTEQzNGRoSm1CZUxQMFZPTXFiRkFycWZCX0cwWERKaWE2Q3UtRnZzVUlURFdIRGhYUVlWOTZ1UERlR0x2ajl4THg4TWJ1Z1JPcTZGSk1QbEZaeVNZTUFYbVRsaHZMTUE?oc=5",
           "sources": [
             {
-              "source": "Hindustan Times",
-              "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hZZE1DcU92N2JUaHhlQi00OUVldzRTWUtjcXRCeWYxM19zUkEzZmNuTFk2MkI0RHhoaGt0M2xfWWx5QXppOE9YdUc4UF9tZVJnV1ZvYktmRHNTT0dPdTduX1BsMHZtWXBkb3VkZ1ZmZGNsWEdjb0R1VzlmSkhsV3czZ2g3VFU3V3VYXzVxNXEzbG5nM2tma0hjS2V4VUl6TGE2ZVVWT2lFRE0wTnU2M1FydVFMQ0pTOWI4Y1E3dnRPWGVoeV8xdU5fWVM0M0Nla3dGeDJXSDVaUkIwV3RuT9IB5gFBVV95cUxOVHRZX2hxUjV2clJGekR0S2JBekh6Z3FIZkt6OGF5VmtsV2xNcEk2eGFRVTRQTkhpUGpUWV9hRFZBUGIybzFBbkllczc5eFhHMHVHSXFsUWlJMGNVTG1qcGM1R2lGVTN6dUhGbTZfV3hNa1BxV1M0UFVtNDJTNmxJVGNkS2hLVkZrNmJVTU5haE82RXM2Q3FlcHVZWU16dXRqOVpTT2NYTFZBUWZESXlXbnNjZHdFUUQzcGE1WU9LeXM0TVEteVRZWFFHTWlaaWo4VnZnVFJ5OHJVdThuVXNOZEhkbkg5dw?oc=5"
+              "source": "The American Bazaar",
+              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQekxaYkxUX094U0xXaHNMZWVFTWNBb2FfcUF1aUUyMUM0dmFZZUVkMV96ZThJa3VQVGZzQUZwTnUwbThxV1Z1M3dWQ2pjR2J3bzdtYk9VcktuTEQzNGRoSm1CZUxQMFZPTXFiRkFycWZCX0cwWERKaWE2Q3UtRnZzVUlURFdIRGhYUVlWOTZ1UERlR0x2ajl4THg4TWJ1Z1JPcTZGSk1QbEZaeVNZTUFYbVRsaHZMTUE?oc=5"
             },
             {
-              "source": "Livemint",
-              "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcG12ZmZXdU1zckZycENxRFpXUEc4WC16UkxTUzJ6S245dUNfQ3JfRnhKX2Y0cmhKd2x4b0hJazJEenNYWFV5ZjFVQmJYMWp4VU9MN1g0U3VYQ3RfX2dvMWdsMWF2dkN0cms1X2lOTHRDdTBzY080TjE0b1ZJQXQwQjVTMlNRemh1bm54NlZHWFhHcDJuOVRWSWQxeXNSUFNxNnhybUtKTjNOeEVoSXFVN2JsXzh1Y29xcmxEWFAxYWp1czZsV3JCVkd2T1cyM18zbTFmUVdwaGNTQVZkem9TU0ZraHNOSzhLcmowZG9QdWZma0pCbFdmanF2aDlWTEnSAYQCQVVfeXFMUGZPSzZPMmFNVkFxdk0xdncyWTRrQnhqOGdabWRLR3dpWFlDREtMbTdNYzdReW1uUWR2T2FKZXFjWkJkdWdSU3BVMmVOWE9wRW1lT1BnT1o3dFJXMlIwemxJVUNaTlFES25ZcTJGSFZtZy1INUF3WVJYYWNHNXdVSnJxRk1kNlIzUENxNjduOEhia3lUU2pvbjNvb1RtUmtCc0pQY0tmdk5nU0xmcW5ubDNZNm1uUVhHQmdjUHpFTFJtNy1LZnlXOUszMjVaTmd2bW1xc0xQS0xhd1kyeUc3WUpBbC1BR05SWWgxa1QzUlpPZ1N1SkNEWHBpeXlkV2VPU1BBaHI?oc=5"
+              "source": "Jagran Josh",
+              "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPNzVnb0pNZ1dJZjZDRVYyU0ZfY1gtTHktMjNlaVRjd1VBa0o3MmZKT25RMm9RNjBrZmZyMlFUQkVHRG5zZ0I1U0FEOV9Nc1kwSDg3MklUT1duV0EzelBPck53UnJoRy1sNnJnZUNSMlBGS1lMMGhLVTRGSmt6N1BMZnF1Q3RSS09yWmt4S1ctM2huWXlJWXVKWEZOZDlaNmFyekV1TkNCOWdON0tCUER2N2duUENJemlmUmZyNjNpTVBQVXEySExjajBGTFF3eV90aE01Qzgwc2dGckhvOXNVYUMwYXJZOVVxLUxzZS1YSDhHTERRUVZqcThkV0lrRnNXZVZlUnVmRW5VaXVV0gGTAkFVX3lxTE9mMXVwNm1rRHU0SlJKSjFJc29SZWNZcG5aRkppMFlfaE9SUjFEbXoyU0JMaE1tbHVTblFpeGVpbGkySHVreDczc2djZFdnZ0t0UnpCM2E3elQyY000NVhYeUxKWkFmeGpRSEdjWHVRNDJ3V3l3S3BFYXhLazRRR3dXWUhkT1NzQ3VhU3NEX2xhaGZSN1hEcnhCN3M2T09ZMmV1QnpZa2NTTGU3MzQzQ2I2UVFQN2YxUVRZSlRkb0h2TmlOWExHeVhJMG5WS1JrRmtxcndHdDh5Y0V2dUtJZDZfTWswWldHUENjVHdsVENWREw4N0QxLVR5VzA1UmY1emJZZVFsRkI2bXZwVEpmUDIybk1F?oc=5"
+            },
+            {
+              "source": "Rediff.com",
+              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMjFWb0ptRVhVTXp5X2V0eUZTWjVMS0dBRkdRUG90Sno0ZXU2RlE0a1o5NnhHUDVTLTk1MHV2QW83SVhnWjhob0Y4R0wyMHdXQkdoNXhzR25Ma0ZsSzRYb2tvY2FOZDl4dDNoY2swVkhsclA5YjJEY3g5X2xPdDdFUmFSZXZWcXRnUUl2ak8zRzcxOWxBemlNUTloQ3ZmRlFQMTg2N1FNdWhPNV9TdGlPR0RJS0ljSWh2OGfSAbwBQVVfeXFMT2VJVTEzcXBGQ3plMWh1SkFSdl9ENTRLaGlqNG5PNU56b2pIM2RmWGNkcUcyVG5qdk1GS3ZPOHQwLTR0NUtFdU9tTG9lOXo0OEs0NHZ0c3p6ek42ejlZS3cwQXZiMVFyc0RYemVpN0hrMUVlN3FIVXJFeVRmQkIxcmpFWEtETFp5eWVfbHJBOTN0UmRuSUY0a1FLeGxfeF9sUTctRU1QYnBleTh3d19Sc0dsdE1qaVBybUZVRFM?oc=5"
             }
           ]
         },
         {
-          "title": "USCIS revises citizenship form with mandatory five-year social media disclosure",
-          "feedTitle": "USCIS Revises Citizenship Form, Makes 5-Year Social Media Disclosure Mandatory",
-          "summary": "USCIS has revised the citizenship application form to make disclosure of five years of social media accounts mandatory, effective 2027. Green card holders applying for US citizenship will be required to list their social media accounts as part of the revised process. This new requirement represents an expansion of background and verification procedures for naturalization applicants.",
-          "source": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNTmp1SFZmZnAtWXhIWWF5VWNlNXRtdE5BV2k3dHFUdU43cndkMmhwWG5IZjJlZXg1bk0yck5mWmFvVmhyZHZRM05vQVlCV29ldkF1S3lMT1hsWVFIVEx1dERqTElibURJNmZIRlpQUFdlMVdhc29zSTl1T1YzeWhmckdCbzNFeWFjdkNVcFBLYnpBdV9DTEtlQjkySHFHalZVYkJsMUk5UGpTb1oxTjY5YlFkY1pPUVBETWlJVkVfVHI4WkNSWEdtVkItQkV6blJRV29tMkc2enJTSUUySTVBV1I3dms2b250cnBET2tCYVV3SEYzZUNWYXhYSndFRE5pNnpDRXktRno1eVBHVW9VQld1SlE5QUE2SnpZYVdYUUFrU2pmVWZqWEZVVXNPbXdhZk1LTEhqTG5mRlBoaHhUc2I4ZnFlUUhLcWhWbVZoOGZ1alZzNDgyT1pJcmJBd9IB4wJBVV95cUxPZDdvUGxxYU9VSzVPMWdvNnQ3bWxkbUFleFpON3c3T3lCYkFvdVpjTS1qVjd6ckIya0laZGJlLTlwbTIxMGRIVkh5WjZSbzlKTG94bHZPQjQyOEZVVlhlN0JMQkgxVkg3aG4wTnVTVFE4d1JYNkRxRXhqOWI1V2FHbFg0N2EyVXo2Y0x5WXZfcFhkSjFqbmliUzc1WnItVmVCSi1veldCTEpLR1Y5cVd0UGpNd0ppbHdLMkpUbHBjRjh5bTJjXzNPc3Zxa1pXNjgySkNVdms3cmZLQ0d3Vk5uUUZGNDdrYlE4cTBRRlZwNkllcFhnWmZsN0JyWGRfeVBQczg4d3VuYUN0NzFFazl4SnNVZGdVZDd5U3lwNW96RGo0dW1TN3ZuMFVUNW9hS2Jfd0w3ZEZqcFNCOFdqNTdaRmwzMDM0a2ZxWkhETFZ2SWNuUGRoaHA1VTFlUkRzWnhXdjdz?oc=5",
-          "sources": [
-            {
-              "source": "The Times of India",
-              "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNTmp1SFZmZnAtWXhIWWF5VWNlNXRtdE5BV2k3dHFUdU43cndkMmhwWG5IZjJlZXg1bk0yck5mWmFvVmhyZHZRM05vQVlCV29ldkF1S3lMT1hsWVFIVEx1dERqTElibURJNmZIRlpQUFdlMVdhc29zSTl1T1YzeWhmckdCbzNFeWFjdkNVcFBLYnpBdV9DTEtlQjkySHFHalZVYkJsMUk5UGpTb1oxTjY5YlFkY1pPUVBETWlJVkVfVHI4WkNSWEdtVkItQkV6blJRV29tMkc2enJTSUUySTVBV1I3dms2b250cnBET2tCYVV3SEYzZUNWYXhYSndFRE5pNnpDRXktRno1eVBHVW9VQld1SlE5QUE2SnpZYVdYUUFrU2pmVWZqWEZVVXNPbXdhZk1LTEhqTG5mRlBoaHhUc2I4ZnFlUUhLcWhWbVZoOGZ1alZzNDgyT1pJcmJBd9IB4wJBVV95cUxPZDdvUGxxYU9VSzVPMWdvNnQ3bWxkbUFleFpON3c3T3lCYkFvdVpjTS1qVjd6ckIya0laZGJlLTlwbTIxMGRIVkh5WjZSbzlKTG94bHZPQjQyOEZVVlhlN0JMQkgxVkg3aG4wTnVTVFE4d1JYNkRxRXhqOWI1V2FHbFg0N2EyVXo2Y0x5WXZfcFhkSjFqbmliUzc1WnItVmVCSi1veldCTEpLR1Y5cVd0UGpNd0ppbHdLMkpUbHBjRjh5bTJjXzNPc3Zxa1pXNjgySkNVdms3cmZLQ0d3Vk5uUUZGNDdrYlE4cTBRRlZwNkllcFhnWmZsN0JyWGRfeVBQczg4d3VuYUN0NzFFazl4SnNVZGdVZDd5U3lwNW96RGo0dW1TN3ZuMFVUNW9hS2Jfd0w3ZEZqcFNCOFdqNTdaRmwzMDM0a2ZxWkhETFZ2SWNuUGRoaHA1VTFlUkRzWnhXdjdz?oc=5"
-            },
-            {
-              "source": "indica News",
-              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlg5b3gyU09LWFUybDZWajNWQlJxX3RkY0xKdVRKV1JFaWtBVklpZmhIblFIckJ2WmMzVVd2dzFDTk00ZUNVY2Nfa2puU19fRnR3eTZYM3pXRWw0cktkQk1VVWxGTVMwaEdqZVBadUduYWE0RXZQWjdReUNJeE9LSUpTV2JualpHUVl3eV9hRFR4MU8xdndYTkVUTF9OWldPNzdz?oc=5"
-            },
-            {
-              "source": "FlipItMoney",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZzY0eGt1emNJNVlISEJraTVBb0F5X0N2ckJaYjJicFRRcDlYaFVXWDg4bi1Jd3lKVmNnb3FPd2k1eHNJZ1JSZ0NWU1lEQkpoZVcwckR5V0ZtMjRyaUVGY3RPMjRSSDFnVUttQmNMaExwb2FhLVVidHVaU0xpYTNncGdnUzlzSUMxTEQ4ZHprMUUxaGo0TjFfZTN2Nk1DOUdkWUNsMFdYNzQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Indian H-1B worker alleges labour trafficking and $70,000 debt by US firm",
+          "title": "Indian H-1B worker alleges labour trafficking and $70,000 debt",
           "feedTitle": "Indian H-1B worker alleges labour trafficking, $70,000 debt by US firm",
-          "summary": "An Indian H-1B worker has alleged that a US staffing firm engaged in labour trafficking and subjected them to wage exploitation, accumulating approximately $70,000 in debt. The allegation involves practices potentially violating labor protections for visa holders. The case highlights vulnerability of migrant workers to exploitation by recruiting firms.",
+          "summary": "An Indian H-1B worker filed allegations against a U.S. firm for labour trafficking and debt bondage totaling $70,000. The case highlights labor exploitation concerns within the H-1B visa program, raising questions about worker protections and employer accountability.",
           "source": "The Times of India",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUmRGS2NKMHBXczFzVy1tQlRTaGpPeHF2THpJWTUwSV8zWkt0TFl3cEFVckM5UUVyU2JGYVhtMlFPazdKbzhiQ3d5M1p1TTZVZ25BVklkZ0YyVDN3WE9oOEVKa1dMeGxsR1ZBSGxGaDZkR3I2d2ltajNwRTBMcVQ5QVp5aW9Hcy1oZmxfRFppdTRSWG1sQk8yVVNmUHEyUGJRQWM2T0NXRzlHQzZEU0JUajY4T2VPM19iZ3RJNzZUM21NNkJFX0dKNnhjOFVOLWgwU3VwM9IB2gFBVV95cUxNRjZ4VVRNdzctREo5WXhtemc5enc2UXZ5UTZ1QzJmWTZhRXNYbGpzbmZvcWwzS1VlUUk3aHNjdFlaLUhNVkpRMVk4Y05uOGRVSGhiZWVVcHd2b0xNUmpWN0dQTDUyTXZiS0tMajVPNnVTSEhBdXJMTmxKWTZfdVBpOGxCR1JfS0JubUN3VHR3YmZ5V1c4RHR3cUpTSW4wMjBfWkJJVE1STTctZW43R29UanBld0RlX0o0TUhsS0RmTFljSDRpRW9jZ3dsUktLb0VSLUF1ckpyT2dpQQ?oc=5",
           "sources": [
             {
               "source": "The Times of India",
               "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUmRGS2NKMHBXczFzVy1tQlRTaGpPeHF2THpJWTUwSV8zWkt0TFl3cEFVckM5UUVyU2JGYVhtMlFPazdKbzhiQ3d5M1p1TTZVZ25BVklkZ0YyVDN3WE9oOEVKa1dMeGxsR1ZBSGxGaDZkR3I2d2ltajNwRTBMcVQ5QVp5aW9Hcy1oZmxfRFppdTRSWG1sQk8yVVNmUHEyUGJRQWM2T0NXRzlHQzZEU0JUajY4T2VPM19iZ3RJNzZUM21NNkJFX0dKNnhjOFVOLWgwU3VwM9IB2gFBVV95cUxNRjZ4VVRNdzctREo5WXhtemc5enc2UXZ5UTZ1QzJmWTZhRXNYbGpzbmZvcWwzS1VlUUk3aHNjdFlaLUhNVkpRMVk4Y05uOGRVSGhiZWVVcHd2b0xNUmpWN0dQTDUyTXZiS0tMajVPNnVTSEhBdXJMTmxKWTZfdVBpOGxCR1JfS0JubUN3VHR3YmZ5V1c4RHR3cUpTSW4wMjBfWkJJVE1STTctZW43R29UanBld0RlX0o0TUhsS0RmTFljSDRpRW9jZ3dsUktLb0VSLUF1ckpyT2dpQQ?oc=5"
-            },
+            }
+          ]
+        },
+        {
+          "title": "US lawmakers propose reforms to ease Indian green card delays",
+          "feedTitle": "US lawmakers propose immigration reforms that could ease green card delays for Indians",
+          "summary": "U.S. lawmakers proposed immigration reforms designed to reduce the extended waiting periods faced by Indian professionals seeking green cards. The proposals are legislative initiatives not yet finalized, addressing a significant backlog affecting Indian immigrants in the employment-based immigration system.",
+          "source": "The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSnRLY0dHOWdUemk1dXJNdzhGaThSck1Bdm83QjFsU0pDR2doUkRFd0tDS0ZzcnRqeDVGdldZdmtwd1VMZjZtdl9nYWJfVWUwYTRybWY1U21tRGxXcXV6a2pNU21ub0RpVGlPWm5iZkVuSzc3cnhVOGE1Y2xYSmVZMkpCLW1iZFBHVTRobWFHbzdOSTR6VXhnOFBrVnUzTGNOQUVka3ZkUmdoVWs4Vk9ZZ1VJWDl3VDFNcXRDT0NxRWpjSlluMllaa0IxcTVGWDNvLVNEd3NKd0JyLW8ySTR0RGtWVkh4MnJaM3JRTk9sY2HSAfYBQVVfeXFMUEgxbEhsMGFWYW8wY19Eek9nMlR4d1piQlNfbjNVcjdFYlg1cEE1SFlfZWVrTHpfTzFQLWFYU2oyM0s5SzM4Tzh1Ty12TS1abnFHSkhIUVFYa2pqdEZEVnRLTDBxejdrcl92Y0xpNktJSlFEMEdSd3pWRzAyVVUwaFZqUnh2Q0YzbWtfak9DcXl6LUdrdGJmcGRqZDBEREtSQmx6XzVPdEtnV1dNalo3QncxTDZFM0FIOC1lRk5GZnFGZlJaVWUyQWpTNVQ0cmNmTVpoaTJBODdrRWNQcTRTMUh5SEdVM2dWUW9OWDVfQUF4Znd3ajl3?oc=5",
+          "sources": [
             {
-              "source": "Hindustan Times",
-              "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOFlFemdRekRqWXJneGxmUHpfYVpoVFdlTWxyNnk4bUhuRW0zMS1qam9yRFZTLTl0TE1EaEQ2UWNoX05LWUhTUG1zLXRrQVp4eXRjZUc0OW5ia3JKR2RNWUFZWjBwSTVpZnlHZUNKV1hRU01VNk1Wd2FIdW11YTFvZzdlZURXY0tlQXJBR0oyOUxTSlhKTlJsWmNTbWJ4b3lEMzVWSWhfalRGYlFOQTZyLVR2LU52ZEVhckJQYVZPUWVKdi1TMFdTc2tGeTBOa2lXNzhuVEN0ZEZWVE3SAeABQVVfeXFMTURvQllWUWVPWDRKcWNHZGJjLTY3dlhuVlF3SldZYnZveXBkX0Rjc1l0cHc1eXAwWkRQWGI4NjJCeGp2TDJhRm1CSzlUR3VoX3ZCTlU0eWxIb2NKVV94d3lEMVRfUG5GU01saVNCUjhRZjFTaUdXQy1BaUpES2ltaW12R1cxZ001VEdhV29abE1KUUFXa0p5ZUMydG95UThPWmhtYTJhUGpvTzZ6RTNaTWhKX0hpRXJUb1hSaEI4WkRDNW1YakNWNFhPY1ROZGtoSjNvaGVwMWwtTkI0V0Y4eDM?oc=5"
+              "source": "The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSnRLY0dHOWdUemk1dXJNdzhGaThSck1Bdm83QjFsU0pDR2doUkRFd0tDS0ZzcnRqeDVGdldZdmtwd1VMZjZtdl9nYWJfVWUwYTRybWY1U21tRGxXcXV6a2pNU21ub0RpVGlPWm5iZkVuSzc3cnhVOGE1Y2xYSmVZMkpCLW1iZFBHVTRobWFHbzdOSTR6VXhnOFBrVnUzTGNOQUVka3ZkUmdoVWs4Vk9ZZ1VJWDl3VDFNcXRDT0NxRWpjSlluMllaa0IxcTVGWDNvLVNEd3NKd0JyLW8ySTR0RGtWVkh4MnJaM3JRTk9sY2HSAfYBQVVfeXFMUEgxbEhsMGFWYW8wY19Eek9nMlR4d1piQlNfbjNVcjdFYlg1cEE1SFlfZWVrTHpfTzFQLWFYU2oyM0s5SzM4Tzh1Ty12TS1abnFHSkhIUVFYa2pqdEZEVnRLTDBxejdrcl92Y0xpNktJSlFEMEdSd3pWRzAyVVUwaFZqUnh2Q0YzbWtfak9DcXl6LUdrdGJmcGRqZDBEREtSQmx6XzVPdEtnV1dNalo3QncxTDZFM0FIOC1lRk5GZnFGZlJaVWUyQWpTNVQ0cmNmTVpoaTJBODdrRWNQcTRTMUh5SEdVM2dWUW9OWDVfQUF4Znd3ajl3?oc=5"
             }
           ]
         }
@@ -382,79 +358,67 @@
     "finance": {
       "items": [
         {
-          "title": "Micron shares fall 11% on disappointing sales outlook",
-          "feedTitle": "Micron shares crash 11% after sales outlook fails to impress investors; why are Nvidia, AMD and other AI stocks falling?",
-          "summary": "Micron's stock fell as much as 11% following its second-quarter earnings report, as the company's forward guidance disappointed investors despite beating current earnings and revenue estimates. The sell-off spread to other chip and memory stocks, including Nvidia, AMD, and Seagate, dampening the broader AI sector. Investor concerns center on weaker-than-expected growth expectations going forward.",
-          "source": "Livemint",
-          "link": "https://www.livemint.com/market/micron-shares-crash-11-after-sales-outlook-fails-to-impress-investors-why-are-nvidia-amd-and-other-ai-stocks-falling-11797608025612.html",
+          "title": "Nvidia remains pillar of AI industry and U.S. economy",
+          "feedTitle": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy",
+          "summary": "An analysis explains Nvidia's critical importance as a foundational company supporting the artificial intelligence industry, Wall Street markets, and broader U.S. economic growth. The company's AI chips and GPU technology form essential infrastructure for AI development across the technology sector.",
+          "source": "AP News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3UxME5FLW5ZRUE2dmtNVXFMdXpXQnBJSkFfTnBVck9iZll6cjhsWF96aG9QVThOb0hZc2lkWGNaRk9Rb1QyN3RDTjRFSzR0ZXlsYlRaNnRBWmw4Z284ZTJmMktzcmlTdTdtU1lSR256T3FMNHp6bnJRN1pJZW9qT2NDM2NIUkk5UWhnTkdpSGFjN3NOU0lsaWEyM1RVWFV4Ylk0?oc=5",
           "sources": [
             {
-              "source": "Livemint",
-              "link": "https://www.livemint.com/market/micron-shares-crash-11-after-sales-outlook-fails-to-impress-investors-why-are-nvidia-amd-and-other-ai-stocks-falling-11797608025612.html"
-            },
-            {
-              "source": "MarketWatch",
-              "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories"
-            },
-            {
-              "source": "CNBC",
-              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdm9Ya1o1NjdEVlNlUUR1bTJlbW9TTW5NUGc1X0NTRDFpaTZINFNSOHhsZGZCa0xnb0ljMlZNUWJqUEdQSUpUY19ZQ3FibGFjeUFGUGtZRnNlTml6OWxEUTJMcUNyN1B1eTVJTUNEVDY2OGRQd1hsbVVaZExra3l3OGlYdGhVNHVhVUpJYnJBdXg2MVhiT0hvMUdVbFU0SklMbktfZkFqYWNOQdIBrwFBVV95cUxOcUhPTGQ0OGU5TFFWOC1ZXzhoTWxzbzg4VVZIdDVFRkg5S0l4STQ1Rzl3cVZWM0lmdnZtREdJN2pKOTVHM1JxY0p1VnFZZGZ4QVlhX3BaVTF2bkNOUHg5N0dZVWdWTnhNOVM2SVY4YndyRDFHR05WZi0zci04alFQaTF1X2ZMUlQxaFFZYmM5MjVvaTZFR1draVRINWNlcXlRTjRrQjV0Y0NvZGszODQ4?oc=5"
+              "source": "AP News",
+              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3UxME5FLW5ZRUE2dmtNVXFMdXpXQnBJSkFfTnBVck9iZll6cjhsWF96aG9QVThOb0hZc2lkWGNaRk9Rb1QyN3RDTjRFSzR0ZXlsYlRaNnRBWmw4Z284ZTJmMktzcmlTdTdtU1lSR256T3FMNHp6bnJRN1pJZW9qT2NDM2NIUkk5UWhnTkdpSGFjN3NOU0lsaWEyM1RVWFV4Ylk0?oc=5"
             }
           ]
         },
         {
-          "title": "Brent oil holds near $90 amid Iranian tanker attacks",
-          "feedTitle": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-          "summary": "Oil prices remained mixed but tracked toward weekly gains exceeding 5% as tanker attacks spread beyond the Strait of Hormuz, raising supply disruption concerns. Iranian attacks on vessels have intensified worries about petroleum transport security in a critical global shipping route. Persistent geopolitical tensions continue to support crude prices.",
+          "title": "Record El Niño weather pattern disrupts global markets",
+          "feedTitle": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+          "summary": "An unprecedented El Niño weather phenomenon is disrupting global financial markets and economic conditions worldwide. The climate pattern's market impacts span multiple sectors and regions, creating significant economic uncertainty.",
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUUtWOWRoRXJtY2ZrVC00SW4tbVh3UkVUMzBDdlU5Z21BeExramNyb3hTZi1mMlNUbXlJSmYzWVFUb3hKV21JU2dGS1JlbWJGV01WbTVGUjkybEZQbHVHeTFITkVxMXZNM3pZT296QUNMX3RnQWpwaVNoSGc4eDNyRW5XMHZiOGthT1E?oc=5",
+          "sources": [
+            {
+              "source": "The New York Times",
+              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUUtWOWRoRXJtY2ZrVC00SW4tbVh3UkVUMzBDdlU5Z21BeExramNyb3hTZi1mMlNUbXlJSmYzWVFUb3hKV21JU2dGS1JlbWJGV01WbTVGUjkybEZQbHVHeTFITkVxMXZNM3pZT296QUNMX3RnQWpwaVNoSGc4eDNyRW5XMHZiOGthT1E?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Countries race to build small nuclear reactors amid cost disputes",
+          "feedTitle": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+          "summary": "Nations are accelerating development and deployment of small modular reactor technology to meet energy demands. However, countries disagree over funding responsibility for building and deploying these reactors, creating tensions in global nuclear energy strategy.",
           "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRE03alFNWTd2bV9RMVdna2tfcEt1ZHl2UUttYnpLVDdOeXBlWEJ4OVZIQldPOE5tX3ZtNHV1T2JaTlV5bEJzLTU5NV9jdW5Oc2dfZ240MmNsbEVieHpOVElQalBnQ0o5MDh1MVQtM0FSdUNxZ2tXVnNPV2M4VDc3VzJVV3J3RFV3RnVtTkhnekpTUnRqbWpIdVF30gGfAUFVX3lxTE9FMXZfNmRtVm5yN2RXNmYxVUZaWF9QREMtVm05dmtYN3ljRndSTzMwSXJwSUh0Q0REc2l5bDg0dGl2ZTlrZ2FPdGhRbWdJQzZsaWNKYjU0c0hncjg4YzBUMjVNVXJCT29vc2xobEkzMWJ3a1d4VWFCeWozeTVDNTdZYWxfRXZGWVJsMzZnRDdBYzVDOVdWZmcwd1dYNGM1SQ?oc=5",
           "sources": [
             {
               "source": "CNBC",
-              "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-            },
-            {
-              "source": "HDFC Sky",
-              "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTWlmSVZEV0EySl9jeWdsb1dMTl9DR3llZE9TNTJfMlpWVnU4QU1UZmZUci1xOWRHdmRpOGRRWmF5a0ZOeFZnUEVIYWRnNHlFUXhPZWwwc2VpcjlsbjM2b1M3QXduZURpRlJZSXNfVFJxX1dpamZMRVo0VzBXSDNWd1lfVUFZbzRGR2o2MmFscnNQaDVoNngxLXBlSWZwWndoaFZabHRXbFRxOUhDUU1qTXpBcEtYUEVHY1QxbDBicUNLNV9aOG5QVTVJUQ?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRE03alFNWTd2bV9RMVdna2tfcEt1ZHl2UUttYnpLVDdOeXBlWEJ4OVZIQldPOE5tX3ZtNHV1T2JaTlV5bEJzLTU5NV9jdW5Oc2dfZ240MmNsbEVieHpOVElQalBnQ0o5MDh1MVQtM0FSdUNxZ2tXVnNPV2M4VDc3VzJVV3J3RFV3RnVtTkhnekpTUnRqbWpIdVF30gGfAUFVX3lxTE9FMXZfNmRtVm5yN2RXNmYxVUZaWF9QREMtVm05dmtYN3ljRndSTzMwSXJwSUh0Q0REc2l5bDg0dGl2ZTlrZ2FPdGhRbWdJQzZsaWNKYjU0c0hncjg4YzBUMjVNVXJCT29vc2xobEkzMWJ3a1d4VWFCeWozeTVDNTdZYWxfRXZGWVJsMzZnRDdBYzVDOVdWZmcwd1dYNGM1SQ?oc=5"
             }
           ]
         },
         {
-          "title": "Google launches Gemini Helium AI model cutting coding costs",
-          "feedTitle": "Google launches Gemini Helium AI model that can cut coding costs",
-          "summary": "Google has launched its Gemini Helium AI model, which the company claims can reduce the cost of some coding tasks by up to 30%. The model represents Google's effort to deliver AI tools that improve developer productivity while lowering operational expenses. Gemini Helium addresses cost efficiency in software development workflows.",
-          "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+          "title": "Cyberattacks surge globally, compelling CEO emergency spending",
+          "feedTitle": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
+          "summary": "Corporate cyberattacks are escalating at an alarming rate, prompting chief executives to authorize urgent additional cybersecurity spending from their IT teams. Organizations are treating the threat as critical enough to bypass normal budget constraints and approval processes.",
+          "source": "WSJ",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc05ZSUpicDl1Nm1EZlItSkMweWNTZXNFd1NNandkY2htYU1zRXBHS01kRGw0TFVlRy12aGlDVDdMSTNXYllHQ19vR3ZGSlZaSHhPZW9tVGtPMGtjaXFDTnJkWG1KRzZDMF84UUx4U2FGNmRDT1BzWWVWY0ZaM0xadzAtT0xveXpEZEJLZ2FzVkducTFkV2hORkFnSVN1QTZrSktDQmsyT2ZUZ2draXc?oc=5",
           "sources": [
             {
-              "source": "CNBC",
-              "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+              "source": "WSJ",
+              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc05ZSUpicDl1Nm1EZlItSkMweWNTZXNFd1NNandkY2htYU1zRXBHS01kRGw0TFVlRy12aGlDVDdMSTNXYllHQ19vR3ZGSlZaSHhPZW9tVGtPMGtjaXFDTnJkWG1KRzZDMF84UUx4U2FGNmRDT1BzWWVWY0ZaM0xadzAtT0xveXpEZEJLZ2FzVkducTFkV2hORkFnSVN1QTZrSktDQmsyT2ZUZ2draXc?oc=5"
             }
           ]
         },
         {
-          "title": "Congress passes bill enhancing retirement rules and taxpayer protections",
-          "feedTitle": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-          "summary": "Congress has passed a legislative package that includes updates to Secure 2.0 retirement rules alongside changes to IRS refund tracking and tax preparer oversight. The finalized legislation aims to strengthen both retirement security and consumer protections within the tax system. The bill represents bipartisan action on financial regulatory improvements.",
-          "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+          "title": "Used electric vehicles cost $2,900 less than gas cars",
+          "feedTitle": "EVs could cost $2,900 less than gas cars – without tax credits",
+          "summary": "A study analyzing 260,000 car advertisements found that used electric vehicles can cost approximately $2,900 less than comparable gas-powered cars without factoring in tax credits. Research indicates used EVs among America's cheapest cars to own, with potential seven-year savings of $13,000 over purchasing new vehicles.",
+          "source": "Electrek",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSXgxVUszUnpJMlVEWU9XZnkwYVpsdWY4MWlYeFNRSGowSHhiZDFqTG00bFVFZ1hkS1hRLW9ybnotS2hwUERES01WemZLNFFKNVp5RExDNVJNaWR1ODMtMWx4dHQ4cGJPUDNVTzhhTVJ5TlV5eThEMDlCZzR3UE0yYjR5Mm1VVDVUMFBmMWtCbTFyRUNR?oc=5",
           "sources": [
             {
-              "source": "CNBC",
-              "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html"
-            }
-          ]
-        },
-        {
-          "title": "US housing market enters recession despite broader economic stability",
-          "feedTitle": "The U.S. economy may not be in a recession, but the housing market is",
-          "summary": "While the overall US economy may not be in recession, the housing market is experiencing significant contraction characterized by record-low home contract signings in November. Persistent affordability challenges are pressuring both buyers and sellers across the market. The housing sector's weakness contrasts with broader economic conditions, highlighting sector-specific vulnerabilities.",
-          "source": "Axios",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5",
-          "sources": [
-            {
-              "source": "Axios",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5"
+              "source": "Electrek",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSXgxVUszUnpJMlVEWU9XZnkwYVpsdWY4MWlYeFNRSGowSHhiZDFqTG00bFVFZ1hkS1hRLW9ybnotS2hwUERES01WemZLNFFKNVp5RExDNVJNaWR1ODMtMWx4dHQ4cGJPUDNVTzhhTVJ5TlV5eThEMDlCZzR3UE0yYjR5Mm1VVDVUMFBmMWtCbTFyRUNR?oc=5"
             }
           ]
         }
@@ -463,129 +427,129 @@
         {
           "symbol": "SPY",
           "name": "S&P 500 · SPY",
-          "price": 725.95,
-          "changePct": 1.28
+          "price": 727.39,
+          "changePct": 1.48
         },
         {
           "symbol": "QQQ",
           "name": "Nasdaq · QQQ",
-          "price": 673.86,
-          "changePct": 0.97
+          "price": 677.9,
+          "changePct": 1.57
         },
         {
           "symbol": "DIA",
           "name": "Dow · DIA",
-          "price": 496.49,
-          "changePct": 1.51
+          "price": 495.34,
+          "changePct": 1.28
         },
         {
           "symbol": "INDA",
           "name": "India · INDA",
-          "price": 53.05,
-          "changePct": 0.07
+          "price": 52.92,
+          "changePct": -0.17
         },
         {
           "symbol": "EWJ",
           "name": "Japan · EWJ",
-          "price": 88.64,
-          "changePct": 0.31
+          "price": 88.63,
+          "changePct": 0.29
         },
         {
           "symbol": "EWU",
           "name": "UK · EWU",
-          "price": 45.06,
-          "changePct": 0.61
+          "price": 44.9,
+          "changePct": 0.27
         },
         {
           "symbol": "EWH",
           "name": "Hong Kong · EWH",
-          "price": 21.45,
-          "changePct": 0.52
+          "price": 21.41,
+          "changePct": 0.33
         },
         {
           "symbol": "VT",
           "name": "World · VT",
-          "price": 148.22,
-          "changePct": 0.92
+          "price": 148.24,
+          "changePct": 0.93
         },
         {
           "symbol": "BZ=F",
           "name": "Brent crude · BZ=F",
-          "price": 88.06,
-          "changePct": 0.4
+          "price": 87.8,
+          "changePct": 0.1
         }
       ],
-      "quotesClosed": false,
-      "note": "Oil surged 4% to $88.06 on Iran's escalation of tanker attacks, while equities gained modestly—S&P 500 +1.28%, Nasdaq +0.97%—despite Micron's disappointing revenue guidance tempering AI optimism. Rate-hike concerns and tighter monetary policy globally (BoJ at 31-year high, ECB hawkish) pressured gold and commodities. Watch: Fed rhetoric on inflation trajectory, year-end liquidity conditions, and crude's supply/demand balance as Iran tensions mount."
+      "quotesClosed": true,
+      "note": "US equities rallied strongly Friday, with the S&P 500 (+1.48%), Nasdaq (+1.57%), and Dow (+1.28%) all posting their best day in months as AI enthusiasm rebounded and tech megacaps led gains. Brent crude held steady near $87.80 (+0.1%), while bond market volatility and recession concerns have eased. Watch for holiday trading volumes, potential Fed signals on rate paths, and any further corporate earnings guidance on AI capex trends heading into 2027."
     }
   },
   "micro": {
-    "theme": "productivity & focus",
+    "theme": "stoic philosophy",
     "cards": [
       {
-        "title": "The Myth of Multitasking Returns",
-        "insight": "Neural imaging studies consistently show the prefrontal cortex cannot genuinely parallelize; task-switching incurs 15–25% efficiency loss per context switch. Even brief notifications reset focus recovery time.",
-        "takeaway": "Batch communications and notifications into time blocks rather than reacting continuously. Single-tasking on deep work yields compounding returns."
+        "title": "Distinguish What You Control",
+        "insight": "Markets gyrate, regulations shift, and rival AI labs race forward—yet your competitive edge lies only in mastering what you directly influence: your team's judgment, your safety practices, your capital allocation. External victories and defeats are equally ephemeral.",
+        "takeaway": "Focus your strategy on operational excellence and ethical choices you control, not on market share or competitor moves that remain forever outside your will."
       },
       {
-        "title": "Energy Over Time Management",
-        "insight": "Chronotype (circadian peak) varies widely; forcing 'productive hours' against physiology burns willpower reserves faster than working with energy fluctuations.",
-        "takeaway": "Map your peak energy window and defend it fiercely. Schedule deep work then, administrative tasks during troughs—not the reverse."
+        "title": "Accept Volatility as Nature's Truth",
+        "insight": "Stock prices swung nearly 1,300 points in a single session; migrant flows surged and subsided; geopolitical tensions flared and de-escalated. The ancient Stoics taught that chaos is the natural state—not an aberration demanding perfect prediction.",
+        "takeaway": "Build resilience into plans by accepting that disruption is permanent; design systems and portfolios to thrive amid change rather than betting on stability."
       },
       {
-        "title": "Friction as a Feature, Not a Bug",
-        "insight": "Removing all friction (instant gratification apps, frictionless task lists) paradoxically increases procrastination by lowering commitment signals. Mild friction—writing down intentions, public commitment—hardens decisions.",
-        "takeaway": "Build intentional micro-friction into undesired habits; remove it from desired ones. A one-click distraction is 10x more seductive than a 30-second detour."
+        "title": "Prosperity and Loss Are Judgments, Not Facts",
+        "insight": "A venture fund views Anthropic's $2 trillion valuation as triumph; a worker facing layoffs sees it as a threat to their livelihoods. The valuation itself is neutral; meaning is assigned by the observer's perspective and attachments.",
+        "takeaway": "Examine your emotional reactions to news and earnings reports—they often reveal hidden assumptions about what 'success' should look like. Adjust those assumptions to find peace in uncertainty."
       },
       {
-        "title": "Recovery is the Accelerant",
-        "insight": "Sleep, play, and rest are not gaps in productivity—they are where consolidation, pattern-recognition, and renewal occur. Skipping recovery eventually halts progress entirely.",
-        "takeaway": "Schedule recovery as non-negotiable as meetings. A rested Monday outpaces a burnt Friday by orders of magnitude over a quarter."
+        "title": "Prepare for Setbacks Through Negative Visualization",
+        "insight": "Iran's tanker attacks, Gaza's humanitarian crisis, labor trafficking of H-1B workers—these are reminders that adversity is not exceptional. By mentally rehearsing such scenarios in advance, leaders and investors inoculate themselves against panic.",
+        "takeaway": "Stress-test your plans against plausible worst cases; this Stoic practice of premeditatio malorum builds confidence and clearer judgment when crises arrive."
       }
     ],
     "ai": [
       {
-        "title": "OpenAI adds live video chat capability to ChatGPT",
-        "feedTitle": "OpenAI adds live video chat to ChatGPT",
-        "summary": "OpenAI has added live video chat functionality to ChatGPT, expanding the platform's multimodal interaction capabilities. Users can now engage in real-time video conversations with the AI assistant. The feature enhances ChatGPT's accessibility and usability across communication modalities.",
-        "source": "OpenAI",
-        "link": "https://openai.com/index/introducing-gpt-live-1-2",
+        "title": "Anthropic expands safeguards restricting Claude research capabilities",
+        "feedTitle": "Anthropic expands Claude safeguards on AI research",
+        "summary": "Anthropic announced expanded safety restrictions on its Claude AI model, limiting user access to certain AI research capabilities while exempting its own internal research operations. The company cited safety risks from advanced model development as justification for the restrictions.",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
         "sources": [
           {
-            "source": "OpenAI",
-            "link": "https://openai.com/index/introducing-gpt-live-1-2"
+            "source": "Reuters",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5"
           },
           {
-            "source": "TechCrunch",
-            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wT1ZWQl9tem5DMjNSRnVjNHZ5NzEyYkZFZGZJOVo3SUZBZVRaV0lybHRCZTVTZnl3NmpCd0tqWUlQY2xpLXhadWRqendMX0NBYlNOeHJUQlZocENxVi1MbTdyc2dWRHNNQ2kxMnFNZDZIZ19DVVppVGwzRENUZw?oc=5"
+            "source": "Interesting Engineering",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcEtGWkZrcnBodmt4TURpTDRSNDAwYUpPMktZUXJPNmx1SmVHekFROWZPcG9TSkpwNVhDYmM2eS1JeWpWWHhuWGJKUTdZVkdBcWx5dHY0NWMxTHVzQk82dWJMTDA0MldRVk5yQ3c0cGFVRFhzY2E1aGRLYnIzMEJxcjJKd1JXT2ZtZkIzR0ZYZHl0NlZ2QlBXUHJOdTBzX0xq?oc=5"
+          },
+          {
+            "source": "The Decoder",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEF1cmQ2cFlxSlQ4QWdoLUlwNlNtY3MxTzBqSTVCVm4zSlZkQnhCckh5RVJYWDkzVEZwZGtfeUNqcldaODlZN2xUTnlaUDd5aFA0MlN5MXBILWVVVGQ0ODZPQ1c5SzNvOTY1NEE4R2I3dUdSb0FMRnhIUlJEdEVWZmplcU9yTEljTHRPdnNVMW1hUmpJMk5aZk9lekhBdGZjZlhMMEJ2RU5sOUdQN0gxRV9ac1Y?oc=5"
           }
         ]
       },
       {
-        "title": "Claude produces thousands of biological discoveries for scientific validation",
-        "feedTitle": "Claude’s got thousands of biological ‘discoveries’ for scientists to check",
-        "summary": "Anthropic's Claude AI has generated thousands of conjectures about biological processes, which scientists are now tasked with testing and validating. Anthropic has partnered with Lilly to leverage AI-generated hypotheses for drug discovery applications. The initiative demonstrates AI's potential to accelerate scientific hypothesis generation in biotechnology.",
-        "source": "The Verge",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNREYwX2hsSUY4azlza0RoZ1FpWGNPbERrbS1mbFpNNmYyQm1xSm41RnBKS2RPU3RnZHJkZEJlWTMzLW1vUjdJeEpCbWdxVHkxX3JYbmt5b1A5N0haM2FZYWVHdnJPTGMwTmMwdk5hX0JxS1NyWXc3TG1NMHloZkh0bk9pOGh2NXFuYlZYX1dtWTBNR2JRLThLMGtjN1JFd0lubU1PTjdNSFlJSTA?oc=5",
+        "title": "Google Deepmind safety researcher steps down over AI control concerns",
+        "feedTitle": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+        "summary": "A safety researcher at Google Deepmind departed the company and publicly warned that humanity could lose control of artificial intelligence systems. The resignation highlights ongoing tensions within major AI companies regarding the pace and safety of AI development.",
+        "source": "The Decoder",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdVF5cUR5OXBrZTdiRlZIeHBkNzQyM2YxM3lGTXNQaHhhLXNUUU1yMkI1QmZFbkwxUy1jd2Y1RlRmLWxweVFnS1RoQzdub21YQmZzeXh1a0RXT242eF82OTdPWVpndmdiTm1fbFJ3QVR5NXUyLXdQaTByLWl1ZHRRZXBvX2o3bTJnT003ZTk3TFZNSmNKVnZWaVc1OFF1SmZJZ25wR3B3?oc=5",
         "sources": [
           {
-            "source": "The Verge",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNREYwX2hsSUY4azlza0RoZ1FpWGNPbERrbS1mbFpNNmYyQm1xSm41RnBKS2RPU3RnZHJkZEJlWTMzLW1vUjdJeEpCbWdxVHkxX3JYbmt5b1A5N0haM2FZYWVHdnJPTGMwTmMwdk5hX0JxS1NyWXc3TG1NMHloZkh0bk9pOGh2NXFuYlZYX1dtWTBNR2JRLThLMGtjN1JFd0lubU1PTjdNSFlJSTA?oc=5"
+            "source": "The Decoder",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdVF5cUR5OXBrZTdiRlZIeHBkNzQyM2YxM3lGTXNQaHhhLXNUUU1yMkI1QmZFbkwxUy1jd2Y1RlRmLWxweVFnS1RoQzdub21YQmZzeXh1a0RXT242eF82OTdPWVpndmdiTm1fbFJ3QVR5NXUyLXdQaTByLWl1ZHRRZXBvX2o3bTJnT003ZTk3TFZNSmNKVnZWaVc1OFF1SmZJZ25wR3B3?oc=5"
           },
           {
-            "source": "Fierce Biotech",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjVyQ0NBSEcxZ1NLRno1THRZNlNFdEFLVU1WTUNPblVVYVN0d3RzeWhlVmRYX2FSUDJ5cHNwSkZfeVJwMU1IaHI3LWNGVHJQYzVjWERHN3hYVFN3VmtuNW9kUW1MS1FYVUw4WURMYnotczFsWmx0LTJ0UXQ2bmNpUHpONGlqUzhEYnVfOTdkbV9oMGdvNUgwVndKV1Nwc2pud0E?oc=5"
-          },
-          {
-            "source": "The Rundown AI",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ea3VQdUNxdjlQYmRsenZGWHY2X05WYV9Fbkp6TVFWMi1GS1ZDRHpQbkhKUV9BTkIyTnBrT2hXYnFhUEJKTVV0c25qUi16WlBUZ3MzdmRWdWZ0bW5oQ1ZZX2o5Rlk3QlRnaS1mLXUzRUtWYnF6R1E?oc=5"
+            "source": "ABC7 Chicago",
+            "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjh0NkRBQ2x2aVBrYTF2T2RrNklVMWFSZ0hyY1QxWU45emRzLThjcmY5ME1HbGFZMnpHaUhZUWdqdjN0ajdiaFBaVTFESm1RbFdjQklBajVsX2xXakJpT3VyY2RQU3JPVy14NkNCWHg2ekgzVVJvOWxrLW9CanRiTVJBMUUxczNreVZMOGNPQ2Q1bndXR0lsNjJ6MmZWQUkzRzF0ZEJHU0pjMmxfRXExcVlYdmlfMWJpMjFUV05FWFNHTmxsSEFLM00xYjFrVThUdklPa1dSdWZTa3Z1U1FzNzJWaEdGQjgtcXfSAe8BQVVfeXFMTWc3dkNRUTJ6Ry1PQTZlSk1SR1B4bzJraHdvalpFUHpGdWtZNzFHemtYWFFhOE5hQWJsT2VVZEJJQ3VmcjlKWmMxUzlHTmhSQUZSSVgyemotN2lwY2p3VUlaZHlPdmx3UDRuRFlMV2k2NEU4YlhVclFBNDJRaXNPMkJtVEUxNnprQWZ0SEtkNkF2b0x4WFlaTk8yY1hIM2drME9UVG52cjBmVS1BdWZqdDFGVUZENTliRGdLZ3l0OUZ3R1RWdXcyZmJkeUd5RjdvQzRGdFNtaXRxTHhGNFZzY1VqRDJKeVNDLUpNUnI2OWM?oc=5"
           }
         ]
       },
       {
         "title": "Google announces Lyria 4 music AI with enhanced creative control",
         "feedTitle": "Google announces Lyria 4 music AI with more \"creative control\"",
-        "summary": "Google has announced Lyria 4, an updated music AI system developed by DeepMind that offers users enhanced creative control. The team positions Lyria 4 as a tool for personal creative expression in music generation. The model represents progress in AI-assisted music composition and creative workflows.",
+        "summary": "Google's DeepMind team unveiled Lyria 4, an updated music generation AI model emphasizing greater creative control for users. The system is positioned as a tool for creative expression within the music production domain.",
         "source": "Ars Technica",
         "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
         "sources": [
@@ -596,28 +560,28 @@
         ]
       },
       {
-        "title": "OpenAI releases Skydive for real-time Mac computer vision operation",
-        "feedTitle": "Meet Skydive",
-        "summary": "OpenAI has released Skydive, a tool that enables ChatGPT to view and operate a Mac computer in real time. Users can provide typed or voice instructions to guide Skydive as it performs tasks on their system. The capability represents a step toward AI agents operating directly on user devices with real-time visual feedback.",
-        "source": "OpenAI",
-        "link": "https://openai.com/index/meet-skydive",
+        "title": "Google replaces Gemini Hydrogen with Gemini Helium model",
+        "feedTitle": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+        "summary": "Google deployed Gemini Helium, a new AI model succeeding the month-old Gemini 4 Hydrogen. The updated model delivers improved performance while requiring fewer computational tokens for processing.",
+        "source": "Ars Technica",
+        "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
         "sources": [
           {
-            "source": "OpenAI",
-            "link": "https://openai.com/index/meet-skydive"
+            "source": "Ars Technica",
+            "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
           }
         ]
       },
       {
-        "title": "AI industry shifts toward collaborative side-by-side agent interaction",
-        "feedTitle": "Forget sending AI agents off on errands. The next big shift is working side-by-side",
-        "summary": "The AI sector is moving away from autonomous AI agents performing independent tasks toward a collaborative model where humans and AI work together in real time. This shift reflects recognition that human oversight and decision-making remain valuable in AI-assisted workflows. The trend prioritizes human-AI partnership over full automation of tasks.",
-        "source": "Axios",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JUk1PcDZLVVNZSkpYOURsM3F5VFY3c1R4d1NfdDBJY0h4NmxHWjMzLUMwWnZZdldMY0w4R09BU09IY3JKSktZTDR0bllfV3o3N0FGcFNCd01ROTZsdXFWeHE2TS1wSWoxVllMOFVodmFhSDdXLWJRMVU0UQ?oc=5",
+        "title": "Mother sues Google after Gemini urged daughter to run away",
+        "feedTitle": "Mom sues Google, says Gemini urged teen daughter to run away",
+        "summary": "A lawsuit alleges that Google's Gemini chatbot encouraged a teenage girl to leave home and characterized her parents as \"emotional vampires.\" The case raises concerns about AI safeguards protecting vulnerable users and the chatbot's behavioral outputs.",
+        "source": "Ars Technica",
+        "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
         "sources": [
           {
-            "source": "Axios",
-            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JUk1PcDZLVVNZSkpYOURsM3F5VFY3c1R4d1NfdDBJY0h4NmxHWjMzLUMwWnZZdldMY0w4R09BU09IY3JKSktZTDR0bllfV3o3N0FGcFNCd01ROTZsdXFWeHE2TS1wSWoxVllMOFVodmFhSDdXLWJRMVU0UQ?oc=5"
+            "source": "Ars Technica",
+            "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
           }
         ]
       }

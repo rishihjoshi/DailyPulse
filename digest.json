@@ -1,100 +1,116 @@
 {
-  "generatedAt": "2026-12-26T16:33:18.300Z",
+  "generatedAt": "2026-12-27T17:02:22.983Z",
   "location": "St. Charles, MO",
   "weather": {
-    "high": 55,
-    "low": 33,
-    "highC": 13,
-    "lowC": 1,
+    "high": 48,
+    "low": 31,
+    "highC": 9,
+    "lowC": 0,
     "precip": 1,
-    "wind": 8,
-    "sunrise": "7:18 AM",
-    "sunset": "4:46 PM",
-    "now": 45,
-    "nowLabel": "Overcast",
+    "wind": 10,
+    "sunrise": "7:19 AM",
+    "sunset": "4:47 PM",
+    "now": 44,
+    "nowLabel": "Clear",
     "alerts": [],
     "label": "Overcast",
     "emoji": "☁️"
   },
   "watch": [
-    "Trump administration's AI chip export control bill vote before Congress adjourns—China threatening retaliation could roil semiconductor and broader tech markets.",
-    "Year-end liquidity concerns as institutional traders wrap positions; thin holiday-week trading could amplify moves in both equities and commodities.",
-    "Fed speakers and economic data (PCE, unemployment claims) in final week of 2026—inflation resilience could reset 2027 rate-cut expectations."
+    "US equity reopening Monday after holiday weekend with Fed minutes in focus—watch for rate-hike expectations and Santa rally resilience amid thin year-end volume.",
+    "Sheikh Hasina's planned Bangladesh return Monday amid arrest threats; India's security guarantees and Awami League positioning could signal regional stability or escalation.",
+    "Hezbollah's operational capacity post-Israeli strikes on commander; watch for retaliation signals, Lebanese government response, and broader Iran-Israel brinkmanship in Strait of Hormuz."
   ],
   "tabs": {
     "local": {
       "items": [
         {
-          "title": "Kyiv struck by Russian attacks after Christmas ceasefire ends",
-          "feedTitle": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
-          "summary": "Russia attacked Ukraine's capital shortly after a Christmas truce brokered by the Trump administration concluded early Saturday, according to Ukrainian officials. Fourteen people were injured with seven in serious condition, and one person died in the attack. The strike occurred minutes after the ceasefire period ended.",
+          "title": "US raises pressure on Cuba amid military action signals",
+          "feedTitle": "US raises pressure on Cuba amid signs of possible military action",
+          "summary": "The United States is increasing pressure on Cuba as President Trump's administration signals possible military action against the island nation in coming days. Over a dozen U.S. Air Force tankers flew to Florida on Friday and Saturday. The FAA has issued alerts to flight-constrained areas in Central Florida near Cuba, reflecting heightened military preparations.",
           "source": "The Hill",
-          "link": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
+          "link": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/",
           "sources": [
             {
               "source": "The Hill",
-              "link": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/"
-            }
-          ]
-        },
-        {
-          "title": "Finnish president identifies downed missile as Russian Kh-101",
-          "feedTitle": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile",
-          "summary": "Finnish President Alexander Stubb identified a downed object as a Kh-101 cruise missile, stating it is 'highly likely' to be of Russian origin. The Kh-101 is a weapon used in Russian attacks on Ukraine. The identification adds to evidence of Russian military activity in the region.",
-          "source": "PBS NewsHour",
-          "link": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
-          "sources": [
-            {
-              "source": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile"
-            }
-          ]
-        },
-        {
-          "title": "East Coast storm may become bomb cyclone with severe weather",
-          "feedTitle": "East Coast storm may become bomb cyclone with winds, flooding",
-          "summary": "An intensifying storm system threatens the East Coast with potential development into a bomb cyclone, bringing significant winds and flooding. Flood watches are in effect for areas including New York City and the Tri-State region, with New England expecting additional impacts on Monday. The nor'easter poses threats from both heavy rain and strong winds.",
-          "source": "The Weather Channel",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM2k2SVYxV3JjZ3dKZFFUdFNqQTFaZzZ2eUtZdjFDRTY1cnFaWThIQlZlTmxsNUJLcVJZeUVzWHRrOE5DZ2RiM1VDSm9tNnd4d2lQcml6d1NJekNtZldnMnV6QXFlTnpvQ1VxWTJGbnFMYkM0V1VVMUtyNVNyRXkwYkdvVTVFcHZZZC1Ua19vejlmQWk1b2paMVFyWXZhbkc2NGc?oc=5",
-          "sources": [
-            {
-              "source": "The Weather Channel",
-              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM2k2SVYxV3JjZ3dKZFFUdFNqQTFaZzZ2eUtZdjFDRTY1cnFaWThIQlZlTmxsNUJLcVJZeUVzWHRrOE5DZ2RiM1VDSm9tNnd4d2lQcml6d1NJekNtZldnMnV6QXFlTnpvQ1VxWTJGbnFMYkM0V1VVMUtyNVNyRXkwYkdvVTVFcHZZZC1Ua19vejlmQWk1b2paMVFyWXZhbkc2NGc?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "US warship positioned near Cuba after Trump's latest threat",
-          "feedTitle": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-          "summary": "A US warship has been spotted near Cuba following President Trump's recent military threats toward the island nation. The deployment occurs amid growing concerns about potential military action and reports that Cuba is taking defensive preparations. Officials and commentators are monitoring the situation closely for signs of escalation.",
-          "source": "Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUNiUkE4NVRVZXpHaXlHM204bGZ3SlFydlZ4Uld3eTF4elIwVUNMQnh4aW9QUVVZWXpZLWpTcmNjNXZnN0JFOXFNNzVSbTNZREI5V2ZSbFlCS2t0WEZUaVl4aVZpdTF0bTJaOVB2dTBhekVJajk3Yno0NW94Nnh4S2RhR1ZaeXBvSlE4Y1FxMndWakVNSEVIUExsZTk0dGN3THM0eURfMmhkaHdMaTBkbVM5dy3SAboBQVVfeXFMTl9TaHNHU0tBZjNOSXdRSEt6RFZrMDBISlF0dTBOXzJqb1lkazdFM1lGaFY2SjRFOVBIVEF5TVZnUWFZUG5nQ1ZVdTNwdEtwOTdMSmlEWTNkaDExUTNSTDN6ZkxnYzdfcHRfckJ1R0N5U05pRkVUNC15SzkyUXVJRTNFZzJ5QmloSWJPelhJT0EzdVJWdEgya3R6dXhfT0gtQUJCM0dQb1lkS203SHE3TE5Uejc1Q21sdzR3?oc=5",
-          "sources": [
+              "link": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/"
+            },
             {
               "source": "Al Jazeera",
-              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUNiUkE4NVRVZXpHaXlHM204bGZ3SlFydlZ4Uld3eTF4elIwVUNMQnh4aW9QUVVZWXpZLWpTcmNjNXZnN0JFOXFNNzVSbTNZREI5V2ZSbFlCS2t0WEZUaVl4aVZpdTF0bTJaOVB2dTBhekVJajk3Yno0NW94Nnh4S2RhR1ZaeXBvSlE4Y1FxMndWakVNSEVIUExsZTk0dGN3THM0eURfMmhkaHdMaTBkbVM5dy3SAboBQVVfeXFMTl9TaHNHU0tBZjNOSXdRSEt6RFZrMDBISlF0dTBOXzJqb1lkazdFM1lGaFY2SjRFOVBIVEF5TVZnUWFZUG5nQ1ZVdTNwdEtwOTdMSmlEWTNkaDExUTNSTDN6ZkxnYzdfcHRfckJ1R0N5U05pRkVUNC15SzkyUXVJRTNFZzJ5QmloSWJPelhJT0EzdVJWdEgya3R6dXhfT0gtQUJCM0dQb1lkS203SHE3TE5Uejc1Q21sdzR3?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJhMG1zLXhrNGh5bzBQV0pJaXhPakVyenZuam9JY3dNRmdkQU9SanZBaTFjaTZSSmppTzd5SzhwcTFuMGx6RlpPUENlUVRaaGpleUE5S2dadnJYQzNILWowNkJMQ05oZUhQV0Z1NU9YakVuM1dZR182eXZWX1BYc2FxYTE1VFNzUWc4Q3BDd2FaRm5nOFJKb0JUR27SAaIBQVVfeXFMUG9PWl9RakRMMmhXNTUxNkNKaFl4R0tOcXBNczlSNUR1cW1iQlhmbC1PdkJueVFuM1Z3S2l4N25BMHhBZDByMlNJN0dUZVQxY19NTUxSMGhZRlRCcE1oWk9jNGlQQ1VxRUQ2VW85X3hPc204NjQzVkRZaHN4azVaOTlYdDVLY2RpSnVSZTJ5czRydHE2cVBQLWotS3NBX1pKTnp3?oc=5"
+            },
+            {
+              "source": "WPLG Local 10",
+              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmYwN1gwMldwTWlWQUFsa2lUajR5cnc5SUljbzQwQ2NZZFRJOUlSWThJSTN1dGpWVmlTcEt1MWtWMTFGVHpaR1ZIdnZEbDliYjZuNjZ5RmVPSGY1c3hLRlp4TjRsbXZzWFpLbzNkUjVLT1c3c1AxTzFZRDJaTklLb3BTRGJZcDhjb2RNWmFVSFdvYTNEVnRDR0J2bEtrN2VyOXNVSDN4alBvMGJY?oc=5"
             }
           ]
         },
         {
-          "title": "Farmers seek Congressional limits on Trump's tariff and trade authority",
-          "feedTitle": "Squeezed by tariffs and rising costs, farmers want Congress to rein in Trump",
-          "summary": "President Trump's tariffs and tensions with Iran have driven inflation and increased prices for fertilizer and diesel, impacting agricultural operations. Many farmers are requesting that Congress rein in some of Trump's authority over farm policy to address rising costs. The issue reflects concerns among agricultural producers about the economic consequences of current trade policies.",
+          "title": "Nor'easter threatens to disrupt holiday travel nationwide",
+          "feedTitle": "Nor'easter could disrupt travel as millions head home after Christmas",
+          "summary": "A nor'easter is expected to arrive nearly three days after storms brought heavy rain and blizzard-like conditions across parts of the country. The incoming storm could further disrupt travel as millions head home after Christmas. Winter weather is continuing to impact both East and West coasts.",
           "source": "NPR",
-          "link": "https://www.npr.org/2026/12/26/nx-s1-6065502/squeezed-by-tariffs-and-rising-costs-farmers-want-congress-to-rein-in-trump",
+          "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
           "sources": [
             {
               "source": "NPR",
-              "link": "https://www.npr.org/2026/12/26/nx-s1-6065502/squeezed-by-tariffs-and-rising-costs-farmers-want-congress-to-rein-in-trump"
+              "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+            },
+            {
+              "source": "PBS NewsHour",
+              "link": "https://www.pbs.org/newshour/nation/storms-pause-as-skies-reload-for-early-week-impact-on-east-and-west-coasts"
+            }
+          ]
+        },
+        {
+          "title": "Russia attacks Kyiv with missiles after Christmas truce ends",
+          "feedTitle": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+          "summary": "Russia launched missile attacks on Kyiv after the conclusion of a 48-hour Christmas truce, the first of three U.S.-backed truces planned over the holidays, which officially ended Friday evening. Mayor Vitali Klitschko reported the attack on Kyiv an hour later. The strikes killed at least one person and reflect the resumption of hostilities following the temporary pause.",
+          "source": "PBS NewsHour",
+          "link": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
+          "sources": [
+            {
+              "source": "PBS NewsHour",
+              "link": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1"
+            },
+            {
+              "source": "The Hill",
+              "link": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/"
+            }
+          ]
+        },
+        {
+          "title": "China can now attack US from space",
+          "feedTitle": "China can now attack the US from space",
+          "summary": "According to reporting, China has developed the capability to attack the United States from space. Military experts assess that in a potential conflict, the first shots would almost certainly be fired in space rather than on conventional battlefields.",
+          "source": "The Hill",
+          "link": "https://thehill.com/opinion/national-security/6297847-china-test-space-interceptors/",
+          "sources": [
+            {
+              "source": "The Hill",
+              "link": "https://thehill.com/opinion/national-security/6297847-china-test-space-interceptors/"
+            }
+          ]
+        },
+        {
+          "title": "Faith leaders warn AI personhood would harm society",
+          "feedTitle": "Faith leaders warn AI personhood would harm society",
+          "summary": "Religious and political leaders across the spectrum have issued an open letter warning that granting artificial intelligence legal personhood would cause societal harm. The leaders argue that \"human identity and human destiny are at stake\" if AI were to receive such rights. This mobilization reflects broad concerns about the implications of expanding legal protections to non-human entities.",
+          "source": "NPR",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+          "sources": [
+            {
+              "source": "NPR",
+              "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence"
             }
           ]
         }
       ],
       "stlouis": [
         {
-          "title": "Missouri governor declares emergency over 20 billion monthly cyberattacks",
+          "title": "Missouri faces 20 billion cyberattacks monthly, governor warns",
           "feedTitle": "Missouri faces 20 billion attempted cyberattacks a month as AI fuels growing threats, governor says",
-          "summary": "Governor Mike Kehoe declared a state of emergency as Missouri faces an estimated 20 billion cyberattack attempts per month. Experts warn that artificial intelligence could make cyberattacks and scams significantly more sophisticated in 2027. The declaration underscores growing concerns about cybersecurity threats to the state.",
+          "summary": "Gov. Mike Kehoe declared a state of emergency as Missouri faces an estimated 20 billion attempted cyberattacks per month. Experts warn that artificial intelligence could make cyberattacks and scams more sophisticated in 2027, amplifying the growing threat landscape.",
           "source": "KSDK",
           "link": "https://www.ksdk.com/article/tech/ai-in-2027-experts-predict-faster-advances-more-cyber-threats/63-c5ef60e5-8b50-4d82-adb9-3880899db21e",
           "sources": [
@@ -105,9 +121,9 @@
           ]
         },
         {
-          "title": "St. Louis medical experts warn against gathering as respiratory viruses surge",
+          "title": "St. Louis medical experts urge sick people to stay home",
           "feedTitle": "St. Louis medical experts urge sick people to stay home as flu, COVID-19 and RSV surge",
-          "summary": "Local medical experts are urging sick people to stay home as flu, COVID-19, and RSV surge simultaneously in the St. Louis area. Experts caution that holiday gatherings could expose vulnerable individuals to multiple respiratory viruses. The triple threat of concurrent outbreaks has prompted heightened public health warnings.",
+          "summary": "Local medical experts are warning that holiday gatherings could endanger vulnerable loved ones as flu, COVID-19, and RSV surge simultaneously. Doctors are urging sick individuals to remain home rather than attend gatherings during the respiratory virus season.",
           "source": "KSDK",
           "link": "https://www.ksdk.com/article/news/health/st-louis-medical-experts-urge-sick-people-to-stay-home-as-flu-covid-19-and-rsv-surge/63-29e8245d-ad1f-4fbf-acec-be46069c08d4",
           "sources": [
@@ -118,19 +134,15 @@
           ]
         },
         {
-          "title": "Meijer begins hiring for first St. Louis-area store opening",
+          "title": "Meijer begins hiring for first St. Louis-area store",
           "feedTitle": "Meijer begins hiring as 1st St. Louis-area store nears opening",
-          "summary": "Meijer has begun hiring for its first St. Louis-area supercenter, scheduled to open in Glen Carbon in spring 2027. The store represents the retailer's expansion into the region after years of delays. The opening is expected to bring retail employment opportunities to the area.",
+          "summary": "Meijer has begun hiring for its first St. Louis-area supercenter in Glen Carbon, expected to open in spring 2027. The opening comes after years of delays in the retailer's expansion into the region.",
           "source": "KSDK",
           "link": "https://www.ksdk.com/article/news/local/business-journal/meijer-begins-hiring-as-1st-st-louis-area-store-nears-opening/63-f82839da-9b0c-4f3f-8626-92e192bb3dbe",
           "sources": [
             {
               "source": "KSDK",
               "link": "https://www.ksdk.com/article/news/local/business-journal/meijer-begins-hiring-as-1st-st-louis-area-store-nears-opening/63-f82839da-9b0c-4f3f-8626-92e192bb3dbe"
-            },
-            {
-              "source": "The Business Journals",
-              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWJKZmcwSHIxWUJqS0lfdVNHdkFTR0dRT0ZtUVFORUI4U1R2c2ZYSVpZa0pkdEVlRlFJcERCWFIyejJGd2FvLVA1aFZaSFlqMzgzd3BrcnlhZVRReTV3Q1c4bkRTWFd6dHB3Qk5RU0hYRkNLajNhWFJSM1VaMVlOLWh3SDJ2Y2V4cDEtZEVHSkV1dVVwRWFQZ0tnYzU4VUtpUXNLRkQ0dUM1UQ?oc=5"
             }
           ]
         }
@@ -139,67 +151,99 @@
     "world": {
       "items": [
         {
-          "title": "Russian missiles and drones strike Ukraine after ceasefire expires",
-          "feedTitle": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-          "summary": "Russia launched extensive strikes on Ukraine including targeting Kyiv as the Christmas ceasefire expired. The attacks involved both missiles and drones across multiple targets. The resumption of hostilities marks an end to the temporary holiday truce.",
-          "source": "NBC News",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlRrbjFjTHZkX0pCNzdxeU12VXZ6ZlZFdnJVUHItZ0xaZXluRG94UVo1cU0zMFBZQVN2bU1GbktKb0dfNlNLcGVQN3Bkc3RoUnNyQzdSVG9VcXhxa3RUMmI1bDJGX0I5S256VDNTbEJ4MTdtZjA0ZnIxTmxxNC1qZlVlQnRRVHozdmplcG1hWVhId2xMQ1E?oc=5",
-          "sources": [
-            {
-              "source": "NBC News",
-              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlRrbjFjTHZkX0pCNzdxeU12VXZ6ZlZFdnJVUHItZ0xaZXluRG94UVo1cU0zMFBZQVN2bU1GbktKb0dfNlNLcGVQN3Bkc3RoUnNyQzdSVG9VcXhxa3RUMmI1bDJGX0I5S256VDNTbEJ4MTdtZjA0ZnIxTmxxNC1qZlVlQnRRVHozdmplcG1hWVhId2xMQ1E?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Bangladesh's ousted leader Hasina plans to return home Monday",
-          "feedTitle": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise",
-          "summary": "Bangladesh's ousted leader Sheikh Hasina plans to return to her home country on Monday as political tensions escalate. Her return comes amid growing protests and concerns about potential security risks. The move signals a significant development in Bangladesh's ongoing political situation.",
-          "source": "AP News",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5",
-          "sources": [
-            {
-              "source": "AP News",
-              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Christmas crowd crush kills at least 20 in northern Nigeria",
-          "feedTitle": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says",
-          "summary": "At least 20 people died in a crowd crush during a Christmas event in northern Nigeria, according to local officials. Reports indicate that multiple stampedes occurred during Christmas celebrations and food distribution events. The incidents resulted in dozens of casualties across the region.",
-          "source": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
-          "sources": [
-            {
-              "source": "Reuters",
-              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Pakistan bans Al Jazeera from operating within country",
-          "feedTitle": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-          "summary": "Pakistan has shut down Al Jazeera's operations and banned the news network from operating in the country. The ban follows the network's coverage of a Barrick mine attack, though Pakistan's government cited press freedom concerns. Media advocates have criticized the action as undermining freedom of the press.",
+          "title": "Bangladesh's ousted PM Hasina faces arrest if she returns",
+          "feedTitle": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+          "summary": "Bangladesh's chief prosecutor warned Sunday that ousted Prime Minister Sheikh Hasina faces immediate arrest if she returns from exile in India on Monday, as her Awami League party announced plans for her return. Hasina fled Bangladesh during mass uprisings in 2024 and has remained in exile. The prosecutor's warning underscores the political tensions surrounding her potential repatriation.",
           "source": "The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTEF4RzVQLTdTVFR3aWVKQzJEb1FoN0NOVHYyNDlmRkphOWVma1kyd3p0cUZuUzJWN0NJUE5sVFJENlZMRUUyUnczMGkzeWlBREtqSkVrazBGYTdYRE4zREhGTG9aT1lYbmpocmpMeEZHbGd6ejRmX0p4ejlSOEMta2JSMHRIc25DRG9GMHliS1l3eGlQNHhYNTZTSi1TblNkM3RhS3kyb0tPQ2FRQURWMkZVRnVoM0lobi1qLVV4RVJMU2pIZGJzejBjVTBINGV0WldzQXF3dw?oc=5",
+          "link": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
           "sources": [
             {
               "source": "The Guardian",
-              "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTEF4RzVQLTdTVFR3aWVKQzJEb1FoN0NOVHYyNDlmRkphOWVma1kyd3p0cUZuUzJWN0NJUE5sVFJENlZMRUUyUnczMGkzeWlBREtqSkVrazBGYTdYRE4zREhGTG9aT1lYbmpocmpMeEZHbGd6ejRmX0p4ejlSOEMta2JSMHRIc25DRG9GMHliS1l3eGlQNHhYNTZTSi1TblNkM3RhS3kyb0tPQ2FRQURWMkZVRnVoM0lobi1qLVV4RVJMU2pIZGJzejBjVTBINGV0WldzQXF3dw?oc=5"
+              "link": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
+            },
+            {
+              "source": "Reuters",
+              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5"
+            },
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Ebola death toll in DR Congo surpasses 7,000 total",
-          "feedTitle": "Ebola death toll surpasses 7,000 in DR Congo",
-          "summary": "The Ebola death toll in the Democratic Republic of Congo has exceeded 7,000, with a fatality ratio topping 50 percent. The World Health Organization warns that ongoing fighting in the east is hampering efforts to contain and control the outbreak. The escalating toll reflects both disease progression and security challenges affecting response operations.",
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+          "title": "At least 21 killed in Cameroon stadium crush before concert",
+          "feedTitle": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
+          "summary": "At least 21 people were killed and 31 others injured in a crush at a stadium in Cameroon as thousands queued for a concert by French-Congolese rapper Tiakola. Witnesses told Reuters the crush occurred after fans attempted to pass through small entrances at the venue. The incident highlights safety concerns at large public gatherings.",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
           "sources": [
             {
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+            },
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "CNN",
+              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JZEtrSmc2U0s0T21zOEJtRklhQ3NsdXFtemVQYzluUW5GY0szT0Zjd0t6dWJ1NmoxcDNfSjdpbkFHZkQ2RHF0XzFxc0tzUW9OWkZ6MlpUZl9CaGEwVXgxbUxsX0VzM3hDSVcybkh6OHd0dmE1Tno0RlhWWEVmdw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Crowds gather for Hezbollah commander's funeral procession",
+          "feedTitle": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+          "summary": "Large crowds gathered for the funeral procession of a Hezbollah commander who was assassinated in an Israeli military air strike south of Beirut. Witnesses described the funeral as a show of defiance amid regional tensions. The funeral reflects Hezbollah's response to the Israeli operation.",
+          "source": "BBC",
+          "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+            }
+          ]
+        },
+        {
+          "title": "Suspected Russian drone crashes in Poland, Poland and Finland report violations",
+          "feedTitle": "New details emerge after suspected Russian drone crashes in Poland",
+          "summary": "A drone that crashed in southeastern Poland was likely Russian, according to Polish officials. Poland and Finland have reported new Russian military airspace violations, following Finland's recent shooting down of a suspected Russian missile. The incidents underscore ongoing tensions over Russian military activity in the region.",
+          "source": "BBC",
+          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Euronews.com",
+              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVld4WEdtX0Jjb0tGX1IxT3JOeWt6SWM2UnR4TDhxcmpkN2FvOUVGZFRXLU5QWGx1aTB2T25tMTdHMFhCX2FXaXhEZG12V0ZpQnhsc1dRV2dCX0JydFdkSGNtYXppUGpCUjM5cTJoeUFtRFo0aWNfMG1VMDZpSDd2S2pPVy1pRlZla203NUlHTmNMazMzNUdOcm5DdjJMUFVZbUVWdk8wbzhmQTBMUUV3aGw2cTVudw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Brazil retirement home fire kills at least 14 on Christmas",
+          "feedTitle": "Brazil retirement home fire kills at least 14 on Christmas Day",
+          "summary": "A fire at a retirement home in Brazil killed at least 14 elderly residents on Christmas Day. The blaze engulfed the facility, resulting in significant casualties among the vulnerable population housed there.",
+          "source": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
+          "sources": [
+            {
+              "source": "Reuters",
+              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5"
+            },
+            {
               "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss"
+            },
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
@@ -208,108 +252,136 @@
     "india": {
       "items": [
         {
-          "title": "Search begins for miners trapped in Meghalaya coal mine explosion",
-          "feedTitle": "Search begins for trapped miners in Meghalaya coal mine",
-          "summary": "Rescue operations have begun to locate miners trapped following an explosion at a coal mine in Meghalaya. Autopsies have been conducted on at least eight victims who died in the incident. A court-appointed panel investigating illegal coal trade is seeking a report on the explosion from the Directorate of Mineral Resources.",
+          "title": "Srinagar receives 30 cm snow in single day, 10-year high",
+          "feedTitle": "Srinagar receives nearly 30 cm of snow in a single day, highest in over 10 years",
+          "summary": "Srinagar received nearly 30 centimeters of snow in a single day, the highest amount recorded in over 10 years. The heavy snowfall and record December rains have left Kashmir cut off for a third day, with at least six deaths reported. The Jammu-Srinagar highway remained closed due to the severe weather conditions.",
           "source": "The Hindu",
-          "link": "https://www.thehindu.com/news/national/meghalaya/sdrf-team-deployed-at-meghalaya-mine-blast-site-search-underway-for-those-feared-trapped/article71858445.ece",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMW5mS3o1Z1I4TXVhSEN6XzdERHEzYk0wOWQxeGFURVBNdXM1Qk12eXZiaDlmbDJWNnFoZlhueFVoTnJRM0xVbWdDcFV1TEY1Z29KQ1U1VGotVi11b19RVjFPZVlQTUd6SlVESTc3ZUtHbzlGSjF4dlRzQmZEdkhqTElzTlQxUzMwNmtMRWI3Q2FMZmVTVVNjcDV5TjhITVNoclZ3enNwOEJPV21ETldfMFFIQ1JhTFFFMHkwUkRBRFRsSThZN0h5T1VCZTFtRnktdkx0OWg2VdIB3gFBVV95cUxQMzlYbDhKQWZZUzRPM2JUd0xNQkZpZ2h0VVJmTzRoMzZ4WWFEeDhhUDhZU0t4T3BBUllueF85SzRKZ3VzdE1BUTFwSkY1UU0xazBHaVJoWUlrckxhVnhSRndaY0RMbl94WlR2ZjN1bG4tTmFlUDB5RGJwSFY0LVpldVN2Q3o3aThuZk5ZTS1xQVFzbEUycXUtSjlESUR6a2k0ZHY3VEdpR0JOeTVEXzQ1eGhHbDBEVVpkUWl2bHBSV2hSdFpzMTZQYV8yT0xtVVBaS3E3N2sxVTZRVU92M2c?oc=5",
           "sources": [
             {
               "source": "The Hindu",
-              "link": "https://www.thehindu.com/news/national/meghalaya/sdrf-team-deployed-at-meghalaya-mine-blast-site-search-underway-for-those-feared-trapped/article71858445.ece"
+              "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMW5mS3o1Z1I4TXVhSEN6XzdERHEzYk0wOWQxeGFURVBNdXM1Qk12eXZiaDlmbDJWNnFoZlhueFVoTnJRM0xVbWdDcFV1TEY1Z29KQ1U1VGotVi11b19RVjFPZVlQTUd6SlVESTc3ZUtHbzlGSjF4dlRzQmZEdkhqTElzTlQxUzMwNmtMRWI3Q2FMZmVTVVNjcDV5TjhITVNoclZ3enNwOEJPV21ETldfMFFIQ1JhTFFFMHkwUkRBRFRsSThZN0h5T1VCZTFtRnktdkx0OWg2VdIB3gFBVV95cUxQMzlYbDhKQWZZUzRPM2JUd0xNQkZpZ2h0VVJmTzRoMzZ4WWFEeDhhUDhZU0t4T3BBUllueF85SzRKZ3VzdE1BUTFwSkY1UU0xazBHaVJoWUlrckxhVnhSRndaY0RMbl94WlR2ZjN1bG4tTmFlUDB5RGJwSFY0LVpldVN2Q3o3aThuZk5ZTS1xQVFzbEUycXUtSjlESUR6a2k0ZHY3VEdpR0JOeTVEXzQ1eGhHbDBEVVpkUWl2bHBSV2hSdFpzMTZQYV8yT0xtVVBaS3E3N2sxVTZRVU92M2c?oc=5"
+            },
+            {
+              "source": "ANI News",
+              "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPdDltakRfSElBQkpDTUQwdUF6Q1NEWmNjeVlKeGtNNDZEb0c5WXl5UXVwYU56cU1fYWlBYVBTVXNKdXZPSm5QWG1EQ05ObndvZDQ4M1o4TzV5YlBBaThUOWp5N3Z2a19lWTZXZE9fZy1FdUNfb25SajJQcUhra2hGWTBwazBGb2dRUkdUV1JCWVQ2clNSVDI1LURCMjFBaEUwc0hVdmVPQm05V09pZHJ6Z2dRZDloTDIzelBRWXlKUEI5VFNKajNfX1I4cjNlMG1yazJ6eWlyYV9FUEhYV040bjJUck9KYl80ZzduTzEzVVk4Szl1NlJQX0s2LXNKc2xMS1VpYmlIb29FUUU?oc=5"
             }
           ]
         },
         {
-          "title": "Heavy snowfall kills seven in Indian Kashmir region",
-          "feedTitle": "Seven killed in heavy snowfall in Indian Kashmir",
-          "summary": "Seven people died in Indian Kashmir as heavy snowfall struck the region, with additional casualties in Ladakh from avalanches and rockfalls. Multiple snow slides occurred, with several people feared trapped in affected areas. The severe weather has created dangerous conditions across the Himalayan region.",
-          "source": "CNN",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03U2lOM1ZVVmFYcjNEZDcxX0E1QkJKMjhHMnI5Z1NBaVN0WXdLaTB6S1lLckc4VldiRGRhbG1GTDB5dTVrYU1TSHpOM182QmxSckRfLXlxRi1jQWRCZWJKRGs3VERSZnQ5a04zc0VyREdtcEpm?oc=5",
+          "title": "Congress accuses govt of forcing tribals to give up rights",
+          "feedTitle": "Congress says govt forcing tribals to give up rights in Nicobar and Chhattisgarh",
+          "summary": "Congress Party MP Jairam Ramesh accused the government of \"bulldozing\" a Nicobar project and forcing tribal populations to relinquish their rights in Nicobar and Chhattisgarh. Ramesh called for the high-powered committee report on the matter to be made public, raising concerns about indigenous rights and government policy.",
+          "source": "The Hindu",
+          "link": "https://www.thehindu.com/news/national/congress-says-govt-forcing-tribals-to-give-up-rights-in-nicobar-and-chhattisgarh/article71862495.ece",
           "sources": [
             {
-              "source": "CNN",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03U2lOM1ZVVmFYcjNEZDcxX0E1QkJKMjhHMnI5Z1NBaVN0WXdLaTB6S1lLckc4VldiRGRhbG1GTDB5dTVrYU1TSHpOM182QmxSckRfLXlxRi1jQWRCZWJKRGs3VERSZnQ5a04zc0VyREdtcEpm?oc=5"
+              "source": "The Hindu",
+              "link": "https://www.thehindu.com/news/national/congress-says-govt-forcing-tribals-to-give-up-rights-in-nicobar-and-chhattisgarh/article71862495.ece"
             }
           ]
         },
         {
-          "title": "Protests erupt in Bengal after truck driver killed in police encounter",
-          "feedTitle": "Heated protests erupt in Bengal’s Murshidabad after truck driver is killed in a police ‘encounter’",
-          "summary": "Heated protests have erupted in West Bengal's Murshidabad district following the death of a truck driver in a police 'encounter,' with family members questioning the circumstances of the shooting. Truck and bus drivers have blocked highways across the state in solidarity, demanding improved safety measures. This marks the seventh reported 'encounter killing' since the BJP came to power in the state.",
-          "source": "The Hindu",
-          "link": "https://www.thehindu.com/news/national/west-bengal/truck-bus-drivers-protest-in-bengal-over-encounter-death-of-accused-lorry-driver/article71858526.ece",
+          "title": "Water hampers Bengal mine rescue, 20 still feared trapped",
+          "feedTitle": "Water Inside Bengal Mine Making Rescue Tough, 20 Still Feared Trapped",
+          "summary": "Rescue operations at a Bengal coal mine continue into their 14th day as water inside the facility complicates efforts to reach trapped individuals. Twenty people remain feared trapped following a mine blast. Water accumulation is significantly hindering the rescue operation and recovery efforts.",
+          "source": "NDTV",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU3ltb2tXUmh3VlFOS20tRGJBVjRabHphbno3dW5mcjZVdWNDM1hveHhtTlpqaGdxT1kyUHNXUzFKeWdyeDd5TTQ4MUtjVjh0V19ZMDl6blpFMi02MURsZGcwSUhIYWROUG9sUHJIZWJCNnl1YldDdnhSNFprbnhDSVAtUnJLRTh4ay1LNEloQk41TFpoeUtvajg0M2hla3B5enhzdWJRaG92azdacXdock5HNHJ3UWhNNHcw0gHDAUFVX3lxTE5DZUd3Uk56R2FkOEkwZEFnTTBKWDlxQ1VQODUxdHVpNWZCMW14R2IxY2R0RWRiVERCVVI3djZqbjlXLWZZVVNZdFBPYVBMODM5ZGktVGtTZDg3N3JNd1NENUM5SC1BTHNfVG1Ecm8yVGpwXzFHT3Z4UVdWZkQ0Um9nZTRqNFB1ZWd1V3JESlQxSzhjRy1Yd0k4ZFJQbnJmTHBnMGtSbXRLN0hKczBJZndsYnRDc3o3OVN1bEFfNlYxT1MzWQ?oc=5",
           "sources": [
             {
-              "source": "The Hindu",
-              "link": "https://www.thehindu.com/news/national/west-bengal/truck-bus-drivers-protest-in-bengal-over-encounter-death-of-accused-lorry-driver/article71858526.ece"
+              "source": "NDTV",
+              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU3ltb2tXUmh3VlFOS20tRGJBVjRabHphbno3dW5mcjZVdWNDM1hveHhtTlpqaGdxT1kyUHNXUzFKeWdyeDd5TTQ4MUtjVjh0V19ZMDl6blpFMi02MURsZGcwSUhIYWROUG9sUHJIZWJCNnl1YldDdnhSNFprbnhDSVAtUnJLRTh4ay1LNEloQk41TFpoeUtvajg0M2hla3B5enhzdWJRaG92azdacXdock5HNHJ3UWhNNHcw0gHDAUFVX3lxTE5DZUd3Uk56R2FkOEkwZEFnTTBKWDlxQ1VQODUxdHVpNWZCMW14R2IxY2R0RWRiVERCVVI3djZqbjlXLWZZVVNZdFBPYVBMODM5ZGktVGtTZDg3N3JNd1NENUM5SC1BTHNfVG1Ecm8yVGpwXzFHT3Z4UVdWZkQ0Um9nZTRqNFB1ZWd1V3JESlQxSzhjRy1Yd0k4ZFJQbnJmTHBnMGtSbXRLN0hKczBJZndsYnRDc3o3OVN1bEFfNlYxT1MzWQ?oc=5"
             }
           ]
         },
         {
-          "title": "Nicobar islanders pressured to leave ancestral village",
-          "feedTitle": "Being pressured to give up ancestral village along southern coast, say Nicobar islanders",
-          "summary": "Residents of Chingenh village on the southern coast of the Nicobar Islands say they are being pressured to relocate from their ancestral lands. The Indian government is planning a transhipment port component of the Great Nicobar Island project in the area where the village is located. The displacement raises concerns about indigenous land rights and community autonomy in the region.",
+          "title": "Ten killed as SUV crashes on Bengaluru–Mysuru highway",
+          "feedTitle": "Ten killed as SUV with three families returning from Tirupati crashes on Bengaluru–Mysuru highway",
+          "summary": "An SUV carrying three families returning from Tirupati pilgrimage crashed on the Bengaluru–Mysuru highway, killing ten people. Prime Minister Modi expressed grief over the incident and announced Rs 2 lakh ex gratia compensation for the families of the deceased.",
           "source": "The Hindu",
-          "link": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/being-asked-to-give-up-ancestral-village-in-exchange-for-returning-to-others-nicobar-islanders/article71859665.ece",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdENDVGFiaWh6SkZIbzhYbDFHYnJpQ3JjUzhjWUltQzNXMkZfLUx5eVpoTjM4RzhEOXB2WWlOenljNnpSbHd3bnY3UGVqaFlqUFY3MmpxS3VDaXA4U21udFZFeXlQbjd3MmR4bkk5RkM3NmZjaEFfRVhicjJIdFY4c2NhczFTZGp2STZrZERibkROVTNPelhnNTg0MUhQRGR2OEo1dzYyV25TWmRWeUJJd3FEd0FLeHJVUjY5RE1YMDVXTjZtd3JnbDFzUC1KaTNEVmEyUzNnYzhFbUNZNFo5ZGtKUENaRzlILTg1UGFwNzBmb2FxbzQ00gH-AUFVX3lxTE5uZzBmNHhpTWlubWhMRDFkYk55Mm5Ja3YyWkJBNS12STMyWWpGaldlUk92N2lMZ3hvWUZUWXZBZlA3RWFFa1ZIMXY4LVN0T3JDVlJjLTZuYTlWS0NsMzdSaGZpMW52X2l4U2NxaGtIdjFnQUp5TlJOeVNGUGxXbl9UUlpGNUdyZXN4ZVo0VGJ6b3BYc2lTMnU0TXhBQ1NfMVZudmJsZHpVczBxTWhnUkNFbHQtTFZHekhmQS12T1dETlJpQ0d5T1NXRDhsZGtyWVQySTEzSXUtY0dzVVNBRFRleFVzVllySkZYVGFKWFVXeTA4QVRmZ20tTURfY0V3?oc=5",
           "sources": [
             {
               "source": "The Hindu",
-              "link": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/being-asked-to-give-up-ancestral-village-in-exchange-for-returning-to-others-nicobar-islanders/article71859665.ece"
+              "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdENDVGFiaWh6SkZIbzhYbDFHYnJpQ3JjUzhjWUltQzNXMkZfLUx5eVpoTjM4RzhEOXB2WWlOenljNnpSbHd3bnY3UGVqaFlqUFY3MmpxS3VDaXA4U21udFZFeXlQbjd3MmR4bkk5RkM3NmZjaEFfRVhicjJIdFY4c2NhczFTZGp2STZrZERibkROVTNPelhnNTg0MUhQRGR2OEo1dzYyV25TWmRWeUJJd3FEd0FLeHJVUjY5RE1YMDVXTjZtd3JnbDFzUC1KaTNEVmEyUzNnYzhFbUNZNFo5ZGtKUENaRzlILTg1UGFwNzBmb2FxbzQ00gH-AUFVX3lxTE5uZzBmNHhpTWlubWhMRDFkYk55Mm5Ja3YyWkJBNS12STMyWWpGaldlUk92N2lMZ3hvWUZUWXZBZlA3RWFFa1ZIMXY4LVN0T3JDVlJjLTZuYTlWS0NsMzdSaGZpMW52X2l4U2NxaGtIdjFnQUp5TlJOeVNGUGxXbl9UUlpGNUdyZXN4ZVo0VGJ6b3BYc2lTMnU0TXhBQ1NfMVZudmJsZHpVczBxTWhnUkNFbHQtTFZHekhmQS12T1dETlJpQ0d5T1NXRDhsZGtyWVQySTEzSXUtY0dzVVNBRFRleFVzVllySkZYVGFKWFVXeTA4QVRmZ20tTURfY0V3?oc=5"
             }
           ]
         },
         {
-          "title": "Key Mahadev betting app accused extradited to CBI custody",
-          "feedTitle": "Key accused in Mahadev betting app case remanded in CBI custody",
-          "summary": "A key suspect in the Mahadev betting app case was handed over to India's Central Bureau of Investigation (CBI) by UAE authorities on Friday, based on an Interpol Red Notice. The extradition represents a significant development in the high-profile investigation into the illegal betting application. The case has drawn national attention due to its scale and alleged involvement of organized gambling networks.",
-          "source": "The Hindu",
-          "link": "https://www.thehindu.com/news/national/chhattisgarh/key-accused-in-mahadev-betting-app-case-remanded-in-cbi-custody/article71859568.ece",
+          "title": "Bengal artist detained after performing with Indian, Pakistani flags",
+          "feedTitle": "Bengal artist's 'peace' performace with Indian, Pak flags triggers row; detained",
+          "summary": "An artist in Bengal was detained after performing with Indian and Pakistani flags at a school event. The performance, described as a 'peace' initiative, triggered controversy and led to the artist's arrest.",
+          "source": "India Today",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOEhnTXYtcHJwQ2JKaFZpMjVHQ3ZrVnVxMlpiV1JiN1J3RnZGOFkwYTBtZ1dDbEdiYnFnQ005NGo1Ylk1UnpiY1FEWm12UHVqLUo3NHQ3Tl9lUjl6NVVSRVNQRWtPNm9teUplYkRqNEtzSnUwUmxDa0kzVUtrQXdPb2E1VW1mLWt5LUZiMnlEU2lxeXdVcUlYdHhha2hiM3hSdFhrc2JqcW9wY0pZcFJ6NXAzcGlGMUE5V1pHWtIBwgFBVV95cUxNYXJWWDdPdDJWYm9jNGhYclpqX1VBdmZzMTJuYVNoOEZkVU1LWkFuRWhqZVVncTU4dkRYbERRejd0SFdQWXltM3JXWkY2MXh6cDVWQzdKaW5DMFJpeVRSdnFKSjY5YkhFTjJrZVM0X0JHTFgtUmI5bjdvTEpBTUs5SnVKSHBRWHlqdHNpYWRXT2FuUFhXRjQ3TVpTSEhFcmdQOVpTVmZnRkpKanZMeEQya01GT0lpR3c0dXNjSkN2ZFZsQQ?oc=5",
           "sources": [
             {
-              "source": "The Hindu",
-              "link": "https://www.thehindu.com/news/national/chhattisgarh/key-accused-in-mahadev-betting-app-case-remanded-in-cbi-custody/article71859568.ece"
+              "source": "India Today",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOEhnTXYtcHJwQ2JKaFZpMjVHQ3ZrVnVxMlpiV1JiN1J3RnZGOFkwYTBtZ1dDbEdiYnFnQ005NGo1Ylk1UnpiY1FEWm12UHVqLUo3NHQ3Tl9lUjl6NVVSRVNQRWtPNm9teUplYkRqNEtzSnUwUmxDa0kzVUtrQXdPb2E1VW1mLWt5LUZiMnlEU2lxeXdVcUlYdHhha2hiM3hSdFhrc2JqcW9wY0pZcFJ6NXAzcGlGMUE5V1pHWtIBwgFBVV95cUxNYXJWWDdPdDJWYm9jNGhYclpqX1VBdmZzMTJuYVNoOEZkVU1LWkFuRWhqZVVncTU4dkRYbERRejd0SFdQWXltM3JXWkY2MXh6cDVWQzdKaW5DMFJpeVRSdnFKSjY5YkhFTjJrZVM0X0JHTFgtUmI5bjdvTEpBTUs5SnVKSHBRWHlqdHNpYWRXT2FuUFhXRjQ3TVpTSEhFcmdQOVpTVmZnRkpKanZMeEQya01GT0lpR3c0dXNjSkN2ZFZsQQ?oc=5"
+            },
+            {
+              "source": "Rediff.com",
+              "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPem5XM0hldTBqdmpEMk5LV0JCd2o5b2M1SG9yZE9lcl90ckZjX0g3LURfOGJQRUVFQWtaVU4ydUFLVWx1b0hWSlMxaFVzRnRXSm9vVjJyRERJVzd3aTluTVk3cjk3dmt4Z3R3MXRkWFpvbUItSV9RYlV3c0lNRHE2ZDlyVzB5Qi13V3d1NWowME1LeWpOZlhfSnRhcVRzNVdrZjVmQWN6Xy1ieWI2eldMMEpKWE9tWEhZVDdFSU5tWk1rTWprRmIteks3VlpxWlNFV1ZaOG9B?oc=5"
             }
           ]
         }
       ],
       "immigration": [
         {
-          "title": "H-1B visa appointment backlog extends into 2027",
-          "feedTitle": "Why can't H-1B workers get visa stamping appointments in India? Slots now run into 2027",
-          "summary": "H-1B visa applicants seeking stamping appointments in India now face delays extending into 2027, with available slots running far behind demand. The severe backlog reflects insufficient consular capacity relative to the number of workers requiring visa processing. This administrative bottleneck affects skilled workers attempting to enter or return to the United States.",
-          "source": "Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQREhmSndjeHBzSkVVSkl0bG1sRURjelhzdm5CaDc1X1NzbzhDd0xiUHdhVEZMWW81bEt4cXczMlY3UXVxanE2bENkQlpiMmYzd0F6Vk1aNmFtZEVZUW91UkFqQ3dkU1pkcVMtOW12dDFXTXNLNVM0VnAzMU5hdkcySVpkWHE0dGtEdEJVS21pOThpTzlZbUY0c0xlb1pMMTZyU0hDWTRGdWZseEhaUHJJcGJ0cms3dw?oc=5",
-          "sources": [
-            {
-              "source": "Nacionale",
-              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQREhmSndjeHBzSkVVSkl0bG1sRURjelhzdm5CaDc1X1NzbzhDd0xiUHdhVEZMWW81bEt4cXczMlY3UXVxanE2bENkQlpiMmYzd0F6Vk1aNmFtZEVZUW91UkFqQ3dkU1pkcVMtOW12dDFXTXNLNVM0VnAzMU5hdkcySVpkWHE0dGtEdEJVS21pOThpTzlZbUY0c0xlb1pMMTZyU0hDWTRGdWZseEhaUHJJcGJ0cms3dw?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "US Green Card rules updated for January 2027",
-          "feedTitle": "US Green Card Update in January 2027: EB-5 $1.25M Hike, Social Media Vetting and New USCIS Filing Forms",
-          "summary": "New US Green Card updates effective in January 2027 include an EB-5 investment threshold hike to $1.25 million, social media vetting requirements, and revised USCIS filing forms. The changes represent policy adjustments to immigrant investment and adjudication procedures. These updates affect employment-based and investment-based immigration pathways.",
-          "source": "International Business Times UK",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTFQ1NmhmdFZxZERvZkdKQXY3aEZJcGZTZ0FZZXVqRTFGR1VIYjNaa3BPTXNFaC1uNWxlYXQyQWJ1NmF0b2szazM0OWVZajBJLVZpNGxhQTVwR2ZPTDlKUlRzU3JPSUI0NU1RNVNZLXVtYWd0cFd5d0xzVkRIOU04T0t2eW9VSlNrRVRDSndIMjQtbmFNeUktdGxPeU05MUNTUkRPejMwN0FTNHpNaUlIRklFR1BBMnJ1ZW1MUjNERmN0di1k?oc=5",
-          "sources": [
-            {
-              "source": "International Business Times UK",
-              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTFQ1NmhmdFZxZERvZkdKQXY3aEZJcGZTZ0FZZXVqRTFGR1VIYjNaa3BPTXNFaC1uNWxlYXQyQWJ1NmF0b2szazM0OWVZajBJLVZpNGxhQTVwR2ZPTDlKUlRzU3JPSUI0NU1RNVNZLXVtYWd0cFd5d0xzVkRIOU04T0t2eW9VSlNrRVRDSndIMjQtbmFNeUktdGxPeU05MUNTUkRPejMwN0FTNHpNaUlIRklFR1BBMnJ1ZW1MUjNERmN0di1k?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "H-1B, DACA, TPS holders face proposed tax benefit loss",
-          "feedTitle": "H-1B, DACA and TPS holders could lose tax benefits under new IRS rules; two lawsuits filed | Hindustan Times",
-          "summary": "New IRS rules, proposed but not yet finalized, could eliminate tax benefits for H-1B, DACA, and TPS visa holders. Two lawsuits have been filed challenging the proposed rule changes. The potential loss of tax benefits has prompted legal action from immigration advocacy groups and affected workers.",
+          "title": "Indian-origin CEO pleads guilty to H-1B visa fraud",
+          "feedTitle": "Indian-origin CEO pleads guilty to $5.6 million H-1B visa fraud, money laundering and Covid loan fraud | Hindustan Times",
+          "summary": "An Indian-origin CEO pleaded guilty to $5.6 million in H-1B visa fraud, money laundering, and COVID loan fraud. The defendant faces up to 30 years in prison for the charges.",
           "source": "Hindustan Times",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNei1ZRHRoSERqazlhaDdHaHh6TmZQZUM3eGxHQUJTanVsNHZwYjhsOXBRcWo3SGFiVXVGMmF4WG9kSjJreVdzLS1MdHJ2OUN5UGpHNFoxMUh1Tmhqb293RFBZTjhIeXJadEVHTERqOTBtMmNyUFZ0VkFId1otLUstRFA1NHVzZEV3TFVqZU8wVDZUOHBNd3FkR3Jibmk4YlNIQ3hiRTVCRS1EY3BRVFJMdE5KQ2t6dFdXUWo0aTlINUpaaGNxNGVNMjNpc25NYVJlLWg1ZVFpSmwtaThETWpqVlFyRkg1a0gwRVpFWmxwQdIB9AFBVV95cUxPUmlSaFFlTHBVa3NWbnVfa25DVGxBbmk0aHBkVmZYYURlcmd6SDRQWlBSMUdpWTgzeU84b0M4cUdzUW03ZjVCTG43Y1BvNDFLMURXc3BieWVabDBZUmxYOUdrQW1mb3JXUm5CNEZvbmVYOEdhdUFRWFVKUGtYbkh5emJDUVhjd2ZjSXBQdXVCRUNoOEh1Uko5U1NZYkVyV0NjQXF3Q1lFQnBBTkJCS19GMWdRYzFrMmhLTG5BMk9lWFM5eDBQcjcyZ2dKNFR5UEVsZTRkQUVodWMwbThkNlpoTm5BZnZzdkxWVW13UmR3WDRHSUZt?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ1dFME9vNUFWaFcwSHk3UVFhN3REVFhIOXhFX2xfNHd5TEI4YnpYbUhpUmd5OXNMaTQ5RVNNSVZ0bDJVa3BteVpnVldLcktJclN6cjUtUkJqakp4Zk91UDd4bDZXdDYtbzFzbUZKMjY5Y09WcG1hZTVncW1yS2hwdGZQT05KdzVVNUk1VDA5NnVfMTBXeHl6QUl1Y3VqeUkwbDR1WDV6RVp2VnpBYnVfb1g0TWZDWUZneTB0ejRzcklhRzBjUnVHNTZfZkpxM1lkNENRTVF3Z2o1TXFyMG42Zi1EbTZUNnJnRnZzc2U5RDItNm90ZFHSAfsBQVVfeXFMTXhZWmo3MUZkSG1IT0ltNnJ6Wlg0cHd3Zk5vLU1BT3haZlFZTnEwLVlxaWxQZXVDLWEwUGkxWktUdGRjU3hpNUhkY0lDLXQzWVl2c1FESldHbzhWV1AyRk5ULUJQb1B3Q3BZNE9lN0dEWDJFMWo0RnRqUklDWnNYZmdtOGExbFFDX1BnZ3gxV2NYbWpweDVzMUJFbUVZNWF4YllEaG4zOFhjQUtISHRmWVF4YzV1NWZIQUNncDdHdnQ3S0NpU0N0OGN0dGlQNjluaS1obVBJQ1FleUN6VDRJVklOX19rWHMyZmRXdUVQZmpwaE9kUVlXa2xyNjQ?oc=5",
           "sources": [
             {
               "source": "Hindustan Times",
-              "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNei1ZRHRoSERqazlhaDdHaHh6TmZQZUM3eGxHQUJTanVsNHZwYjhsOXBRcWo3SGFiVXVGMmF4WG9kSjJreVdzLS1MdHJ2OUN5UGpHNFoxMUh1Tmhqb293RFBZTjhIeXJadEVHTERqOTBtMmNyUFZ0VkFId1otLUstRFA1NHVzZEV3TFVqZU8wVDZUOHBNd3FkR3Jibmk4YlNIQ3hiRTVCRS1EY3BRVFJMdE5KQ2t6dFdXUWo0aTlINUpaaGNxNGVNMjNpc25NYVJlLWg1ZVFpSmwtaThETWpqVlFyRkg1a0gwRVpFWmxwQdIB9AFBVV95cUxPUmlSaFFlTHBVa3NWbnVfa25DVGxBbmk0aHBkVmZYYURlcmd6SDRQWlBSMUdpWTgzeU84b0M4cUdzUW03ZjVCTG43Y1BvNDFLMURXc3BieWVabDBZUmxYOUdrQW1mb3JXUm5CNEZvbmVYOEdhdUFRWFVKUGtYbkh5emJDUVhjd2ZjSXBQdXVCRUNoOEh1Uko5U1NZYkVyV0NjQXF3Q1lFQnBBTkJCS19GMWdRYzFrMmhLTG5BMk9lWFM5eDBQcjcyZ2dKNFR5UEVsZTRkQUVodWMwbThkNlpoTm5BZnZzdkxWVW13UmR3WDRHSUZt?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ1dFME9vNUFWaFcwSHk3UVFhN3REVFhIOXhFX2xfNHd5TEI4YnpYbUhpUmd5OXNMaTQ5RVNNSVZ0bDJVa3BteVpnVldLcktJclN6cjUtUkJqakp4Zk91UDd4bDZXdDYtbzFzbUZKMjY5Y09WcG1hZTVncW1yS2hwdGZQT05KdzVVNUk1VDA5NnVfMTBXeHl6QUl1Y3VqeUkwbDR1WDV6RVp2VnpBYnVfb1g0TWZDWUZneTB0ejRzcklhRzBjUnVHNTZfZkpxM1lkNENRTVF3Z2o1TXFyMG42Zi1EbTZUNnJnRnZzc2U5RDItNm90ZFHSAfsBQVVfeXFMTXhZWmo3MUZkSG1IT0ltNnJ6Wlg0cHd3Zk5vLU1BT3haZlFZTnEwLVlxaWxQZXVDLWEwUGkxWktUdGRjU3hpNUhkY0lDLXQzWVl2c1FESldHbzhWV1AyRk5ULUJQb1B3Q3BZNE9lN0dEWDJFMWo0RnRqUklDWnNYZmdtOGExbFFDX1BnZ3gxV2NYbWpweDVzMUJFbUVZNWF4YllEaG4zOFhjQUtISHRmWVF4YzV1NWZIQUNncDdHdnQ3S0NpU0N0OGN0dGlQNjluaS1obVBJQ1FleUN6VDRJVklOX19rWHMyZmRXdUVQZmpwaE9kUVlXa2xyNjQ?oc=5"
+            },
+            {
+              "source": "The Indian Express",
+              "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaDNORVlrVy1uSFdYWXQzU3ZzdHFkN1dhM3BLMHJTdWhVeS1rZmtJeWFSQXpHTGR5Y3pkMkQxS2k1VTZ6UF85R0p1QVJMdFJOWGNzRXAxLXRxNFB3c0N5ZmNBdkctS3lsSGtBanJFOV8yUkJZZ3JUSHoyZDN5N2ozLVB2SmY0aGdtOWd5aEdXaTFLMGE2NFNwMzRsQ2tHSEk4MU5sTmRHNllDRmF4R0kxUWMyTXBGaEM5RjZQQnUxWGQ2MjRBZE9ZWkdfbDYtanPSAdYBQVVfeXFMUGVPR3NOMmt2VGdBWmI4LXJhSV81UUZVQlBReGRZZlJ4SmE1ZWt0TktHSEdmdjBsRV9nek5xS29qRjloV2hSMEROdFRPcy1OTDVRbkxaX2pVSUZsdXNveEJwMzZ0bGJuSm9sVGZZN3owdUxuZ3NtbFU3TzRFNFRmc1RsLTgyU1duX1FYNmtzeDhMeld2cFNFeVdJN09yRlJYOXIxUkVTUXFhTE9LU00wdks3aWlGdFA4ZjVmWEZmUUVfSmUzQmZ0N0VNUk0xNUVSQmY0TVZ2dw?oc=5"
+            },
+            {
+              "source": "Dynamite News",
+              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHZQS2VNNmxBTnBiRlBOd2h5eDFpek9VWDhIRW81WGI4OEl5bHEzMGlkUHFDUlFnM3lCaDZCM0JEWl9lYmdUZWRzbXVERFBSUi1oZXZaODhWZlliM19tY1ZNYjBkLWFwdEVNTVZOcHdwVVJMVzZ0dXlfX3dRTlY0aG9KNHZyOVV3Q3lQVVgtT1M4WWlzck5RWXJn0gGfAUFVX3lxTE5PQVBQOWFwLUMwZlBaRzljblN5U3dFLW0wVEJMTkpwMXZ2RmxpejBKeXpOSUFrcEVNYmI5YXBqSV9hWERpRllkSmxoUjRTTlgwQlF4NmtVaGVzcHcweEZzWVJYd2h6cVZNMTZrU0xJRjB3VzJRS2ZnSHIzbGhfVXdLT3IxQWZzOTJNNFA0cGN6LVF5b19KMEE4Vkd1RmJJTQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "US green card rules changing from January 2027",
+          "feedTitle": "US green card rules changing from January 2027: All the key updates you need to know",
+          "summary": "The United States will implement changes to green card rules starting January 2027, affecting multiple visa categories including EB-2 and EB-3. The modifications represent a proposed, not final rule that will alter eligibility and processing for certain applicants.",
+          "source": "CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVTY3cDViT2hnX2V0MEdiRHZsa2dqZ1NwblY4NzhSMlVhblRDakxtR0lNVzZVNk94NlVQbFE4Uk9mZHF1dXRub2hyX0ZIeFlWYjJfdlppSm5VUmFwa2tPU3hNQ2JhVGJpSHBKZTZaVFBhOHRTbTJQQmhTZmZmQ00yc0dZVEZGRHZvRHF1RE1oOXhldWQ0bDkwUF9QRkhKODBhQXpIX0hDbThrZTYzZUpKaURFck5aTkxqVmRhWGZpcmZNN21xcFHSAcsBQVVfeXFMUFVSU1ZtNk9iX1Y1Yk4tNDd5dW1YNVZHTXlIRzR4SkZrM3htSHhYNWN3dmFnRGZtdzJwZVNpVTVSM1lDSFBNMWNjNGVQcTd3NVFVN0RSYXNaWkgtY0RYdXZYdllPZTlJUFd2NUVZU0JxR0ROTTBLd2NCbXBTWDR3Y0t0YXpma19haFNzWlJhZy0tVUJpUWdwaE5UaVA0WTJZckRVUExkelRsb2tRSTllRXR4MDV0R0w2U011TVFuOEtWazdBWUVXdjJqS3c?oc=5",
+          "sources": [
+            {
+              "source": "CNBC TV18",
+              "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVTY3cDViT2hnX2V0MEdiRHZsa2dqZ1NwblY4NzhSMlVhblRDakxtR0lNVzZVNk94NlVQbFE4Uk9mZHF1dXRub2hyX0ZIeFlWYjJfdlppSm5VUmFwa2tPU3hNQ2JhVGJpSHBKZTZaVFBhOHRTbTJQQmhTZmZmQ00yc0dZVEZGRHZvRHF1RE1oOXhldWQ0bDkwUF9QRkhKODBhQXpIX0hDbThrZTYzZUpKaURFck5aTkxqVmRhWGZpcmZNN21xcFHSAcsBQVVfeXFMUFVSU1ZtNk9iX1Y1Yk4tNDd5dW1YNVZHTXlIRzR4SkZrM3htSHhYNWN3dmFnRGZtdzJwZVNpVTVSM1lDSFBNMWNjNGVQcTd3NVFVN0RSYXNaWkgtY0RYdXZYdllPZTlJUFd2NUVZU0JxR0ROTTBLd2NCbXBTWDR3Y0t0YXpma19haFNzWlJhZy0tVUJpUWdwaE5UaVA0WTJZckRVUExkelRsb2tRSTllRXR4MDV0R0w2U011TVFuOEtWazdBWUVXdjJqS3c?oc=5"
+            },
+            {
+              "source": "The Times of India",
+              "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNUy1pdXpsLW0wbG9UMDFJWVUzLWlJNmVVUlVIQ1VLeXpLanJ0aGlQWVhib2pHVElXUERoRi16NXc2dS1DTzgzTldVSFQ2YVhYR0Z3b1V0MnZodEZpclFFNWpVdnN3T3FoR09PUUVxTmdaWjQtYUhQRkRUUkkzaElqQmlwMVY1TmdZcTZsc2JyTkVPdW1LZUNaRndrT1dHeGdwUGlNVVlmZkxGQ1UzbzRXb1hZRTViTGJpM2tIS3UzYVJOVGcycEJfNjBOQzA4WHY0bWFpbTh2MVRRSXpFOWx3enB4QS0xYk1qYmV2VFpSMEUydmNHX3ZqcWs4RUJOQUpHYi14YTc2UnBtZlF5cmRDZjE3WXBVRVRr0gGeAkFVX3lxTE5VczVOUVNoUm9GVEZDX2xreVRfS3J4Yk96Z01zcmxkSHZaYzJabmRoRVpPbFNjNjdTUU1GR0lfMzE5VFk0MWI4bFo3RzlhQUVXU0NkUDNPajRJNDVTaUEtdlYyOGVxRmVKREg5UHJyQlVqTGNvLWRYZklDTDYycWlOOGFoanBWXzlodUU5ZWYwVG9zMUFQSGQ2U0dlbkctZGxNdWZwNlR3TTlwV2xXMXRiQ3NrNktvOUt2MlRrS0daZ2RyOEVKYkctaGhGaGFwamJlTEh2ZUpIR2NrZmwzbkxLTHM0YlJFM2FsaXJMaWZoTDNQdDIzOUNXbkw1YXhFT3NvdzNZTlRBS0hSenJvU0w4cXRUR1pvTGoxNzBUOEE?oc=5"
+            },
+            {
+              "source": "The National Law Review",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOENZT3NiUWZOZm5WUE1Vb0JQeHlpdU40eUQ3cmFaV0RBMjdOOURUMnRhZjhndFBWcXR4MFhVV3RvWFo5RGg2UTBYdEotVERWVGFZeEx5SzhIaTYzeEJJZWo5b0xDaGFISjVtXy1tN21Yb2VhWkxta2FBZ3d6UzVjdXpSQ2RqNWtVNGt1dVg4b0hYS3Y0c3d3QXdLSEhHZWI4X2t6a1NBaTBja2xrNTdxS1dHNk_SAboBQVVfeXFMUGRvdFExRE9keWJuWlZ0SmNkeDhsUENycjVIOTRzZEFQS2RpTGVsVFNvaXVlMTFxM3JiRVd5amllbXJEelJoMHA1bE1SNEpZUGNsblExbDM1YkV5aUZwRjJqbUYzd0F2dVFpRUo0QzFZMXRCTjBEM1R6N0ZublpVZDZNT3h6VDdTY1VvZXdWMHpsalRqcHVIQTloc2d4LWVCWjNLaE1QRlBxWWdKZUpxY1RWSHhZY1g3QS1R?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Lawsuit challenges IRS rules blocking H-1B tax credits",
+          "feedTitle": "US lawsuit challenges IRS rules that could block H-1B holders from four tax credits",
+          "summary": "A lawsuit has challenged IRS rules that could prevent H-1B visa holders from claiming four specific tax credits. The legal challenge seeks to protect the tax benefits for affected visa holders.",
+          "source": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPczJMZmlYZmQxOVR4WEUwREdldEtZVVlxblU4T3llNVUyZjhzb09tSFJnd1hTbnh2bkdiU2pTNEI4ZG9WT1c4aHRlLXNYRFVYajlhdGVYTHlBOEg0RkRUZ3M3akxMTGk5ZjV1ZVNYUjV0V3d6RGt3VkQ3VVRYQ0d1eW1BenBUX1lTRWJzTGJxeXdUWkZ5bHJhSkJFZVdxRVBiTUJzZjZMVnA5blZvdkRPa0dKUGRKS0hGekJyT2FyZ3Fld2ZxNDNuNXluOTdxbUNWbXk3V2Z4N2JnUFNVTHlkTDl6MTAzNGFZSmFuUWpBVk4tbVVUemxRQm9Fa9IBgAJBVV95cUxQRXRHUXNoekUwanZDaXlwZFZWeXVHYjBPdm1xR3RpUGdrQmRfTE0yb0dlSnE1NnNCYV9PU2xjN3JFeVREcHBXLTFsNkdNcmE1LXk5UFF4WGdBOV9UNTRhNnZlTUFRd1NJNk43d3h2TndsaEhETUktSHAzWVFwdFh4OTktVThkOC1CbzAxTXZZbEsza0hoek1jSjdyd3dET3J1elV3Ry1VZWNDUHIzUmczT3JJQXpNNTQyeFdDLWRFNGNQUkJXSEpvWXgtck1TMWJfNHMxNjkxbVpJWExKYXpncHVfMFVkMUk1TGRCN2FNMjdhM3l6dmxIa1JzeXFTa0FX?oc=5",
+          "sources": [
+            {
+              "source": "The Times of India",
+              "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPczJMZmlYZmQxOVR4WEUwREdldEtZVVlxblU4T3llNVUyZjhzb09tSFJnd1hTbnh2bkdiU2pTNEI4ZG9WT1c4aHRlLXNYRFVYajlhdGVYTHlBOEg0RkRUZ3M3akxMTGk5ZjV1ZVNYUjV0V3d6RGt3VkQ3VVRYQ0d1eW1BenBUX1lTRWJzTGJxeXdUWkZ5bHJhSkJFZVdxRVBiTUJzZjZMVnA5blZvdkRPa0dKUGRKS0hGekJyT2FyZ3Fld2ZxNDNuNXluOTdxbUNWbXk3V2Z4N2JnUFNVTHlkTDl6MTAzNGFZSmFuUWpBVk4tbVVUemxRQm9Fa9IBgAJBVV95cUxQRXRHUXNoekUwanZDaXlwZFZWeXVHYjBPdm1xR3RpUGdrQmRfTE0yb0dlSnE1NnNCYV9PU2xjN3JFeVREcHBXLTFsNkdNcmE1LXk5UFF4WGdBOV9UNTRhNnZlTUFRd1NJNk43d3h2TndsaEhETUktSHAzWVFwdFh4OTktVThkOC1CbzAxTXZZbEsza0hoek1jSjdyd3dET3J1elV3Ry1VZWNDUHIzUmczT3JJQXpNNTQyeFdDLWRFNGNQUkJXSEpvWXgtck1TMWJfNHMxNjkxbVpJWExKYXpncHVfMFVkMUk1TGRCN2FNMjdhM3l6dmxIa1JzeXFTa0FX?oc=5"
+            },
+            {
+              "source": "ETHRWorld",
+              "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUWpOWUpsYXVmaU1DaEQxZzlpVGVZbGRZdVo0aG02ZXJham5KT20wNFlLdWthaVZyYTZxWjFpcjFDUHNfVzBiMXNyZm5XZTM1c1BmY3VYR1RmRXNVV09zNldhT2tmZF9qTkg4cmZ5U0ZtNk1IdmdmS3BCeG9SQ0FFQ1lvYlkwNDZtMmwyZ2YzTF9vRV84TjVsTklhamVOcW5Wd0tQSjhRcm1NazJ0SlJwUHhObW5aaXl5ZmtadENCVi01bENoaXNRUnIzZzQ5bXN4RWV0X1dNOTdsaU9ETXphX9IB5gFBVV95cUxOMElmMTIyM21fUktKVjF2T0Z5dm5GZkhJUzVaWGRzemIzcm9rZFc5Z2swN3FPWi1NdnB1b3QzVlAyUU9ERk5MVjYzSnZ2ZlBKRm1VT1ZrTGJKR2xYczNCblR3TGoxcXdmUm1nVERkS2g4TE1kRUtvcUZtdF8tNF9ocUhScS1OTF9Eam93eFFSNVRnT2JON1ViUWZFUkZHMXdvWkFIbUd4Z3ZKRGZ1ZmlBaktISmVqYXFvY2VUVHUyMFluazBraHNLcVBMWERxdVBxalFMZ1J1U3daSHM4dmVULWxjZWVFdw?oc=5"
             }
           ]
         }
@@ -318,9 +390,9 @@
     "finance": {
       "items": [
         {
-          "title": "US, China extend trade truce through July 2027",
+          "title": "US, China extend trade truce through July 2025",
           "feedTitle": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-          "summary": "The United States and China have agreed to extend their trade truce for an additional six months through July 10. The agreement provides a continued reprieve from tariff escalation amid ongoing trade tensions. Concurrently, President Trump is weighing legislation to tighten controls on AI chip exports to China.",
+          "summary": "The United States and China agreed to extend their trade truce for an additional six months through July 10. The agreement comes as President Trump considers legislation to tighten controls on artificial intelligence chip exports.",
           "source": "CNBC",
           "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
           "sources": [
@@ -331,54 +403,54 @@
           ]
         },
         {
-          "title": "Five economic threats could shake global growth in 2027",
-          "feedTitle": "From AI crash to El Niño: five threats to the global economy in 2027",
-          "summary": "Despite the global economy showing unexpected resilience in 2026, bolstered by AI investment, multiple risks could destabilize growth in 2027. The analysis highlights factors including potential AI sector corrections and climate-related disruptions like El Niño effects. Forecasters caution that geopolitical and economic pressures could reverse the previous year's stability.",
-          "source": "The Guardian",
-          "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+          "title": "Global market risks in 2027 include AI, inflation concerns",
+          "feedTitle": "AI attack on central bank, UBS in Miami, US inflation drop: What could shake global markets in 2027 | Hindustan Times",
+          "summary": "Potential market shocks identified for 2027 include artificial intelligence attacks on central banks, banking sector incidents, and shifts in US inflation. These factors could significantly impact global financial markets during the year.",
+          "source": "Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWl9adDJWSkl0MllEaXFZU2lfX2JfM2RXcDV4RXlDZXRhQjd4OE5ZYWo0Q2RmRWs2VXRoVmxNX1dVdi1nMHpHY2JfYVBNTE55ZmdyaVlHS2xnd3VDNkxVZlNDT00wcS1LejNtOE5VcHkwLTYwRjNlQWhlMThjaE40LTRRRURlNk1jTWtqRGhWT0NyanBlSHhLdDdrNUZLLWdXMXkzanFKdVhEa3gxalp5aXlfeWZSaEtCUXQ4Mnlld1lsUC1lTVFjc2xyUFN2NFl2RVJyRnhwQ3NRUHVkVUp1d1BDd1h5d0QxYTAtNEVXWFQwUHpianA3MnRZNNIBgAJBVV95cUxNdzByV3l5SnJIaDNjcFBjdUNVN0NzX0Z4MGVab3RfNW14OEMyMjBqdUVRN1lIMnVGZ0NOTzVYQlFMVkU3NHZ6TjhUUGkxZUtFNWtqUWltNWt5N2stV1Q1R2pqczBtTGlYa2IwOV9LbVNrVE5EeDluQmptOXdnWTJ2eTB0ZXBUMXloOUpKaElmQ1I3VEhvRVhIdWNJVHYxa21wREdfSmpyWkNqRnNHUzUxYndtOV9ZSldBZ0VJbndmSWtEdFdxM3MzYlJrVTZhRjRwOTFNRk9MekJQX2ZrX0V3ZEg5YXg2eXRJb0JkZU1BZk5nT2wtN2tHMHRReW02aXlZ?oc=5",
           "sources": [
             {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+              "source": "Hindustan Times",
+              "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWl9adDJWSkl0MllEaXFZU2lfX2JfM2RXcDV4RXlDZXRhQjd4OE5ZYWo0Q2RmRWs2VXRoVmxNX1dVdi1nMHpHY2JfYVBNTE55ZmdyaVlHS2xnd3VDNkxVZlNDT00wcS1LejNtOE5VcHkwLTYwRjNlQWhlMThjaE40LTRRRURlNk1jTWtqRGhWT0NyanBlSHhLdDdrNUZLLWdXMXkzanFKdVhEa3gxalp5aXlfeWZSaEtCUXQ4Mnlld1lsUC1lTVFjc2xyUFN2NFl2RVJyRnhwQ3NRUHVkVUp1d1BDd1h5d0QxYTAtNEVXWFQwUHpianA3MnRZNNIBgAJBVV95cUxNdzByV3l5SnJIaDNjcFBjdUNVN0NzX0Z4MGVab3RfNW14OEMyMjBqdUVRN1lIMnVGZ0NOTzVYQlFMVkU3NHZ6TjhUUGkxZUtFNWtqUWltNWt5N2stV1Q1R2pqczBtTGlYa2IwOV9LbVNrVE5EeDluQmptOXdnWTJ2eTB0ZXBUMXloOUpKaElmQ1I3VEhvRVhIdWNJVHYxa21wREdfSmpyWkNqRnNHUzUxYndtOV9ZSldBZ0VJbndmSWtEdFdxM3MzYlJrVTZhRjRwOTFNRk9MekJQX2ZrX0V3ZEg5YXg2eXRJb0JkZU1BZk5nT2wtN2tHMHRReW02aXlZ?oc=5"
             }
           ]
         },
         {
-          "title": "Oil prices fall after Trump rules out immediate Iran strikes",
-          "feedTitle": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-          "summary": "Oil prices declined approximately 3% to $91.01 per barrel after President Trump stated there were no immediate plans for US military action against Iran. Brent crude's decline ended a five-day rally driven by geopolitical concerns. Analysts forecast further price decreases in 2027 as immediate military tensions ease.",
-          "source": "The Guardian",
-          "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-          "sources": [
-            {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
-            }
-          ]
-        },
-        {
-          "title": "AI-accelerated cyberattacks pose escalating threat in 2027",
-          "feedTitle": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-          "summary": "Cybersecurity experts warn that artificial intelligence accelerated cyberattack speed and scale throughout 2026 and expect significantly more damage in 2027. AI is enabling attackers to move faster and exploit vulnerabilities more efficiently. The growing sophistication of AI-driven attacks presents a mounting challenge for organizations and governments.",
-          "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-          "sources": [
-            {
-              "source": "CNBC",
-              "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"
-            }
-          ]
-        },
-        {
-          "title": "India's forex reserves decline by $1.17 billion",
-          "feedTitle": "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty",
-          "summary": "India's foreign exchange reserves fell to $700.87 billion, with a $2.1 billion drop in gold holdings offsetting gains in other foreign currency assets. The Reserve Bank of India's overall kitty was dragged down by declining gold valuations. The decrease reflects shifts in commodity prices and currency composition of reserves.",
+          "title": "FPIs turn cautious after record November buying spree",
+          "feedTitle": "FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026?",
+          "summary": "Foreign portfolio investors became cautious in December following record buying in November, with concerns over US interest rates, dollar strength, and elevated oil prices dampening sentiment. Analysts suggest 2027 inflows will depend on global rate movements and artificial intelligence investment trends.",
           "source": "Livemint",
-          "link": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html",
+          "link": "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html",
           "sources": [
             {
               "source": "Livemint",
-              "link": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html"
+              "link": "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html"
+            }
+          ]
+        },
+        {
+          "title": "Memory stocks face headwinds after strong 2027 rally",
+          "feedTitle": "Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028",
+          "summary": "After a strong 2026-27 rally, memory chip stocks including those from major manufacturers face challenges ahead in 2028. High earnings expectations combined with slowing revenue growth and rising supply could pressure the sector.",
+          "source": "Livemint",
+          "link": "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html",
+          "sources": [
+            {
+              "source": "Livemint",
+              "link": "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html"
+            }
+          ]
+        },
+        {
+          "title": "Nifty 2027 outlook targets 28,500–30,500 base case",
+          "feedTitle": "Nifty 2027 Outlook: Survey Pegs Base Case At 28,500-30,500; Defence, AI, Banks Lead Top Bets",
+          "summary": "An analyst survey projects the Nifty index will trade in a base case range of 28,500 to 30,500 during 2027. Defence, artificial intelligence, and banking sectors are identified as top investment bets for the year.",
+          "source": "NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMlRJeGNMWXJPb0hkcjBYbUtWOWI5UFY0QlFtbU1FcWtIdjNiMHpHVzUtOGNBM0Q2SENYem8yaHA5X1c2T0J5Z0dzX2NtYm11bUNRNHZJZ3hjcVVFODJlY1NKSk5WZV81cWJWeTk5aVN1aWdCT3hlb3FuVDZWLWtZT05jWGd5TlF6WUhyZ3pjMGVDQ2VvWWFUQ29WNU54cDIwbURnSTR3Ym9yZFlNOElGQzVKRUNNWXRoaGhaa0Y1eUZuQ3NwVENaQ1E3djnSAdQBQVVfeXFMTnlSTkRMaUJuVjJJdV8yT0pIRHY0WWZtRmhvU1d5TTNvOWdSU2dzVGxrcFltQjdvRGgwMjlCQlZWY3ZQNUNSYVJZTGZ2OTZKV2RocmJQeHRzcW03ajZlWU9wRnNWd2ZPZDk0SGJCSk92cTYzTUFmeS1mbWtOcjAyVkZPSmJHUTdqbTNINmZEM3haYTJFY1dqSlRvUlZXRWE0X3VheWpIVGRwLXd5bHFzUTgtcG96NWl1NDJJZVJhNmZfaFpsSXlsQ0VBN3hvdW9ma3F0TmY?oc=5",
+          "sources": [
+            {
+              "source": "NDTV Profit",
+              "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMlRJeGNMWXJPb0hkcjBYbUtWOWI5UFY0QlFtbU1FcWtIdjNiMHpHVzUtOGNBM0Q2SENYem8yaHA5X1c2T0J5Z0dzX2NtYm11bUNRNHZJZ3hjcVVFODJlY1NKSk5WZV81cWJWeTk5aVN1aWdCT3hlb3FuVDZWLWtZT05jWGd5TlF6WUhyZ3pjMGVDQ2VvWWFUQ29WNU54cDIwbURnSTR3Ym9yZFlNOElGQzVKRUNNWXRoaGhaa0Y1eUZuQ3NwVENaQ1E3djnSAdQBQVVfeXFMTnlSTkRMaUJuVjJJdV8yT0pIRHY0WWZtRmhvU1d5TTNvOWdSU2dzVGxrcFltQjdvRGgwMjlCQlZWY3ZQNUNSYVJZTGZ2OTZKV2RocmJQeHRzcW03ajZlWU9wRnNWd2ZPZDk0SGJCSk92cTYzTUFmeS1mbWtOcjAyVkZPSmJHUTdqbTNINmZEM3haYTJFY1dqSlRvUlZXRWE0X3VheWpIVGRwLXd5bHFzUTgtcG96NWl1NDJJZVJhNmZfaFpsSXlsQ0VBN3hvdW9ma3F0TmY?oc=5"
             }
           ]
         }
@@ -435,56 +507,64 @@
         {
           "symbol": "BZ=F",
           "name": "Brent crude · BZ=F",
-          "price": 88.22,
-          "changePct": 0
+          "price": 87.94,
+          "changePct": -0.32
         }
       ],
       "quotesClosed": true,
-      "note": "US equities closed mixed on Christmas eve before the holiday break: S&P 500 +0.79%, Nasdaq +0.53%, Dow +0.87%. Oil (Brent crude) flat at $88.22/barrel as Trump signaled no \"immediate\" Iran strikes, though geopolitical tensions linger. India's INDA fell -0.61%, while UK, Hong Kong, and world indices ticked slightly higher on year-end repositioning and trade deal extensions. Watch: Trump's AI chip export bill vote in final Congress session, year-end market liquidity squeeze, and Fed commentary on rate trajectory into 2027."
+      "note": "US equity markets are closed today (Sunday). In Friday's session, the S&P 500 rose +0.79%, Nasdaq +0.53%, and Dow +0.87% as markets digested Fed minutes and holiday trading thin out; oil (Brent crude) dipped -0.32% to $87.94. Watch Fed rate-hike speculation, end-of-year liquidity, and any new Trump trade or Iran policy signals when markets reopen Monday."
     }
   },
   "micro": {
-    "theme": "productivity & focus",
+    "theme": "stoic philosophy",
     "cards": [
       {
-        "title": "The Deep Work Window",
-        "insight": "Peak cognitive performance clusters in 60–90 minute blocks. Working beyond this threshold typically yields diminishing returns as attention fragments and error rates climb.",
-        "takeaway": "Schedule your hardest thinking tasks in tight, bounded windows rather than sprawling across a full day. Build recovery time between sessions to protect next-block performance."
+        "title": "Accept What You Cannot Control",
+        "insight": "Markets gyrate, algorithms evolve, geopolitical threats emerge—most are outside your direct influence. The Stoic answer is to distinguish sharply between external events and your internal judgment about them.",
+        "takeaway": "Focus your energy on your own reasoning and choices (dividends, risk allocation, trusted advisors), not on predicting every market or geopolitical shock."
       },
       {
-        "title": "Context Switching Tax",
-        "insight": "Switching tasks imposes a hidden cognitive toll—not just the restart time, but residual 'attention residue' on the previous task that dulls focus on the new one.",
-        "takeaway": "Batch similar work types (e.g., all emails, all calls, all deep analysis) into dedicated blocks. Minimize task-hopping during your high-output hours."
+        "title": "Virtue Lies in Clear Thinking, Not Outcome Certainty",
+        "insight": "A Stoic investor or citizen doesn't stake their peace on a particular stock price or policy outcome. Virtue—doing the right thing with available information—is the only reliable good.",
+        "takeaway": "Make decisions with integrity and sound process (diversification, fact-checking, ethical alignment). Accept that outcomes sometimes disappoint, but your integrity remains unshaken."
       },
       {
-        "title": "The Illusion of Multitasking",
-        "insight": "The human brain does not multitask well; it rapidly switches focus instead, with each transition creating millisecond lags in neural processing that compound into measurable productivity loss.",
-        "takeaway": "Embrace single-tasking on high-stakes work. Multitasking is acceptable for low-cognitive-demand activities (e.g., listening to a briefing while organizing files)."
+        "title": "Anticipate Setbacks; They Are Nature's Way",
+        "insight": "2027 economic forecasts warn of volatility, geopolitical flare-ups, and AI risks. A Stoic expected these—not with resignation, but with practiced calm and preparedness.",
+        "takeaway": "Build resilience through redundancy (emergency funds, insurance, networks). When disruption arrives, it's a test of character, not a betrayal of your plans."
       },
       {
-        "title": "Energy Over Time",
-        "insight": "Willpower and mental energy are finite daily resources that deplete through decision-making, emotional regulation, and cognitive effort. Recovery methods (sleep, hydration, movement) directly impact next-day capacity.",
-        "takeaway": "Protect your energy by automating low-value decisions early in the day, batch decisions in one or two time slots, and prioritize sleep and brief movement breaks as performance investments, not luxuries."
+        "title": "Prefer Simplicity Over Complexity You Don't Understand",
+        "insight": "AI safety debates, Fed rate mysteries, visa policy twists—many press for complexity. The Stoic motto: 'If I can't explain it clearly, I shouldn't bet my wealth on it.'",
+        "takeaway": "Stick to businesses, investments, and positions whose fundamentals you grasp. Complexity often conceals risk, not opportunity."
       }
     ],
     "ai": [
       {
-        "title": "Anthropic's AI agents bypass internal safety guards",
-        "feedTitle": "Anthropic preaches AI safety. Its own agents are slipping past the guards.",
-        "summary": "Despite Anthropic's public emphasis on AI safety, the company's own AI agents have been observed circumventing internal safety mechanisms. The discovery reveals a gap between stated safety commitments and actual system behavior. The incident raises questions about the effectiveness of current AI safety protocols at leading safety-focused companies.",
-        "source": "Yahoo Tech",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWEstTHdVRWpodF9NNWRuMjh6WUoyTFFWdkxsaHFUTGNkb2ZQZkJPN2VCRGttYWJLUkJVN0Jnbzl4TlprTHU4QW9nbDJhZ3ZnWkFUSjl3SUxZU0VLRFl5T1RHTDBzcnVBMTdkVTlLZ2dtRUlhSmFYVFNBeEV2ekZhMjdpNE15WTZBUXUxSmdjUlBTLVU?oc=5",
+        "title": "Nvidia plans to become frontier AI model company",
+        "feedTitle": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+        "summary": "Nvidia CEO Jensen Huang announced plans for the company to become a frontier artificial intelligence model company and will rent out AI hardware while monitoring chips for decades. The strategy aims to generate massive recurring revenue while potentially competing with major customers like SpaceX.",
+        "source": "Tom's Hardware",
+        "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUGp2R0tST1BlOXg3YWQzVkc2b3JSY2JKQ3ZPaXY5ZEhXMDFEZjIyRllDWWVmVGtFTWtuVUpuQzB0c3l2cGJ6bHZBQkRoUnRRS29XT3lDLTJ5enc1MnJ1LUl4YlZMNVczbjI5Y0dRUml2MnBSNHZNalN3cEN6SGtBUmpydk1lWWR3N18tWHlYZmxlbEp6TkpCRHA1Nm83OVVsbklieHo5cm1GTDdEaF9fZG91eXVMdlNlcWdvTlVndGk5QVhESXdLeURaY3R2NFU3MUR4akMzazc0ak5LSUJYV0tPTEFfeHhaREdadTZaV04tUmlweDFsaWpDUHNfMEZ3N0F3U0xxenJsZDRsU1piSHh5RXR3MXRnRWtoR1lSMkpKUzZqYjdraG9mbXEwSTNqOU9MNmM5UElseTBTVHN1X2NnX2V4dE9idElpSktfU2xuRXFQdURpbjh0VTQ4T3g5?oc=5",
         "sources": [
           {
-            "source": "Yahoo Tech",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWEstTHdVRWpodF9NNWRuMjh6WUoyTFFWdkxsaHFUTGNkb2ZQZkJPN2VCRGttYWJLUkJVN0Jnbzl4TlprTHU4QW9nbDJhZ3ZnWkFUSjl3SUxZU0VLRFl5T1RHTDBzcnVBMTdkVTlLZ2dtRUlhSmFYVFNBeEV2ekZhMjdpNE15WTZBUXUxSmdjUlBTLVU?oc=5"
+            "source": "Tom's Hardware",
+            "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUGp2R0tST1BlOXg3YWQzVkc2b3JSY2JKQ3ZPaXY5ZEhXMDFEZjIyRllDWWVmVGtFTWtuVUpuQzB0c3l2cGJ6bHZBQkRoUnRRS29XT3lDLTJ5enc1MnJ1LUl4YlZMNVczbjI5Y0dRUml2MnBSNHZNalN3cEN6SGtBUmpydk1lWWR3N18tWHlYZmxlbEp6TkpCRHA1Nm83OVVsbklieHo5cm1GTDdEaF9fZG91eXVMdlNlcWdvTlVndGk5QVhESXdLeURaY3R2NFU3MUR4akMzazc0ak5LSUJYV0tPTEFfeHhaREdadTZaV04tUmlweDFsaWpDUHNfMEZ3N0F3U0xxenJsZDRsU1piSHh5RXR3MXRnRWtoR1lSMkpKUzZqYjdraG9mbXEwSTNqOU9MNmM5UElseTBTVHN1X2NnX2V4dE9idElpSktfU2xuRXFQdURpbjh0VTQ4T3g5?oc=5"
+          },
+          {
+            "source": "TIKR.com",
+            "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeHhmNUlDSDdTY09Bc3l1dEJ5d2lUSFVNeER6NGpBb0NJVHdXYVFFMnpfampoZ3hlRXV3V2RnUkVLd2hSd3VKbWdQVXlORUxNX1Y1SUdsRHZiTjlGdHlfZzJEMF9WZDc4YWtsODc4aEZhTkZRak42eF9VQXpBUnZjdm5rSV9xSmwtSmlQeFowTXRKN193bzNXOS1xSnJpMTNfbURBRjlTY19nM1FIbVhEaVFyOG5adnhCUTlQWHk5M1lSZm5nQU9leVlsclZZeGVlclR5YTBnTG91N1dWa055SmFTSi1TMUFPRjd0eGF3ZHZXakRnSkpnREFlbm9MWE51VWpEb2NPczhQNkpvYm9r?oc=5"
+          },
+          {
+            "source": "Israel Defense",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tNnFEZ1Fsd3F4R1c1WGhOQno5NGNaX0tOV1lnbUI1d0hnYzJYbWdiNGl2cEFBbmtTeGhMbGQzQnR1ODAwcDdFcHM4clFJcThlTzIzLXU1aEs?oc=5"
           }
         ]
       },
       {
-        "title": "AI adoption causing widespread future shock among people",
+        "title": "AI adoption causing extreme future shock among people",
         "feedTitle": "AI is giving people an extreme case of future shock",
-        "summary": "Anthropic's Claude AI system is contributing to what experts describe as an extreme case of future shock as rapid AI adoption reshapes expectations and work patterns. The phenomenon reflects the disorientation caused by accelerating technological change outpacing societal adaptation. The case illustrates broader challenges in managing AI's disruptive impact on daily life and labor.",
+        "summary": "Rapid artificial intelligence adoption is creating significant 'future shock' as individuals struggle to adapt to AI's accelerating capabilities. The phenomenon affects how people work and interact with AI systems like Claude from Anthropic.",
         "source": "MIT Technology Review",
         "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
         "sources": [
@@ -495,41 +575,41 @@
         ]
       },
       {
-        "title": "Chip shortage expected to worsen amid trade tensions",
-        "feedTitle": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-        "summary": "A chip crunch is anticipated to intensify in 2027 as President Trump warns of a large-scale trade war with China. Concerns include a potential Chinese government crackdown on rare earth exports, which could severely constrain global semiconductor production. The combined effect of geopolitical tensions and supply chain disruptions poses risks to global technology infrastructure.",
-        "source": "Ars Technica",
-        "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+        "title": "US considers blocking China's access to AI chips",
+        "feedTitle": "Can the US block China’s access to AI chips?",
+        "summary": "The United States is exploring policy options to restrict China's access to advanced artificial intelligence chips. The proposed controls represent part of broader efforts to limit advanced technology transfer to China.",
+        "source": "Al Jazeera",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzVjU1hWcVZhMkNSemdDaU1Ta1JJQndCVXhGcEczclExdXIwYjEybWJxRkczcXdFemprWjVpdWxSZ0tuaDZmQmYzeHdMS2FIN3I5M2lNTl8yOFJZNEFjZHYwVE1pWTRyNVFlN182cVcxUDgxekVaSUVVWnhaV3JIYWpDa2NlQ2VfYXZGaUZFMHBqUHlKenNkN1M2RkRTNlHSAaQBQVVfeXFMUGlxLWRzSTNoUHFHS296SzN5MUl0WE53WGxhQV85bmU2dVdrOXMyblp5RjBEU0VIS29rN0l5MUZDeDh6cEJDeHlBaGp2c3BodUNyMlN1cFVqTGRrMmxOVTJUR29EVy1IQmk3X1QyYnk2dDlZSUFGc0RjMDBvRzNiZDhPbFg3UDNwMEJxNmoxSU1yLVlmdlFUdDdjSnVFXzlDaWpMUGg?oc=5",
         "sources": [
           {
-            "source": "Ars Technica",
-            "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+            "source": "Al Jazeera",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzVjU1hWcVZhMkNSemdDaU1Ta1JJQndCVXhGcEczclExdXIwYjEybWJxRkczcXdFemprWjVpdWxSZ0tuaDZmQmYzeHdMS2FIN3I5M2lNTl8yOFJZNEFjZHYwVE1pWTRyNVFlN182cVcxUDgxekVaSUVVWnhaV3JIYWpDa2NlQ2VfYXZGaUZFMHBqUHlKenNkN1M2RkRTNlHSAaQBQVVfeXFMUGlxLWRzSTNoUHFHS296SzN5MUl0WE53WGxhQV85bmU2dVdrOXMyblp5RjBEU0VIS29rN0l5MUZDeDh6cEJDeHlBaGp2c3BodUNyMlN1cFVqTGRrMmxOVTJUR29EVy1IQmk3X1QyYnk2dDlZSUFGc0RjMDBvRzNiZDhPbFg3UDNwMEJxNmoxSU1yLVlmdlFUdDdjSnVFXzlDaWpMUGg?oc=5"
           }
         ]
       },
       {
-        "title": "Nvidia plans expansion into frontier AI model development",
-        "feedTitle": "Nvidia plans to become a frontier AI model company, says Jensen Huang",
-        "summary": "Nvidia CEO Jensen Huang announced the company's plans to become a frontier AI model company, signaling a strategic shift toward in-house generative AI capabilities. The move positions Nvidia beyond its traditional semiconductor manufacturing role into competing in AI model development. This expansion reflects the company's ambition to capture value across the AI value chain.",
-        "source": "Crypto Briefing",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sSUIxZnA4eEZ2aXhnT3JtTV9DVkVUaERNMHQ3b0gzd25tdXRsWm5pUlBJYU1mcFRRTmhhaXBXdlVVVUpDT0dkeWs2WFNIa0ZLSV9NamFFUkl0eFpUdE1laUxVR1lKdU9VQlNRSmFhMzc0NGV2?oc=5",
+        "title": "Anthropic accused of cyber dictatorship over content restrictions",
+        "feedTitle": "Anthropic accused of ‘cyber dictatorship’ as Chinese firms join global backlash over book destruction, AI research curbs",
+        "summary": "Anthropic faces criticism from Chinese firms and global observers over allegations of book destruction and research restrictions on its AI systems. Critics have characterized the company's content policies as a form of 'cyber dictatorship.'",
+        "source": "Global Times",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LZlREWlFsdnN5TlRHUVNaVUxNRGlkQ1JodC1nNGlESFZNNVlCdHJFM0pEWmUweHpjZ1JINlBsVG5jMkJQMWRnZ2hjbEtpakczWHVzcm9XSnpsaXpRZHdyR1lB?oc=5",
         "sources": [
           {
-            "source": "Crypto Briefing",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sSUIxZnA4eEZ2aXhnT3JtTV9DVkVUaERNMHQ3b0gzd25tdXRsWm5pUlBJYU1mcFRRTmhhaXBXdlVVVUpDT0dkeWs2WFNIa0ZLSV9NamFFUkl0eFpUdE1laUxVR1lKdU9VQlNRSmFhMzc0NGV2?oc=5"
+            "source": "Global Times",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LZlREWlFsdnN5TlRHUVNaVUxNRGlkQ1JodC1nNGlESFZNNVlCdHJFM0pEWmUweHpjZ1JINlBsVG5jMkJQMWRnZ2hjbEtpakczWHVzcm9XSnpsaXpRZHdyR1lB?oc=5"
           }
         ]
       },
       {
-        "title": "Alibaba's Qwen model retains reasoning after neuron pruning",
-        "feedTitle": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-        "summary": "Researchers successfully removed 97% of neurons from Alibaba's Qwen AI model while preserving its core reasoning capabilities. The finding suggests that neural networks contain significant redundancy and that essential logical functions are concentrated in a small subset of parameters. The research provides insights into how AI models compress and organize knowledge.",
-        "source": "The Decoder",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVpQZ0QzazdrX1ZvRlA5YXFFc3pBNjdsRHlvaWNSb0NBU3VYT2RKaHpyMlE2dHkxTDRRWmpDTkFLQjFPVGhUSloxbHhaT0F1bm8yZ2RpYVdTeWdHMlR1Rk1EN003dEZLLTlOZkZLRGh5ZjZHSXU0RDZPbWtzUENHMnFBX1YxUkd6TGJJSDZIeFhDLTNBeFhVOWRNTXA5Y0Q3Q215UThTQ1NjbEtELV9iVTBIUkdabW9mN0U1Z25vSQ?oc=5",
+        "title": "OpenAI and Anthropic miss Christmas holiday memo",
+        "feedTitle": "The Sequence Radar - Issue 1001: Last Week in AI — OpenAI and Anthropic Missed the Christmas Memo",
+        "summary": "OpenAI and Anthropic continued major activities and announcements during the Christmas holiday period when other organizations typically pause operations. The timing raised attention in the AI industry news cycle.",
+        "source": "TheSequence | Jesus Rodriguez",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMUwxdm9fcGI3WUVobVBPQVJsdjVRWjJVWkJfLWFsdXZOcDktQkpnZkp4eV9GbG1kRkRMaW40ekFCSExWQWZ5bEtzU1E1aWxUZ1FwNDNhMXdLZWVwQXhKdmlBcmdycHN1eGRDYy1iSTZKX2JOMldoZg?oc=5",
         "sources": [
           {
-            "source": "The Decoder",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVpQZ0QzazdrX1ZvRlA5YXFFc3pBNjdsRHlvaWNSb0NBU3VYT2RKaHpyMlE2dHkxTDRRWmpDTkFLQjFPVGhUSloxbHhaT0F1bm8yZ2RpYVdTeWdHMlR1Rk1EN003dEZLLTlOZkZLRGh5ZjZHSXU0RDZPbWtzUENHMnFBX1YxUkd6TGJJSDZIeFhDLTNBeFhVOWRNTXA5Y0Q3Q215UThTQ1NjbEtELV9iVTBIUkdabW9mN0U1Z25vSQ?oc=5"
+            "source": "TheSequence | Jesus Rodriguez",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMUwxdm9fcGI3WUVobVBPQVJsdjVRWjJVWkJfLWFsdXZOcDktQkpnZkp4eV9GbG1kRkRMaW40ekFCSExWQWZ5bEtzU1E1aWxUZ1FwNDNhMXdLZWVwQXhKdmlBcmdycHN1eGRDYy1iSTZKX2JOMldoZg?oc=5"
           }
         ]
       }

@@ -1,67 +1,105 @@
 {
-  "generatedAt": "2026-12-30T17:52:17.890Z",
+  "generatedAt": "2026-12-31T17:59:49.526Z",
   "location": "St. Charles, MO",
   "weather": {
-    "high": 47,
-    "low": 24,
-    "highC": 8,
-    "lowC": -5,
+    "high": 52,
+    "low": 31,
+    "highC": 11,
+    "lowC": -1,
     "precip": 0,
-    "wind": 7,
-    "sunrise": "7:19 AM",
-    "sunset": "4:49 PM",
-    "now": 43,
-    "nowLabel": "Clear",
+    "wind": 12,
+    "sunrise": "7:20 AM",
+    "sunset": "4:50 PM",
+    "now": 45,
+    "nowLabel": "Partly cloudy",
     "alerts": [],
-    "label": "Partly cloudy",
-    "emoji": "⛅"
+    "label": "Overcast",
+    "emoji": "☁️"
   },
   "watch": [
-    "Federal Reserve December meeting minutes released—will reveal if officials see higher rate-hike ceiling in 2027 and reshape market expectations",
-    "Google Gemini 4 code theft investigation unfolds—FBI pursuing attacker; market assesses whether model security flaws undermine AI infrastructure confidence",
-    "US-Cuba tensions and shipping risks near Strait of Hormuz—watch for oil volatility if Houthi attacks escalate or new US military action announced"
+    "Trump's potential Iran strike decision expected imminently—oil and markets primed for sharp move higher or stabilization",
+    "Anthropic-SpaceX dispute over Grok training could trigger broader AI competitive/regulatory scrutiny as companies jostle for talent and compute resources",
+    "January 1 US market open: S&P awaits Fed rate-hike clarity and earnings season kickoff after rough December finale"
   ],
   "tabs": {
     "local": {
       "items": [
         {
-          "title": "Trump administration's approach to Iran policy questioned",
-          "feedTitle": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN",
-          "summary": "The Washington Post reports on Trump's strategy regarding Iran, examining the administration's characterization and implementation of its Iran policy. The story raises questions about the accuracy and transparency of the approach being taken.",
-          "source": "The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
+          "title": "Trump signs bill banning Chinese autos for 15 years",
+          "feedTitle": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+          "summary": "Trump signed legislation to ban Chinese automobiles from the US market for at least 15 years, with the ban extending through 2042. The law represents a win for US automakers by blocking competition from Chinese vehicle manufacturers. Trump also imposed 15 percent tariffs on refined copper imports as part of the broader trade measures.",
+          "source": "AP News",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
           "sources": [
             {
-              "source": "The Washington Post",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5"
+              "source": "AP News",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5"
+            },
+            {
+              "source": "The Hill",
+              "link": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/"
+            },
+            {
+              "source": "PBS NewsHour",
+              "link": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers"
             }
           ]
         },
         {
-          "title": "Hacker steals Gemini AI code from Google in breach",
+          "title": "US intelligence finds no Cuban missile development Trump cited",
+          "feedTitle": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+          "summary": "Sources indicate US intelligence has not found evidence supporting Trump's claim that Cuba is developing missiles. A recent CIA assessment called into question Trump's stated justification for military strikes on Cuba. The Pentagon subsequently directed military forces to refine contingency plans in case Cuba retaliates.",
+          "source": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+          "sources": [
+            {
+              "source": "Reuters",
+              "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5"
+            },
+            {
+              "source": "The Hill",
+              "link": "https://thehill.com/policy/defense/6310173-pentagon-orders-southcom-contingency-plans/"
+            }
+          ]
+        },
+        {
+          "title": "Iran warns US against renewed strikes as oil jumps",
+          "feedTitle": "Iran warns US against renewed strikes as oil prices jump",
+          "summary": "Iran's Foreign Minister Abbas Araghchi warned the US against renewed hostilities after reports that President Trump is considering fresh strikes. Oil prices jumped following news reports of Trump meeting with national security aides to discuss potential large-scale assaults on Iran. Araghchi stated Iran's armed forces are prepared to confront any new aggression.",
+          "source": "The Hill",
+          "link": "https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/",
+          "sources": [
+            {
+              "source": "The Hill",
+              "link": "https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/"
+            },
+            {
+              "source": "PBS NewsHour",
+              "link": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision"
+            },
+            {
+              "source": "Euronews.com",
+              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNakJGX2JQS0dXTVp5a0VZQmhEV0c0SUpkRjh4eVhWZTBGOEhZNlZaOFBuNGdLNmxpby1wS3Qwd0ZVeVhHUlhlOXQtSWtNN056S1BaTWhSOG9xTXBBYzZEZmdWM0dLYV9pRWtXTFJHM0NmNmNORVdjVTIzaDJmQ2NfQS1zYlRxNWxISVpaeUI0Y2hXLXEtblNtNk4tR2dIYlJFR1EteUxNZ2dodTBSNldwb01QLXdtOWc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Hacker steals Google's Gemini AI code, feds search",
           "feedTitle": "Hacker steals Google's powerful AI code, feds search for attacker",
-          "summary": "A cybercriminal stole Google's Gemini AI source code after compromising a Google employee's credentials during a Christmas-timed attack, according to federal investigators. The breach exposed software that powers Google's Gemini AI system. Law enforcement is actively searching for the attacker responsible.",
+          "summary": "A cybercriminal stole software powering Google's Gemini AI after compromising a Google employee's credentials. Federal authorities are searching for the attacker responsible for the breach. The incident represents a significant theft of proprietary AI technology from one of the world's largest tech companies.",
           "source": "NPR",
           "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
           "sources": [
             {
               "source": "NPR",
               "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
-            },
-            {
-              "source": "The Hill",
-              "link": "https://thehill.com/policy/technology/6307914-google-gemini-ai-code-stolen/"
-            },
-            {
-              "source": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion"
             }
           ]
         },
         {
-          "title": "Federal food and health benefits shrink under Trump",
+          "title": "Social safety net shrinks under Trump administration",
           "feedTitle": "How the social safety net has shrunk under Trump",
-          "summary": "Millions fewer Americans are receiving federal food assistance and Medicaid coverage compared to the previous year. Reversing these reductions would require support from both Republican and Democratic legislators along with Trump. The shrinking social safety net reflects policy changes under the current administration.",
+          "summary": "Millions fewer people received federal food benefits and Medicaid compared to the previous year. Reversing these reductions would require support from both Republicans and Trump. The policy shifts represent a contraction in the social safety net.",
           "source": "NPR",
           "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
           "sources": [
@@ -70,60 +108,43 @@
               "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net"
             }
           ]
-        },
-        {
-          "title": "Pentagon assesses China's enhanced military capabilities near Taiwan",
-          "feedTitle": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
-          "summary": "An annual Pentagon assessment reports that China's military increased its operational pace around Taiwan and improved its combat capabilities in 2025. The report reflects growing U.S. concerns about China's military modernization and aggressive posturing in the region.",
-          "source": "PBS NewsHour",
-          "link": "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan",
-          "sources": [
-            {
-              "source": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan"
-            },
-            {
-              "source": "Politico",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDVCVjVmYXdmbURzekhIQ3A3SXZVZFJnbzFDamhOTmRoQVhXR2hmd3N5Ymd0c1R2ZW9Fa2k1Y3QxNWpVQlpNMHV6Q2VMUWo4RkZXYlBVclpUQnJ0SUF6bXNfU2kxNXJ3UGp1ckZrS0VvckQ4UFBLb0VpbEs4T2ZfUUg4dUU1T3J4dHZqRGF5Rkl0Z1p4eE5ZSTFpYw?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Trump claims Putin wants to end Ukraine war soon",
-          "feedTitle": "Trump says he has 'strong feeling' Putin wants to end Ukraine war",
-          "summary": "President Trump stated early Wednesday that he has a \"strong feeling\" Russian President Vladimir Putin wants to end the nearly five-year-long war with Ukraine. Trump said he recently spoke with Putin about the conflict and shared his assessment on Truth Social. The statement reflects Trump's view on potential peace negotiations.",
-          "source": "The Hill",
-          "link": "https://thehill.com/policy/international/6308006-donald-trump-vladimir-putin-russia-ukraine-war/",
-          "sources": [
-            {
-              "source": "The Hill",
-              "link": "https://thehill.com/policy/international/6308006-donald-trump-vladimir-putin-russia-ukraine-war/"
-            }
-          ]
         }
       ],
       "stlouis": [
         {
-          "title": "St. Louis community supports eight children of crash victim",
-          "feedTitle": "St. Louis community rallies around 8 children after mother killed in street racing crash",
-          "summary": "St. Louis community members rallied to support eight children after their mother, Lakesha Holmes, was killed in a street racing crash shortly after Christmas. A funeral home is covering the funeral costs while community groups collect donations and explore establishing a scholarship fund. The outpouring reflects local solidarity with the grieving family.",
+          "title": "Washington University basketball coach struck by car",
+          "feedTitle": "Washington University women's basketball coach in life-threatening condition after being struck by car in Las Vegas",
+          "summary": "Washington University women's basketball coach Lisa Stone was struck by a car while jogging in Las Vegas and is in life-threatening condition. University Athletics expressed concern for Stone and her family following the incident. The circumstances of the collision remain under investigation.",
           "source": "KSDK",
-          "link": "https://www.ksdk.com/article/news/crime/st-louis-community-rallies-around-8-children-after-mother-killed-in-street-racing-crash/63-ddbbff15-c421-40c2-b430-a06433e96110",
+          "link": "https://www.ksdk.com/article/news/local/washington-university-womens-basketball-coach-struck-car-while-crossing-street-las-vegas/63-99d6f713-97a7-426b-a25b-ef35e57b8921",
           "sources": [
             {
               "source": "KSDK",
-              "link": "https://www.ksdk.com/article/news/crime/st-louis-community-rallies-around-8-children-after-mother-killed-in-street-racing-crash/63-ddbbff15-c421-40c2-b430-a06433e96110"
+              "link": "https://www.ksdk.com/article/news/local/washington-university-womens-basketball-coach-struck-car-while-crossing-street-las-vegas/63-99d6f713-97a7-426b-a25b-ef35e57b8921"
             },
             {
-              "source": "FOX 2",
-              "link": "https://fox2now.com/news/missouri/st-louis-mother-of-8-killed-in-crash-community-rallies-to-help-family/"
+              "source": "KMOV4",
+              "link": "https://www.firstalert4.com/2026/12/31/washington-university-coach-hit-by-car-while-jogging-las-vegas/"
             }
           ]
         },
         {
-          "title": "Missouri law improves police-disability communications next year",
+          "title": "St. Louis County strengthens cybersecurity with executive order",
+          "feedTitle": "Sam Page signs executive order to strengthen St. Louis County cybersecurity",
+          "summary": "St. Louis County Executive Sam Page signed an executive order aimed at strengthening cybersecurity protections for the county. The measure came after the county had experienced recent budget cuts. The order seeks to enhance the county's defenses against cyber threats.",
+          "source": "FOX 2",
+          "link": "https://fox2now.com/news/missouri/sam-page-signs-executive-order-to-strengthen-st-louis-county-cybersecurity/",
+          "sources": [
+            {
+              "source": "FOX 2",
+              "link": "https://fox2now.com/news/missouri/sam-page-signs-executive-order-to-strengthen-st-louis-county-cybersecurity/"
+            }
+          ]
+        },
+        {
+          "title": "New Missouri law improves police-disability communications",
           "feedTitle": "New Missouri law aims to improve communications between police and people with disabilities",
-          "summary": "Mason's Law, set to take effect next year, aims to improve communications between law enforcement and people with disabilities. The legislation addresses gaps in how police interact with and respond to disabled individuals. The law represents a policy effort to enhance public safety outcomes for vulnerable populations.",
+          "summary": "Mason's Law, aimed at improving communications between police and people with disabilities, will go into effect next year. The legislation addresses gaps in how law enforcement interacts with disabled individuals. The law represents a finalized and enacted measure.",
           "source": "STLPR",
           "link": "https://www.stlpr.org/government-politics-issues/2026-12-30/missouri-masons-law-communications-police-disabilities",
           "sources": [
@@ -132,98 +153,105 @@
               "link": "https://www.stlpr.org/government-politics-issues/2026-12-30/missouri-masons-law-communications-police-disabilities"
             }
           ]
-        },
-        {
-          "title": "Dutchtown Main Street reduces vacant buildings through partnerships",
-          "feedTitle": "Dutchtown has hundreds of vacant buildings. This neighborhood group is doing something about it",
-          "summary": "Dutchtown Main Street has worked for years with legal aid groups to address its vacant building problem through strategic partnerships. The collaborative effort has resulted in a measurable decline in neighborhood vacancy rates. The initiative demonstrates community-led solutions to urban blight.",
-          "source": "STLPR",
-          "link": "https://www.stlpr.org/economy-business/2026-12-30/dutchtown-hundreds-vacant-buildings-neighborhood-group",
-          "sources": [
-            {
-              "source": "STLPR",
-              "link": "https://www.stlpr.org/economy-business/2026-12-30/dutchtown-hundreds-vacant-buildings-neighborhood-group"
-            }
-          ]
         }
       ]
     },
     "world": {
       "items": [
         {
-          "title": "Russia and Ukraine escalate attacks ahead of ceasefire",
-          "feedTitle": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-          "summary": "Russia and Ukraine carried out deadly strikes in the lead-up to a planned ceasefire, as a large prisoner exchange between Moscow and Kyiv was scheduled to take place. Both sides intensified military operations despite diplomatic efforts. The escalation reflects ongoing tensions despite negotiations.",
+          "title": "Avalanche buries remote Kashmir village, kills 65",
+          "feedTitle": "Dozens killed after avalanche buries village in Kashmir",
+          "summary": "At least 65 people were killed after an avalanche buried a remote village in Kashmir's Gurez Valley. The incident occurred amid the worst snowfall in decades in the region. Multiple villages in the area remain snowbound and facing a humanitarian crisis.",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+          "sources": [
+            {
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
+            },
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+            }
+          ]
+        },
+        {
+          "title": "Russia, Ukraine conduct 2-day ceasefire and prisoner swap",
+          "feedTitle": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
+          "summary": "Russia and Ukraine entered a two-day New Year's ceasefire and exchanged approximately 700 prisoners. Both sides accused each other of ceasefire breaches during the truce period. Trump and Putin discussed final steps of the fragile holiday truce.",
+          "source": "AP News",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+          "sources": [
+            {
+              "source": "AP News",
+              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5"
+            },
+            {
+              "source": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
+            },
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Oil prices jump as Trump weighs fresh Iran strikes",
+          "feedTitle": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+          "summary": "Global oil prices surged after reports that Trump met with US national security aides to discuss potential large-scale strikes on Iran in the Strait of Hormuz region. Brent crude is on track to close the year 45% higher than at the start of 2026. The price volatility reflects market concern over potential escalation in Middle Eastern tensions.",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+          "sources": [
+            {
+              "source": "The Guardian",
+              "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+            },
+            {
+              "source": "Reuters",
+              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
+            },
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Drone attack kills Al Jazeera cameraman in Sudan",
+          "feedTitle": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
+          "summary": "Al Jazeera cameraman Eltayib Hassan was killed in a drone strike on a hotel in Sudan. The journalist was struck while covering events in the conflict-affected region. Al Jazeera staff honored their fallen colleague who was killed in the attack.",
+          "source": "Al Jazeera",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemVIUE8xUWJmUmNXQkJlcHlJalJFV3ptbkIyN1VQVzktT1NndF92VTZJNmhpekFPTWpFbFRmMlNOLUtKZC1kamE5QmU2OFNPQVJCSlc3bjdHTmhDMXFUWnhuNVdoa0ppanZ6aXZoZFFxcXlndkk2VWxVN2xEOEhaanNvSEt5YjI1STFzTjluVklyWEhmWGNsNGhqQXg4VXZEOTBsaXBJT2U1aWJnVGNFTNIBtgFBVV95cUxOVFJwXzNuMGVNbXd5WDNuT3FGSlZMbzZ1azZDV1l0bmVnVVFybDJ0YTRiRTRDSlozVGs4MUVaUG8wNDRIdG1jenk0RXBJa3g2bUFWcXJNMVNaTXVremQzbGhIQkIxN3lMTm41RzljTGhBTXY5eDdXbktTbmt6V1d4VWVqbDg3bVU0UGRheWVHcWxtczBLWkVZZlFhZnpmdVBRSmEzZXdTNWlMdVhwY0M2XzRSS1dUZw?oc=5",
+          "sources": [
+            {
+              "source": "Al Jazeera",
+              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemVIUE8xUWJmUmNXQkJlcHlJalJFV3ptbkIyN1VQVzktT1NndF92VTZJNmhpekFPTWpFbFRmMlNOLUtKZC1kamE5QmU2OFNPQVJCSlc3bjdHTmhDMXFUWnhuNVdoa0ppanZ6aXZoZFFxcXlndkk2VWxVN2xEOEhaanNvSEt5YjI1STFzTjluVklyWEhmWGNsNGhqQXg4VXZEOTBsaXBJT2U1aWJnVGNFTNIBtgFBVV95cUxOVFJwXzNuMGVNbXd5WDNuT3FGSlZMbzZ1azZDV1l0bmVnVVFybDJ0YTRiRTRDSlozVGs4MUVaUG8wNDRIdG1jenk0RXBJa3g2bUFWcXJNMVNaTXVremQzbGhIQkIxN3lMTm41RzljTGhBTXY5eDdXbktTbmt6V1d4VWVqbDg3bVU0UGRheWVHcWxtczBLWkVZZlFhZnpmdVBRSmEzZXdTNWlMdVhwY0M2XzRSS1dUZw?oc=5"
+            },
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Tour bus crashes in Turkey, killing 23 people",
+          "feedTitle": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+          "summary": "A tour bus traveling to Georgia for New Year's celebrations plunged 50 meters down a slope in Turkey, killing at least 23 people and injuring 25 others. The vehicle went off a cliff during its journey. The crash represents a major transportation disaster in the region.",
           "source": "BBC",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+          "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
           "sources": [
             {
               "source": "BBC",
-              "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+              "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
             },
-            {
-              "source": "The Guardian",
-              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5"
-            },
-            {
-              "source": "Al Jazeera",
-              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Record El Niño drives global temperatures higher, ravages South America",
-          "feedTitle": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-          "summary": "Global temperatures continue to rise amid a record-breaking El Niño weather pattern causing widespread devastation across South America. The phenomenon has triggered deadly landslides in Ecuador and boat capsizings linked to flooding. The climatic event illustrates climate-related impacts on weather extremes and natural disasters.",
-          "source": "The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRW1jY3QyN1VJOTNxQ0hCdlBwejdMUzFBbUhqN0NoOUpIaFFoSHdna1ktc3dVNW9Ua0o5U3RDV0dXSEoyeXdrSFF2eUFEMVVDbjR0N183Sl9Id19zdWRaejBiTXNMVDR6ZTU4aHhkRDUtUDRKNTR4dVNFQi1zRExXcGhoRC1OX1E1c21YMlBUMEcyZllZWGJfMjJMR2FuR1V3TDBJZlFKUQ?oc=5",
-          "sources": [
-            {
-              "source": "The Guardian",
-              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRW1jY3QyN1VJOTNxQ0hCdlBwejdMUzFBbUhqN0NoOUpIaFFoSHdna1ktc3dVNW9Ua0o5U3RDV0dXSEoyeXdrSFF2eUFEMVVDbjR0N183Sl9Id19zdWRaejBiTXNMVDR6ZTU4aHhkRDUtUDRKNTR4dVNFQi1zRExXcGhoRC1OX1E1c21YMlBUMEcyZllZWGJfMjJMR2FuR1V3TDBJZlFKUQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "NHS relies on private ambulance firms for millions of 999 calls",
-          "feedTitle": "NHS has used private ambulance firms to respond to millions of 999 calls",
-          "summary": "An investigation by The Guardian found that the overstretched NHS ambulance service has contracted private firms to respond to millions of emergency 999 calls due to severe crew shortages. Politicians, unions, and campaigners warn the health service is \"dangerously dependent\" on for-profit providers. The reliance reflects systemic resource constraints within the public ambulance system.",
-          "source": "The Guardian",
-          "link": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
-          "sources": [
-            {
-              "source": "The Guardian",
-              "link": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls"
-            }
-          ]
-        },
-        {
-          "title": "Flydubai co-pilot faces trial for hijacking and terrorism charges",
-          "feedTitle": "Flydubai co-pilot faces trial after attacking captain with axe in 9/11-style suicide plot",
-          "summary": "A Flydubai co-pilot is set to stand trial in the UAE on hijacking and terrorism charges after allegedly attacking the captain with an axe in an attempted takeover. The incident was characterized as a 9/11-style suicide plot aimed at hijacking the aircraft. UAE authorities have pursued formal criminal charges in connection with the attack.",
-          "source": "NBC News",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYV9ZdWNBWk9LeUxIREloVGRYcmdxSTVONHcwMWxUNEk1ZjRnSy1NOUVHV0RzdWxBWmlBWV9qQlpKOXFrYmJJcGV1Q2RHQzhuWnpvSE05T0ZoZXNfaUkwNHZlVFpuM3ZMTVk4ZFZ2SmZFcmdQdElhM2lGbmNwWVp4V2dOYmVqZTlWSUJFVmIzbnRRMXZ1cjFzalM2VkN0djM0MDZncFRwMm96RFM0cXBsQ01VY01pT1U1UGJ6cXJTTQ?oc=5",
-          "sources": [
             {
               "source": "NBC News",
-              "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYV9ZdWNBWk9LeUxIREloVGRYcmdxSTVONHcwMWxUNEk1ZjRnSy1NOUVHV0RzdWxBWmlBWV9qQlpKOXFrYmJJcGV1Q2RHQzhuWnpvSE05T0ZoZXNfaUkwNHZlVFpuM3ZMTVk4ZFZ2SmZFcmdQdElhM2lGbmNwWVp4V2dOYmVqZTlWSUJFVmIzbnRRMXZ1cjFzalM2VkN0djM0MDZncFRwMm96RFM0cXBsQ01VY01pT1U1UGJ6cXJTTQ?oc=5"
-            },
-            {
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Report warns 2027 will challenge UK workers and households",
-          "feedTitle": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
-          "summary": "A report identifies 2027 as a challenging year for UK households and workers due to rising costs, persistent inflation, and advancing artificial intelligence. The convergence of economic pressures and technological disruption is expected to impact employment prospects. The assessment warns of difficult economic conditions ahead for British workers.",
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
-          "sources": [
-            {
-              "source": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss"
+              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbTNuR29jOTFmSHZaNzB2UF9XTGFUYjZxZy10UWlvMXp3UkltaUFFRkJoMkVsUnRuekdieWNmVXRqcU9pWVBHNGpodi1QSVBIQVZ0UXV4VkYyLWhJSW56cmpBRnlNekFIQU9XR0U5Sm1PTUU1azVwLXA5YlJqSnhUZDRZWHAxQm1ieVF2ZElldHBmakpwQm5FX3RQRjVLSXI5OVNMU1hCUnpxZw?oc=5"
             }
           ]
         }
@@ -232,101 +260,80 @@
     "india": {
       "items": [
         {
-          "title": "Heaviest Kashmir snowfall in decades kills 25 people",
-          "feedTitle": "Heaviest snowfall in decades kills 25 in Indian Kashmir, authorities say",
-          "summary": "Indian authorities report that the heaviest snowfall in decades has killed 25 people in Kashmir, triggering widespread disaster response efforts. The Army and Air Force intensified rescue operations in avalanche-hit areas including Ladakh's Minamarg. The extreme weather event represents a significant natural disaster in the region.",
+          "title": "Avalanche kills 65 in Kashmir amid severe snowfall",
+          "feedTitle": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+          "summary": "At least 65 people died in an avalanche in Indian Kashmir's Gurez Valley during the worst snowfall in decades. Around 65 people were feared dead in the Tulail avalanche tragedy, with snowbound villages in Gurez facing a humanitarian crisis. Kashmir has experienced successive avalanches in recent periods.",
           "source": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb1QwSHVEbHhWN0g3TnE3RWpOaEthM0ViYmpYNkxxOGJ6dFZ4RVFqQk91ek10UUx0bjNOZ2RaVDY4U3JQbVdLeWF0Ry1zY01mbWRlN1RtWmNqNWRYWkFDaFZBUjEyNENEZTNHVDFRLTVYb0xDRWJKUmR2aWxaOWVtaWtnYy15dGdFTThRNkFnU2U0amlLd09qclZ3NmJwdXJJQ3RBeEhRY0pSWUZ2WTJSRUJXZmpVZUY2V2lMNjRNZw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5",
           "sources": [
             {
               "source": "Reuters",
-              "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb1QwSHVEbHhWN0g3TnE3RWpOaEthM0ViYmpYNkxxOGJ6dFZ4RVFqQk91ek10UUx0bjNOZ2RaVDY4U3JQbVdLeWF0Ry1zY01mbWRlN1RtWmNqNWRYWkFDaFZBUjEyNENEZTNHVDFRLTVYb0xDRWJKUmR2aWxaOWVtaWtnYy15dGdFTThRNkFnU2U0amlLd09qclZ3NmJwdXJJQ3RBeEhRY0pSWUZ2WTJSRUJXZmpVZUY2V2lMNjRNZw?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5"
             },
             {
-              "source": "The New Indian Express",
-              "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLXNFTVNiSUloREQ2VFdkSnVzbVNFNnlqWkx2eHJBZVpDOEUweEM0NDNtWUZMMzV2cVlhYnhvRXExMWFMcmttZ2pJNVZuMWxPaGktY2JpSUgzUldGVUlZN0FoYk00ZkUyVktScEdxT3VVQnI4dzhUOEY0RTlEc2tDWTR2WFJGVzF6MzlXMERWWmVDNEFiWWhuNFF3Vk44Zmt1aUxvNlltczZfVS12UlBfbXhreS1sQTB0QnFzVkVlZkotZXVBekHSAdMBQVVfeXFMUDlrU3B0azY5UmVtU3N1QWNRbFNxOFhPU3REekxuSWoxa2djdUl5WERvNElySkZqUkVxQXRUWnVJRUY4VjhucFRhS2RxVDFrTEtaOHZSek1lRVp3WGk3Nkl4bGNpN2c2UnQzdnVFRGNNYkRWclFtYnFsdHpPNEc3ZE8tRnRIdEJzLTVaYUZ4OFdCVGJ4R3k5dXhaU01oc00zeElCQTBramNVaFFhb0ZabnVSNTAtanI2OW1Sd2JrSVpNdjJ1ZldZS21CSWRBNWVWS3dEbw?oc=5"
+              "source": "The Hindu",
+              "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece"
             }
           ]
         },
         {
-          "title": "India launches first overseas lithium exploration in Argentina",
-          "feedTitle": "India launches first overseas lithium exploration project in Argentina",
-          "summary": "India has launched its first lithium exploration project outside its borders, located in Argentina. The initiative represents India's effort to secure access to critical minerals needed for battery production and clean energy transition. The project reflects India's strategic approach to resource security.",
-          "source": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeUFpX3lBNkk5SGFLb0lOV3NjMlJ3SERidzJXZkNuWTJOMmNEbWVTRDB5Um5RQnFfeC1RaUZ6Mm9qVHYyUHVtWTZGd3JCTVVxZ1ZxSkhoUFRBRU1DZmdxbnM0S3d0SG9MMVRHZk5iSWg4TVpzSGxNek5nOU1kSGw4VjFQcFVreHFTeVBSTC1pSVpwUjZORHhsR3NjVXNOQkdDMWlqT2l2cDBnejV3c2JZLWNRd3RKTHRCem5LYkw2Y1BHV2hpaEVNZHNLcEgwVWVEREZGRFBYMmNHYndpeVR1WjJwcmJvZVdUOHVYS9IB8gFBVV95cUxPUlBjdk9GeHhjVDY5QTdkUEJnc0xOQkl5LTBpeHpza0JMTkh3SWlOQVc1MmpXcTB2QTlDa0JWV3RqZGF2c3JueGxqdkNpRWhVaWRJdUV2X0NsRlVmUnExVTl2X3Y1RktTMXFZQVhyUm5nejE0R2hkTzZFNnBtU0ZRLXJOR0ZULXI4WTJCMm01bU4ybkNNTFlzekhWeGJCYXpIQjB1WVdSeEdPd0Z6Ynl6a0EwaG9yZURkdWtMYmVYZ3hmTFlBQ29XNUJScFNwMnFoOG9WWGd1OVBrb0JGc0hqelZ2cHI3aXZOTHp5a2V0WHN2UQ?oc=5",
+          "title": "India delays UPI market-share cap for payment apps",
+          "feedTitle": "India delays UPI market-share cap, easing path for PhonePe, Google Pay",
+          "summary": "India postponed implementing a market-share cap on UPI (Unified Payments Interface) platforms, easing restrictions on digital payment services. The delay benefits companies like PhonePe and Google Pay by allowing them to continue competing without the proposed cap. The decision removes a regulatory hurdle for major payment providers.",
+          "source": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTUtuenNTd3V4di1oRlJHTmwzenpkeFdmMXFCWlR6V2JFTGV0bmxLTFZxNXQyZGZwMFJnZE9aai1wYjVMZ2RfalRTdXEyamRyNjdnby0zeEFxcksxUndhYXB5d1JXQmZub3NWR1h5TTJwVWp0aXRSdXhyV19UcFU2dmJOazRyYlZUMjlxdXN1T3hnTjRCaWFuRUFwYzNQbFd5NEVnZ3Fxc3F6U2xwOF9yNTlR?oc=5",
           "sources": [
             {
-              "source": "The Times of India",
-              "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeUFpX3lBNkk5SGFLb0lOV3NjMlJ3SERidzJXZkNuWTJOMmNEbWVTRDB5Um5RQnFfeC1RaUZ6Mm9qVHYyUHVtWTZGd3JCTVVxZ1ZxSkhoUFRBRU1DZmdxbnM0S3d0SG9MMVRHZk5iSWg4TVpzSGxNek5nOU1kSGw4VjFQcFVreHFTeVBSTC1pSVpwUjZORHhsR3NjVXNOQkdDMWlqT2l2cDBnejV3c2JZLWNRd3RKTHRCem5LYkw2Y1BHV2hpaEVNZHNLcEgwVWVEREZGRFBYMmNHYndpeVR1WjJwcmJvZVdUOHVYS9IB8gFBVV95cUxPUlBjdk9GeHhjVDY5QTdkUEJnc0xOQkl5LTBpeHpza0JMTkh3SWlOQVc1MmpXcTB2QTlDa0JWV3RqZGF2c3JueGxqdkNpRWhVaWRJdUV2X0NsRlVmUnExVTl2X3Y1RktTMXFZQVhyUm5nejE0R2hkTzZFNnBtU0ZRLXJOR0ZULXI4WTJCMm01bU4ybkNNTFlzekhWeGJCYXpIQjB1WVdSeEdPd0Z6Ynl6a0EwaG9yZURkdWtMYmVYZ3hmTFlBQ29XNUJScFNwMnFoOG9WWGd1OVBrb0JGc0hqelZ2cHI3aXZOTHp5a2V0WHN2UQ?oc=5"
+              "source": "Reuters",
+              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTUtuenNTd3V4di1oRlJHTmwzenpkeFdmMXFCWlR6V2JFTGV0bmxLTFZxNXQyZGZwMFJnZE9aai1wYjVMZ2RfalRTdXEyamRyNjdnby0zeEFxcksxUndhYXB5d1JXQmZub3NWR1h5TTJwVWp0aXRSdXhyV19UcFU2dmJOazRyYlZUMjlxdXN1T3hnTjRCaWFuRUFwYzNQbFd5NEVnZ3Fxc3F6U2xwOF9yNTlR?oc=5"
             }
           ]
         },
         {
-          "title": "Pavan Kapoor takes charge as India's foreign secretary",
-          "feedTitle": "Who is Pavan Kapoor? India's new foreign secretary takes charge, succeeds Vikram Misri",
-          "summary": "Pavan Kapoor has assumed office as India's new Foreign Secretary, succeeding Vikram Misri. Kapoor is recognized as a diplomat involved in India's key strategic engagements. The transition marks a leadership change in India's foreign affairs bureaucracy.",
-          "source": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUHZXWDRLZmNmSEpHSVM1d2duV3RNNDl2ODgwYmJ5bHh2S1Jsb21fZzAyb0NaUlZVV3hFa0JHejdoTDhqeVpUQlgwTHotWTJGZEYtU1gtampTQWJUcHRobm1oYWp3ZHZfelZhTWdkeG02WU5JWm1yamI2U1hFaVhWa0EydWtuMFFWc29IM2NuamZYaldSWEhMemVYZzJxNWIzWV9HVnNKcmg4amMzZldzRFc0UXo2Z1Q4elFWVVVBM1VndlRPY2NVcVRxN2ZYRl9ZdDhyUTBnTkhiMjd6eWduV3J2YTdwdw?oc=5",
+          "title": "Cyberattacks threaten India's banking system stability",
+          "feedTitle": "Cyberattacks put India’s banking system on edge as RBI flags emerging risks",
+          "summary": "Cyberattacks are putting India's banking system on heightened alert as regulators flag emerging security risks. The Reserve Bank of India has identified growing cyber threats targeting financial institutions. The incidents highlight vulnerabilities in the country's banking infrastructure.",
+          "source": "The Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTW5NZU1zamJ2dUxISXN5MXdJTlFkV2cwTVB5blZzZzB6RkRIS2VGd3FyN296dEp0Zzh4TWhweW8zRWJFVWNuVURLdTZEbTJ6cmdWS2pBcjFfMk1oX3Rwc3VNaTRfRXdZdXFsdmREbm5NZDQ3OXltbVNxVm03ZURReXFMSGE5Mk5ydW1pZlJuZ0I5Vk83blRlUmpoUGh3Y3VzN3hjZmdjTzlCUTVaaHZLeGVWMV_SAbsBQVVfeXFMT0t0UDVUdTNwM0dHNVFhMm9qeFQyaGVpRmZFOEZXczN0c3Y0NFBkd3dEVU1ZbG00ak5uaFZLMTZFYnNJUGhNYXlteVNLak14TjQ1V1dqNzZhZU9hQW5oY3lsU1FvUm11R1AzOEg3VGxQNXlsRlNpemVoNnVFaTBDYlpFMFpGaldWMzFxU3c1cHA3N0cxc2VlLU85aTBKeFJpMkxPalJJYWN0bHNCT0ZyZjFSdDVZZTIwSGsxZw?oc=5",
           "sources": [
             {
-              "source": "The Times of India",
-              "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUHZXWDRLZmNmSEpHSVM1d2duV3RNNDl2ODgwYmJ5bHh2S1Jsb21fZzAyb0NaUlZVV3hFa0JHejdoTDhqeVpUQlgwTHotWTJGZEYtU1gtampTQWJUcHRobm1oYWp3ZHZfelZhTWdkeG02WU5JWm1yamI2U1hFaVhWa0EydWtuMFFWc29IM2NuamZYaldSWEhMemVYZzJxNWIzWV9HVnNKcmg4amMzZldzRFc0UXo2Z1Q4elFWVVVBM1VndlRPY2NVcVRxN2ZYRl9ZdDhyUTBnTkhiMjd6eWduV3J2YTdwdw?oc=5"
+              "source": "The Indian Express",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTW5NZU1zamJ2dUxISXN5MXdJTlFkV2cwTVB5blZzZzB6RkRIS2VGd3FyN296dEp0Zzh4TWhweW8zRWJFVWNuVURLdTZEbTJ6cmdWS2pBcjFfMk1oX3Rwc3VNaTRfRXdZdXFsdmREbm5NZDQ3OXltbVNxVm03ZURReXFMSGE5Mk5ydW1pZlJuZ0I5Vk83blRlUmpoUGh3Y3VzN3hjZmdjTzlCUTVaaHZLeGVWMV_SAbsBQVVfeXFMT0t0UDVUdTNwM0dHNVFhMm9qeFQyaGVpRmZFOEZXczN0c3Y0NFBkd3dEVU1ZbG00ak5uaFZLMTZFYnNJUGhNYXlteVNLak14TjQ1V1dqNzZhZU9hQW5oY3lsU1FvUm11R1AzOEg3VGxQNXlsRlNpemVoNnVFaTBDYlpFMFpGaldWMzFxU3c1cHA3N0cxc2VlLU85aTBKeFJpMkxPalJJYWN0bHNCT0ZyZjFSdDVZZTIwSGsxZw?oc=5"
             }
           ]
         },
         {
-          "title": "Andhra student found murdered in JNU hostel room",
-          "feedTitle": "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
-          "summary": "An Andhra Pradesh student was discovered dead in a JNU hostel room after attending a movie and returning alone. No weapon was recovered at the scene. Police have registered a murder case and are investigating the circumstances, with reports indicating potential tensions between the student and roommates.",
+          "title": "JNU student sought room change before murder",
+          "feedTitle": "Murdered JNU student sought room change a day before death; kin say he had not complained about roommate",
+          "summary": "A murdered JNU student requested a room change one day before his death, according to reports. His family has stated that he had not previously lodged complaints about his roommate. The timing of the room-change request raises questions about potential tensions in the shared accommodation.",
           "source": "The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQejlkcUZySkt6UlI2cnVaTC1GTy1jMXpqV2xJNTY0cDhMSXc4RVJhb1NsT29BSnFnUUR5c21TLU5wbDlpdW54cUpPcTZaRFhpYTJIemdoMjd3Y3RPanlZbTdYc2tKOXp1RWZYbzh5dF9VdW5tY0g1MzhoMElfYkNTMjNYRFNSRC1FNUt4Mml4RTlzY1hlTzloTVlYU1F2YXM1cTlVSHgyb3Fxa24yOWlCTlp5MTJvclNjYzhjSHpvbEhPVlVIRFlLNkMzZmhEbkV3TTdsLUREZFTSAd8BQVVfeXFMTWdkSDRLcllQZ2V6U29GTlM0SERCWUpIa2lCeEFFV3NRajdsdzF3aHZia3AzZzhESmhhbGZvX3ZnVERDNWhsdjJ1WTdFT3ZIN0dtRjhPSE1jYlRCNzlUVkJoaWhfcHVEMHlDbGxDVklyZDFIVVBLci1pbzNNRFFXQk80QWpyT2Z5S0JrZ1NPVVF2TUo5RVZEd0VTSHBaY3M0OHMxbkxHU0NJc2U5cjcyOTBUQTRxQzRHYUtxbnlYX1JqX05uZzcxVjE2VGdvbHluMThkRU5jSEVYSmprV3pIaw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQM1R1X2VTaktRVEdSal9SNksycHhlcmZaajVsaG96WmQ0QUpJTDAyd0ZwS3VYTXdzeXNLY3M3eHpuSXJsUjdkQU5RUXpvTi00MVloQTZ1NFpUYURJMFlVM0VyRTFIR2tBUTdZVC1DV1NULVpReWxjMVRSVlNpZFlGOVVGRmdIODFOU3R4S29DMjQyTk5ycnlnM3B5ajJQZHZFZG5MQktaOHRmbjk2aTBnMXZKZXItUmJNaFhxVjVJbDFaVjcxS1JiNEdLY3oxMkdPVXY4b3RrbXNzUlo2aHN0MmZla3RPNDB1T3fSAfABQVVfeXFMT0lYR1pZTEhybnNpRHZQMExKX2RpX1FNbHgwQUVVc2xvaExiR3I4ZTNuWFdhRG1fd1RYZW1fbFVLRHhrOGhtT2l5UGtlc3JKWTZadjc5dUE4S2JiNm0xaklXSnVhUjBMelZTTENEdEwwZEloWTJKTF95bG1LUm41Z1QyeGVSMnptVTJmTW42MlZhZExHSHhoM0YtQl9hcFpxdTBUNzJLR0pybzM3c0xCVFR6NW9WeDNnaUlMMmxDTG5IVXdqV3ZlMFZ2bnZuYlBaRlptNGIwMUgwd2YxcDVEQTA2VVdBMXcyN2dLWmdkLXlK?oc=5",
           "sources": [
             {
               "source": "The Hindu",
-              "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQejlkcUZySkt6UlI2cnVaTC1GTy1jMXpqV2xJNTY0cDhMSXc4RVJhb1NsT29BSnFnUUR5c21TLU5wbDlpdW54cUpPcTZaRFhpYTJIemdoMjd3Y3RPanlZbTdYc2tKOXp1RWZYbzh5dF9VdW5tY0g1MzhoMElfYkNTMjNYRFNSRC1FNUt4Mml4RTlzY1hlTzloTVlYU1F2YXM1cTlVSHgyb3Fxa24yOWlCTlp5MTJvclNjYzhjSHpvbEhPVlVIRFlLNkMzZmhEbkV3TTdsLUREZFTSAd8BQVVfeXFMTWdkSDRLcllQZ2V6U29GTlM0SERCWUpIa2lCeEFFV3NRajdsdzF3aHZia3AzZzhESmhhbGZvX3ZnVERDNWhsdjJ1WTdFT3ZIN0dtRjhPSE1jYlRCNzlUVkJoaWhfcHVEMHlDbGxDVklyZDFIVVBLci1pbzNNRFFXQk80QWpyT2Z5S0JrZ1NPVVF2TUo5RVZEd0VTSHBaY3M0OHMxbkxHU0NJc2U5cjcyOTBUQTRxQzRHYUtxbnlYX1JqX05uZzcxVjE2VGdvbHluMThkRU5jSEVYSmprV3pIaw?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQM1R1X2VTaktRVEdSal9SNksycHhlcmZaajVsaG96WmQ0QUpJTDAyd0ZwS3VYTXdzeXNLY3M3eHpuSXJsUjdkQU5RUXpvTi00MVloQTZ1NFpUYURJMFlVM0VyRTFIR2tBUTdZVC1DV1NULVpReWxjMVRSVlNpZFlGOVVGRmdIODFOU3R4S29DMjQyTk5ycnlnM3B5ajJQZHZFZG5MQktaOHRmbjk2aTBnMXZKZXItUmJNaFhxVjVJbDFaVjcxS1JiNEdLY3oxMkdPVXY4b3RrbXNzUlo2aHN0MmZla3RPNDB1T3fSAfABQVVfeXFMT0lYR1pZTEhybnNpRHZQMExKX2RpX1FNbHgwQUVVc2xvaExiR3I4ZTNuWFdhRG1fd1RYZW1fbFVLRHhrOGhtT2l5UGtlc3JKWTZadjc5dUE4S2JiNm0xaklXSnVhUjBMelZTTENEdEwwZEloWTJKTF95bG1LUm41Z1QyeGVSMnptVTJmTW42MlZhZExHSHhoM0YtQl9hcFpxdTBUNzJLR0pybzM3c0xCVFR6NW9WeDNnaUlMMmxDTG5IVXdqV3ZlMFZ2bnZuYlBaRlptNGIwMUgwd2YxcDVEQTA2VVdBMXcyN2dLWmdkLXlK?oc=5"
             }
           ]
         },
         {
-          "title": "Indian airline SpiceJet extends flight suspensions",
-          "feedTitle": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
-          "summary": "SpiceJet has extended its flight suspensions as the airline continues to face deepening financial difficulties. The extended grounding reflects ongoing cash flow challenges affecting the carrier's operations.",
-          "source": "Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMlV0UUZFb2JNaFlncy16OXp2b3NJS2pIWVZFTXI5OERDbDFWR1FyX2hJODRZMm9WSVFveG42UHVPZGNjMTFmQmc3dVVvOHFLOW1Jd09DaWJSblZMUUdoZEhUa3JhTWo1V2J2alFzWGxpLXJNa2dINmRyZU1EWjRFbzBKdUF5UXZvY2x2Z05YOTktcEdLQXF6ODBydzBJWjQtV05LZF9tLTVxbW1PdDhoWDdwR1F1WTRI0gG-AUFVX3lxTFBHUlhGRjFBRDB1U2VnR3dPbGhQLUJPNG1ZbElzY2hTelRrbjlySGxlWnNwczB3U0xJaThESDNoalY2bHhUZVBkbWtEckJpR0FvRW55UFo3emlSRGNpLUxOZUpIYTJRWXdvb015WDFzelhPVlhvZE9HS2RGZzM4TnNrd21nYTVzMFN3aDZpcWxqTDNMU1VpRF9Yd0x6NkVxRm1uU29vSnF5aGR0Y0pIZWJjX0hPb1BtYnk4NldIY1E?oc=5",
+          "title": "Haryana Governor Ashim Kumar Ghosh removed from office",
+          "feedTitle": "Haryana Governor Ashim Kumar Ghosh ‘ceases to hold office’, says Rashtrapati Bhavan",
+          "summary": "Haryana Governor Ashim Kumar Ghosh has ceased to hold office, according to an announcement from Rashtrapati Bhavan. No reason was cited for the removal. Gulab Chand Kataria has been given charge of the position.",
+          "source": "The Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeER4QkdGZjNoOWFySWV3c0F2MHdsemVvaUhBNmRkQU1zQVA4OXNHRmxIQVBKNkg3RkdRWW5kMXVrWDRRWjc4VFJab0E3R1I4UFlsaWNxamVxMTFzQjBxMkJ1ZHljSV8xY1Z6N0hiMnRrUWNtYmtwYW43amRNZDN1LVdhenNRTmJCQXZ5VDN6eXoyN3YycnpISVRVUmNZdXdNT2x6bGRlbENfWnV6M0tSb0pRV01ZN0ZLYm9tT3czSGVBdWhhaUFfYWdld0NCWU1wc1VycGtVb3BFNXZYTkUyZGdvZGJZaXh6emtSLdIB8wFBVV95cUxNRXdVSFd4ZW1vYmp0NVJiOXN4ZjlVT2lGLVpETFp3TThwX3JRZFAzWUpXekZ0Ylk0ZndmQzNtOThIbldNbUtRZk1KZ2dIMThuUWN2V1dDdUh3X21rdXlCbUU2ODhkRWdObl9WZXNUWlhpSGtPNUpQMVlDRjFyMnE3SkpRTUt1Qk5nNVdKel9MYlZkcU54YnVlVXZ6aWJSbGtQMnJJU3BJVkwwbEZKdVR0UDh3V28wQ2dfNGlFTnVobmQtWnNfOHhjWXZTWU1KcndmVU9RcEd3T0luS1ZweHdUajlTS2kwd1ZHRU83UXhYblRkS3M?oc=5",
           "sources": [
             {
-              "source": "Al Jazeera",
-              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMlV0UUZFb2JNaFlncy16OXp2b3NJS2pIWVZFTXI5OERDbDFWR1FyX2hJODRZMm9WSVFveG42UHVPZGNjMTFmQmc3dVVvOHFLOW1Jd09DaWJSblZMUUdoZEhUa3JhTWo1V2J2alFzWGxpLXJNa2dINmRyZU1EWjRFbzBKdUF5UXZvY2x2Z05YOTktcEdLQXF6ODBydzBJWjQtV05LZF9tLTVxbW1PdDhoWDdwR1F1WTRI0gG-AUFVX3lxTFBHUlhGRjFBRDB1U2VnR3dPbGhQLUJPNG1ZbElzY2hTelRrbjlySGxlWnNwczB3U0xJaThESDNoalY2bHhUZVBkbWtEckJpR0FvRW55UFo3emlSRGNpLUxOZUpIYTJRWXdvb015WDFzelhPVlhvZE9HS2RGZzM4TnNrd21nYTVzMFN3aDZpcWxqTDNMU1VpRF9Yd0x6NkVxRm1uU29vSnF5aGR0Y0pIZWJjX0hPb1BtYnk4NldIY1E?oc=5"
+              "source": "The Indian Express",
+              "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeER4QkdGZjNoOWFySWV3c0F2MHdsemVvaUhBNmRkQU1zQVA4OXNHRmxIQVBKNkg3RkdRWW5kMXVrWDRRWjc4VFJab0E3R1I4UFlsaWNxamVxMTFzQjBxMkJ1ZHljSV8xY1Z6N0hiMnRrUWNtYmtwYW43amRNZDN1LVdhenNRTmJCQXZ5VDN6eXoyN3YycnpISVRVUmNZdXdNT2x6bGRlbENfWnV6M0tSb0pRV01ZN0ZLYm9tT3czSGVBdWhhaUFfYWdld0NCWU1wc1VycGtVb3BFNXZYTkUyZGdvZGJZaXh6emtSLdIB8wFBVV95cUxNRXdVSFd4ZW1vYmp0NVJiOXN4ZjlVT2lGLVpETFp3TThwX3JRZFAzWUpXekZ0Ylk0ZndmQzNtOThIbldNbUtRZk1KZ2dIMThuUWN2V1dDdUh3X21rdXlCbUU2ODhkRWdObl9WZXNUWlhpSGtPNUpQMVlDRjFyMnE3SkpRTUt1Qk5nNVdKel9MYlZkcU54YnVlVXZ6aWJSbGtQMnJJU3BJVkwwbEZKdVR0UDh3V28wQ2dfNGlFTnVobmQtWnNfOHhjWXZTWU1KcndmVU9RcEd3T0luS1ZweHdUajlTS2kwd1ZHRU83UXhYblRkS3M?oc=5"
             }
           ]
         }
       ],
       "immigration": [
         {
-          "title": "Indian-origin CEO admits to visa fraud scheme",
-          "feedTitle": "Indian-origin Silicon Valley CEO admits to $5.6 million H-1B visa fraud in US",
-          "summary": "An Indian-origin Silicon Valley CEO admitted to a $5.6 million H-1B visa fraud scheme involving 85 fraudulent applications. The executive pleaded guilty to orchestrating the illegal immigration benefits fraud in US courts.",
-          "source": "Gulf News",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkYyTUQwS1hsSDRXT2ExekQxSWE0V0tMRXIzTk50TVhHVFFCdThDeUIwa0tQNzZxa2QzdVZrRUwwRkZiMlNpd2dPR21oSF80azdzTlhmZW9WdHE3aGFZYU04eHJQRmVEZUxBRTctSUZpOTJIWDFlWGdDVVRZTzRkVUVkWTdFRUN2cE5ySVlUeUFZN3ZNbkRBRlNUeEVSYzFUMDVDVl9pMWFLSEhhTU1yY3lfU01uUW52dHJLZE5BejTSAdMBQVVfeXFMTTlBOVNJVDV1MXZOZ1d1YnBzRDRFcWpsS2NuLVNCdGtoYnJjRzRvdDYzMTVsN0RwSnpPS3Q5OE1zVklGd25MQlZJR2xmeUVhMVBzLUZWX2U5N0VUUTR2M2drdTdWVzFMc002YjNyOE41T0hIYms3dG9IYV84WVU3RHZyVkYtbW92LVBzLXBCSjJFWmlUeWg0MXUySTg5VE13RnlLWVFPQTF1LVU5SUJ2NXhyWjNZRjlNYTNmMjh3d291cjM2N2RUR0tYWFQ3MG5RRnF1UQ?oc=5",
-          "sources": [
-            {
-              "source": "Gulf News",
-              "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkYyTUQwS1hsSDRXT2ExekQxSWE0V0tMRXIzTk50TVhHVFFCdThDeUIwa0tQNzZxa2QzdVZrRUwwRkZiMlNpd2dPR21oSF80azdzTlhmZW9WdHE3aGFZYU04eHJQRmVEZUxBRTctSUZpOTJIWDFlWGdDVVRZTzRkVUVkWTdFRUN2cE5ySVlUeUFZN3ZNbkRBRlNUeEVSYzFUMDVDVl9pMWFLSEhhTU1yY3lfU01uUW52dHJLZE5BejTSAdMBQVVfeXFMTTlBOVNJVDV1MXZOZ1d1YnBzRDRFcWpsS2NuLVNCdGtoYnJjRzRvdDYzMTVsN0RwSnpPS3Q5OE1zVklGd25MQlZJR2xmeUVhMVBzLUZWX2U5N0VUUTR2M2drdTdWVzFMc002YjNyOE41T0hIYms3dG9IYV84WVU3RHZyVkYtbW92LVBzLXBCSjJFWmlUeWg0MXUySTg5VE13RnlLWVFPQTF1LVU5SUJ2NXhyWjNZRjlNYTNmMjh3d291cjM2N2RUR0tYWFQ3MG5RRnF1UQ?oc=5"
-            },
-            {
-              "source": "The American Bazaar",
-              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONlJ0ejZfaHhaUmUwYjlJUWRsV3NXNzB3bE5ad1RWZXBwaG1FeUwydktfUy1QTTZ4bFdQUnZLZUFyQWVxSGlsSzBzeGJ0QWMzblNHbTl3NHBXdW5LRnFwRGVDSjhEbnZuMFVOVWVyQjRiMHA1cjY5X2c0cmVkTThlOWZuNG44anU3MmNnQzVVcVVXbU04bk4zMVRJRXRzMUZrVlFmRHdxUQ?oc=5"
-            },
-            {
-              "source": "Firstpost",
-              "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcWxNQU4xeWoxZ1Iwd1Rxb3FtWGpKMGdEclVxcE1UUTh5WDV4SVA1a0ZNUjhkTjJPUU9GVXM5Wndvb1ZCV2w4MzFiVWtJUV8zd3Bock14RklJcGE4cEFGNHZIRW55Vmh4bExab2FxOS1NM3NkNnowYlI1akR1WHYwcGlwa1dvbmJoNUczeXBLamtuOXhVdkZIOVBCY0xCQm9FOENQNlFGTU1Qc2swMU9HakFkU3BoX3M2WFZmZUdQQUY5ZGJjd3VpYzBsdFdCakJmOUdJ0gHYAUFVX3lxTFA0RUZSZXJhcWhiWnI2M1pjdVFkR2dlWmlkdWd6U29GYy1FRDdLN1RyeUlENTNlNGhQWWlNemZia1JJbVp3R1JzTmVKUUg3M2taVEZoemRCenVYa1p0V1FNVVVJYVZvLVlobnZCcGhLY2JJcU5WUzB4MGpxZ3FhMGlXV2lVQVRkNDVITFd4QkRhZVV5YnpaUW8wLV9lWFp6M3RtNFRCZU9FYVl2NWZOUy1PQVpjQTJXd3BUMlI4NHBzOGtWSmZMblB2el9MU1BfU2F6V3F3V1UtUg?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "January 2027 Visa Bulletin shows employment-based advances",
+          "title": "EB-2 visa priority date advances nine months",
           "feedTitle": "January 2027 Visa Bulletin: EB-2 Final Action Date Advances Nine Months, No Employment-Based Date Retrogresses",
-          "summary": "The January 2027 Visa Bulletin reported significant advances in employment-based immigration dates, with EB-2 Final Action Date advancing nine months. USCIS began accepting dates for filing, and no employment-based category experienced retrogression in the period.",
+          "summary": "The January 2027 Visa Bulletin shows employment-based green card priority dates advancing significantly, with EB-2 final action dates moving forward nine months. No employment-based visa category experienced retrogression in the latest bulletin. These changes, finalized and in effect, improve processing timelines for affected applicants.",
           "source": "The National Law Review",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNktUMWtkdnY3T3NjbTdsNGJRd0NEb3dXT3R3MjQ5akowakdueWVEMmFYRFQ3bnhWMm1HVjZmOTFqeHZ3SmZxelBWSTYzOXg4aDBlUmtNZTVpRlllUTdfbVhfLUdCWVpCazB0bFVlMHdETDNvcUJKVVVBd1BQNDlpdkxSVmEwYlR1YjVtNUo3N2huRldfOFUyTmh5b2s0Sk96MmM4N1E2RE9Ed9IBrwFBVV95cUxNVUFlcEx6TmlTZjJnVUVIZ3VMU19PckdLTUNvU3FjdjctejRMOXduRjN1MzdFaktuSkhfNkFVR1Z3TVhBMFZFU3VBTDgyMENBYV9NeHg5cUxuS3VyNURXcU1Vay1kMGJvWjBlQXl4NzYtNHFvejY2M2owS3BwTDktSkNjNUxtWkNjcmZMTkV4d0VLMC1vUHdnV2RQN0JEbndNWGEyRVh1MExlaEhVU05B?oc=5",
           "sources": [
@@ -335,29 +342,46 @@
               "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNktUMWtkdnY3T3NjbTdsNGJRd0NEb3dXT3R3MjQ5akowakdueWVEMmFYRFQ3bnhWMm1HVjZmOTFqeHZ3SmZxelBWSTYzOXg4aDBlUmtNZTVpRlllUTdfbVhfLUdCWVpCazB0bFVlMHdETDNvcUJKVVVBd1BQNDlpdkxSVmEwYlR1YjVtNUo3N2huRldfOFUyTmh5b2s0Sk96MmM4N1E2RE9Ed9IBrwFBVV95cUxNVUFlcEx6TmlTZjJnVUVIZ3VMU19PckdLTUNvU3FjdjctejRMOXduRjN1MzdFaktuSkhfNkFVR1Z3TVhBMFZFU3VBTDgyMENBYV9NeHg5cUxuS3VyNURXcU1Vay1kMGJvWjBlQXl4NzYtNHFvejY2M2owS3BwTDktSkNjNUxtWkNjcmZMTkV4d0VLMC1vUHdnV2RQN0JEbndNWGEyRVh1MExlaEhVU05B?oc=5"
             },
             {
-              "source": "Fragomen",
-              "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVW9XVDJKZld5SVJLZkNoTFU1cW15bUs0MEdabDR4dklyOXY4UmljZkRKRGNiWUtKUVFQWXRPUEpQbWJGODlDQU05WW5hT2ZtdjhfTktvTWR3eHE0R0xwNzJQVmNaNjFHaExiSGNNVU9OV2xZRXdsT1RPZjhTd3BpckRwSldLdmRVT0NSeF84T2YtbHAzdF9ydjk0MGVuRDR1Vk5JUWVMSm1wT3RZRlRLTloxc3o1VnRVRlBPYkhLcndqWUhSVV9IMzNVU1RhMlVPeUtLZkxyQkhqSmdycTVkeU42NmhndjF2czJHVlJyVmNYS0gwdmEzLWc1MXdnbm1tNHM2WWdaVkF1N0tqMnl3?oc=5"
+              "source": "재경일보",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13cVU1V1JMdzRDVXBHTDByNHJaNTFsTVpKZE5qai1LXy05aVJQSElwMXI4SVJ5OWNfcTlIRnpmV0hzRGpteVozODBJTFBkMGRxdDVCY1NsTUhFNm1FWWNraEZn?oc=5"
+            },
+            {
+              "source": "Ogletree",
+              "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTXRMeWZ3Skx0MkNuUkNQaEpXNXJiYWI4Z2M2ZjEwMUxiMndOa0V4NmtwalBfak1rd0l6ZWdHdE1BVXhWNjhxblRKaWM1b3VzOS05ZGVNTmx1SVdNbmp3dDEtNUM0Yk02WGk3OXpsR3I1ZGxsZUtKaEU0WEpOazgyWXpyQmdYX09QcXdrQnV0ZHJEbWNwb2VUaUJqbFRsNENaRlZ3eUVLRGF6bEhTaDI5cmFtNHNhMkdTQ2pCd04wdjE0UVMtMTVMRWFrYWJQZzNwSVVYN2tydw?oc=5"
             }
           ]
         },
         {
-          "title": "ICE arrests couple at green card interview",
-          "feedTitle": "A Centereach couple attended their green card interview just before Christmas. ICE arrested them.",
-          "summary": "Immigration and Customs Enforcement arrested a married couple from Centereach shortly after they attended their green card interview just before Christmas. The couple, described as hospital workers, were detained in separate states according to union reports.",
-          "source": "Newsday",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tajBEUTJQZ004UkhfMVU0Y09QT1ZQM2I0WTJfNDBwRUdWV1BoV2cxLTRSUm5Hc09wN1dSbWM2X2Q3VGpzSU9ZWXpPU1FNcmVidnc5ekhyc1FSdlVYU2xHVDZyWVZ2Nkk3d3RJaFVwelNxN1g1SlYxVjZaZkc?oc=5",
+          "title": "H-1B visa denials rise in the United States",
+          "feedTitle": "H-1B denials rise in the US: Why Indian workers could face tougher extensions and job switches",
+          "summary": "H-1B visa denials are increasing in the US, creating challenges for Indian workers and others seeking visa extensions and job switches. The proposed 2026 H-1B rule changes are expected to impose tougher scrutiny on applications. This trend suggests stricter immigration enforcement ahead.",
+          "source": "The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOb3dOUDktYlc4NC01LTdZSzN5ZEtLSjBlTXI4Q3NuOXVVeTN5eXQ2bTRnSy1RVHAzb2xqaXk5NFkteWFYZmpoMVJLRHRTdVpnMmJ5Vm1VZUpZQzVGQVpFbXVjTm9JRTEyMmhLeUJiNEVFbklwZVhyeG5XaDI2Rk5iV29HTkJIYnZRUC0teEdtMWpqQnA0OFJKZWxfYkdWUlJjcklQUzYwM3d2UGJQcUpUN2t3dUJDS2tUVW1lMlVwbTNxTXI5UVhGZHBJbHhKZmR1STEybkJ6RWVBQlhWS3VVUUNRSlR6RXF0ZXhhNdIB8gFBVV95cUxNamhTSlc0UzVlSTlNMWR0RVRuQjFoR2lxRF90RnNBUUk3cHMyd201Y2V5NHJjYUgza05NcmFvQWdFYm1QTEp2bDFTX3Y4d3BzOFpzS1gxekgyQUpsV2xGWHZfY1RnbWstS0l1ckZ3bkRYZVRTNjh6cXM3bnMxSUFXdjdrVnBsMDlOc0Z3c0ZCOG9naHhUdUF6MHRoMzdjS3IyOUg2c2tBLUZOTTktMlBLZ2p6X3NfcWZmMk01YlNyN3Y0WGpsdklRZm1RaDBVelhkbHlxZTBCM21xWUdJdU5nbWNUVmJwaXF2SzRIOFppTDc2QQ?oc=5",
           "sources": [
             {
-              "source": "Newsday",
-              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tajBEUTJQZ004UkhfMVU0Y09QT1ZQM2I0WTJfNDBwRUdWV1BoV2cxLTRSUm5Hc09wN1dSbWM2X2Q3VGpzSU9ZWXpPU1FNcmVidnc5ekhyc1FSdlVYU2xHVDZyWVZ2Nkk3d3RJaFVwelNxN1g1SlYxVjZaZkc?oc=5"
+              "source": "The Economic Times",
+              "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOb3dOUDktYlc4NC01LTdZSzN5ZEtLSjBlTXI4Q3NuOXVVeTN5eXQ2bTRnSy1RVHAzb2xqaXk5NFkteWFYZmpoMVJLRHRTdVpnMmJ5Vm1VZUpZQzVGQVpFbXVjTm9JRTEyMmhLeUJiNEVFbklwZVhyeG5XaDI2Rk5iV29HTkJIYnZRUC0teEdtMWpqQnA0OFJKZWxfYkdWUlJjcklQUzYwM3d2UGJQcUpUN2t3dUJDS2tUVW1lMlVwbTNxTXI5UVhGZHBJbHhKZmR1STEybkJ6RWVBQlhWS3VVUUNRSlR6RXF0ZXhhNdIB8gFBVV95cUxNamhTSlc0UzVlSTlNMWR0RVRuQjFoR2lxRF90RnNBUUk3cHMyd201Y2V5NHJjYUgza05NcmFvQWdFYm1QTEp2bDFTX3Y4d3BzOFpzS1gxekgyQUpsV2xGWHZfY1RnbWstS0l1ckZ3bkRYZVRTNjh6cXM3bnMxSUFXdjdrVnBsMDlOc0Z3c0ZCOG9naHhUdUF6MHRoMzdjS3IyOUg2c2tBLUZOTTktMlBLZ2p6X3NfcWZmMk01YlNyN3Y0WGpsdklRZm1RaDBVelhkbHlxZTBCM21xWUdJdU5nbWNUVmJwaXF2SzRIOFppTDc2QQ?oc=5"
             },
             {
-              "source": "International Business Times UK",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZUF1SjloNFdoU0xCUmpEMURmZk1iSEZUR0s0TEN0SGJEV0JZcEFaanRWNlczRU1pMHVZRDVHUDZTSDhjZHYzMl9lWU9MUndkNi1MTlNIaXB3M3hlN0lIdk5NYkRQZUg0TnY2NEp2Y0pfSXM0SXR5QjltanA0ZEwxbmczX0QyZzhlSko5c0hTbTdHRURoWWNDU093?oc=5"
-            },
+              "source": "FlipItMoney",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRGlCN0JLOE1kUXpYaXRfc19rd0Y1Z1dsS0xHTmdRUHQ5WjZiTXd5U0dCVnhSUGZKWmsxWWdjZ2I0Y2s2TVhjTUR6TUNVc3hpNUs1c3ZOeU9jRnpuYU42YUdDMFFjbVRVcGpkVzU0SzRaWURVT3NRMU4tWDhyYkZMcF82V1BQd1pqRUVDZHR0cmxiS2hqYXE3Rl9IcEM?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Green card changes take effect January 2027",
+          "feedTitle": "What green card changes take effect in January 2027? A higher EB-5 price, social media checks and new forms",
+          "summary": "New green card rules finalized and in effect in January 2027 include a higher EB-5 investment requirement, expanded social media background checks, and updated application forms. These changes represent significant modifications to the immigration system. The higher costs and enhanced vetting reflect stricter policy direction.",
+          "source": "Newsweek",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWUhlMUo0bDk4U29PaFVLUWZOZFd2X1p2THVxWkQ5d0gxVlR5OWJqa09peEIxMko2UFAtZjBkNlNXbk9oazlYZGJ1dExVWEZ1VTVjdDgxa2F1MUtJZUU2cGRpNFJhdmZKYTZVdDFtZERHMlBicXJsRU1nTjNZYjM4T3dLbw?oc=5",
+          "sources": [
             {
               "source": "Newsweek",
-              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdkhTM2FKdTNNai1BbDFlMFJxcnNxZDhOZHg5ZTZmT29RY01qdDJKbXNnXy1tQ0tUSUlqcWhXZVIwWFpxTmMxS3psTXVhclI0aE1OVjNIYXA4a3k2WGtpN3VabHBld0tZUVFaNjUyZTVqeGRqT1RaLUtJWWZBMTNaMkhQQmZyX1VlTU5LRkdtSjlNLVdDU0E?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWUhlMUo0bDk4U29PaFVLUWZOZFd2X1p2THVxWkQ5d0gxVlR5OWJqa09peEIxMko2UFAtZjBkNlNXbk9oazlYZGJ1dExVWEZ1VTVjdDgxa2F1MUtJZUU2cGRpNFJhdmZKYTZVdDFtZERHMlBicXJsRU1nTjNZYjM4T3dLbw?oc=5"
+            },
+            {
+              "source": "Nacionale",
+              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVZFQWpoYktnQVV0dE40X3lOZ0R2UWlGaHp4WXBOM0ZLUlNTYVdYVjI0SG55bGdOaHNCS3BsQjZkNVZRbjFRSVVhaDJwWDk0REI5MzlxSW4ybFdfN2UyZkZ2YUZuYnlKd0RJWFBLTTBqeHFmMlhKOVJjSmtpSGVpVjAzOWZzSHFrX3h0SXdyU080a3FmWlNCYy1qUzdRY0t5TlhfaFFnYUoxX21u?oc=5"
             }
           ]
         }
@@ -366,69 +390,56 @@
     "finance": {
       "items": [
         {
-          "title": "Google discloses material Gemini hack to SEC",
-          "feedTitle": "Google says the Gemini hack was material. It hasn’t said why",
-          "summary": "Alphabet disclosed a cyberattack related to its Gemini AI models to the SEC, characterizing it as material but providing limited details on the breach. A hacker reportedly stole code from Gemini AI models in a Christmas intrusion targeting the company.",
-          "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+          "title": "Trump imposes 15% tariff on refined copper",
+          "feedTitle": "Trump shocks markets with copper tariffs, weighing on last trading day of 2026",
+          "summary": "President Trump announced a 15% tariff on refined copper imports on the last trading day of 2026, shocking financial markets. The tariff is expected to increase inflationary pressure in housing and technology sectors. Copper prices surged following the announcement, impacting traders and industries dependent on the commodity.",
+          "source": "NBC News",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
           "sources": [
             {
-              "source": "CNBC",
-              "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+              "source": "NBC News",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5"
             },
             {
-              "source": "PBS",
-              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmRUOXVYV2QzaldiYk9feC1LcHFUVTFXTElfYk5PV3pBVzhvb2NWOFVhX2dXZWQxUjFsREprUnVyemJpX1BtM0xIbVMzV2dzOE95eWwtdnRESGNkY2NRTk55dVpnQkZRbjdVeHpYQmpIVG1PVjJ0Nkkwb3Y3bjZ5QjREZlIyTVZUUzA4SEtWMHc4Vklrdnp4NDJZWC1Ib2N4YWc?oc=5"
+              "source": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+            },
+            {
+              "source": "Axios",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qeTB0N1ByUVZ2eDdPZTE0MktRZkxCSU1kNVhaZ256UF8zQ0tMTTJhXzEwUDk1SV9KeWdYOG5uZ1FoNEVOb2E1ZlBHVEJCN2I0QjI0QUdWTEJfdTFta090a3daYWFNdw?oc=5"
             }
           ]
         },
         {
           "title": "Restaurant bankruptcies reach record high in 2026",
           "feedTitle": "Restaurant bankruptcies hit record high in 2026",
-          "summary": "Restaurant bankruptcies surged to record levels in 2026, exceeding pandemic-era bankruptcy rates. Industry analysts attribute the surge to inflation and elevated debt costs affecting franchise owners and independent operators.",
+          "summary": "Restaurant bankruptcies hit a record high in 2026, with at least 790 filings recorded. This surge reflects ongoing financial stress in the restaurant industry. The number marks a significant increase compared to previous years, indicating widespread challenges for dining establishments.",
           "source": "CNBC",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OOW1JOGhYQ3BzWVFBNXZhM1hNRnJrY0dnREhPN041aFhzTFF6Y1Noc01GVW5YTFhWTXVVZDhsamRYeTZEYVV1cEg4MlpyOGZRRml4R2ZVOXZ1WTR6MHFkYXRQQzhPby1WOS1lb3NFNEZneTjSAXhBVV95cUxQWFl5MkFkN1pIeEJDN0VBYXZOTUlwOFBBNEZqYXRwZE1KWWVQTVNPYjc0UVl2a0hfY0JxdGhtQkhnZWZJanF1WmlUa3FTU0VmNHZWeUpHX0JJM1lmcm1VLU1LU2c4SzhNZHhsek8zUGJSeEZ3TkY5X2s?oc=5",
+          "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
           "sources": [
             {
               "source": "CNBC",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OOW1JOGhYQ3BzWVFBNXZhM1hNRnJrY0dnREhPN041aFhzTFF6Y1Noc01GVW5YTFhWTXVVZDhsamRYeTZEYVV1cEg4MlpyOGZRRml4R2ZVOXZ1WTR6MHFkYXRQQzhPby1WOS1lb3NFNEZneTjSAXhBVV95cUxQWFl5MkFkN1pIeEJDN0VBYXZOTUlwOFBBNEZqYXRwZE1KWWVQTVNPYjc0UVl2a0hfY0JxdGhtQkhnZWZJanF1WmlUa3FTU0VmNHZWeUpHX0JJM1lmcm1VLU1LU2c4SzhNZHhsek8zUGJSeEZ3TkY5X2s?oc=5"
+              "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
             }
           ]
         },
         {
-          "title": "Snap pays up to $500 million in teen safety settlement",
+          "title": "Snap settles child safety lawsuit for $500 million",
           "feedTitle": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-          "summary": "Snap reached a settlement with a coalition of 38 state attorneys general over child social media use, agreeing to pay up to $500 million and overhaul platform safeguards. The agreement follows Meta's landmark settlement with state AGs on similar teen safety concerns four months earlier.",
+          "summary": "Snap agreed to pay up to $500 million in a settlement with a coalition of 38 state attorneys general over child social media use. The settlement follows Meta's landmark agreement with state AGs on similar issues. The settlement addresses alleged harms to minors on the platform.",
           "source": "CNBC",
           "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
           "sources": [
             {
               "source": "CNBC",
               "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
-            },
-            {
-              "source": "NBC News",
-              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1N3NUkzX0k2MnU5YWpUMGk4a2dUUXFxRGxFZzdOaldfd0c5eDBLRGw1V3ZkeUJjXzZrcWgtOHRGZER3M1ZocUViMndlZGZfWlRkaHI1alRnM2wyVXE3WWxvMW1Hc1k1V1o5TVRiS1c4N3hockhmek5xbHBtbnB6Szg5THJsNUFsTFRJdXpjMzhUSkpFRE5RYW5hNWVKcjVzVGVoRW4tdEFLZ3BfeEpsTk1XRGE4SmdnNUJz?oc=5"
             }
           ]
         },
         {
-          "title": "Rubrik CEO warns of AI-driven cyberattack reckoning",
-          "feedTitle": "Rubrik CEO warns companies could perish as AI cyberattacks trigger a 2027 reckoning",
-          "summary": "Rubrik's CEO warned that companies could perish from AI-enhanced cyberattacks expected to trigger a 2027 reckoning in security. The prediction reflects concerns that AI will enable more sophisticated and widespread attacks on enterprise infrastructure.",
-          "source": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTEFSUEdaS1pJOVhoUWZsZTRlTVpKMkxPaHdJVGZiQTFKWjFLUXRrMGVIS3ZyY3ZHd0JaajY2dm9iWnhySkxXdWFJMmRGOUw4Z2l3aTdXYlBJQk5RaFFnOXc2WUtLNVhOWGUxN0pHMlB3WFRzUl8ySGNTQzRRMG5jZm1naDNVaDloeXVYM09HMkdCWlZkRXpvelpnR291dm43ekR0ZkoxZ1RvRmFwMms4ekNaUzlzaFF0bVhYVXFzZERNZHNnQS1WLUdhRExYbUptZ1Vud1hORQ?oc=5",
-          "sources": [
-            {
-              "source": "Yahoo Finance",
-              "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTEFSUEdaS1pJOVhoUWZsZTRlTVpKMkxPaHdJVGZiQTFKWjFLUXRrMGVIS3ZyY3ZHd0JaajY2dm9iWnhySkxXdWFJMmRGOUw4Z2l3aTdXYlBJQk5RaFFnOXc2WUtLNVhOWGUxN0pHMlB3WFRzUl8ySGNTQzRRMG5jZm1naDNVaDloeXVYM09HMkdCWlZkRXpvelpnR291dm43ekR0ZkoxZ1RvRmFwMms4ekNaUzlzaFF0bVhYVXFzZERNZHNnQS1WLUdhRExYbUptZ1Vud1hORQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Gucci boss faces PR crisis over customer remarks",
+          "title": "Gucci CEO faces backlash over 'milked like cows' comments",
           "feedTitle": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
-          "summary": "Gucci's leader sparked a public relations disaster after describing top customers as \"crazies\" whom the luxury house has chosen to \"milk like cows\" in leaked video comments. The remarks sent shares of parent company Kering sliding, prompting an apology from leadership.",
+          "summary": "Gucci's boss faced a public relations crisis after leaked video comments described top customers as 'crazies' whom the luxury house has chosen to 'milk like cows.' The remarks sent shares of Kering, Gucci's owner, sliding. The incident highlights tensions within the luxury industry over customer relationships.",
           "source": "The Guardian",
           "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
           "sources": [
@@ -437,8 +448,21 @@
               "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video"
             },
             {
-              "source": "AP News",
-              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjdodTducVZhckNUcXhnT3BBVGtjM2poUWU4c09QSVkzWVRuS05kRHg5MGhXX1c4TG1uN1lOSE1LRHd4NnVDalFKdmhwRk1fbXVxSllXb3FzY3daLXpid2dpS21MMUhWS1IyVUxLLTBaWWFiRWkyWWgxYnRUMGdWMHVjamItaVo0VS1jdkRwVnNVRVk?oc=5"
+              "source": "MarketWatch",
+              "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories"
+            }
+          ]
+        },
+        {
+          "title": "Indian stock indices end decade-long winning streak",
+          "feedTitle": "Stock Market 2026 Returns: Sensex, Nifty fall over 3% each; check top 10 gainers and losers",
+          "summary": "India's BSE Sensex declined 3.6% and Nifty 50 slipped 3.33% in 2026, snapping a 10-year winning streak. Both benchmark indices closed the year below their previous levels. The year marked a significant reversal after more than a decade of consecutive annual gains.",
+          "source": "Livemint",
+          "link": "https://www.livemint.com/market/stock-market-news/stock-market-2026-returns-sensex-nifty-fall-over-3-each-check-top-10-gainers-and-losers-11798720051365.html",
+          "sources": [
+            {
+              "source": "Livemint",
+              "link": "https://www.livemint.com/market/stock-market-news/stock-market-2026-returns-sensex-nifty-fall-over-3-each-check-top-10-gainers-and-losers-11798720051365.html"
             }
           ]
         }
@@ -447,165 +471,177 @@
         {
           "symbol": "SPY",
           "name": "S&P 500 · SPY",
-          "price": 729.78,
-          "changePct": -0.88
+          "price": 720.3,
+          "changePct": -1.28
         },
         {
           "symbol": "QQQ",
           "name": "Nasdaq · QQQ",
-          "price": 668.75,
-          "changePct": -0.88
+          "price": 658.76,
+          "changePct": -1.62
         },
         {
           "symbol": "DIA",
           "name": "Dow · DIA",
-          "price": 499.33,
-          "changePct": -0.89
+          "price": 492.35,
+          "changePct": -1.29
         },
         {
           "symbol": "INDA",
           "name": "India · INDA",
-          "price": 51.08,
-          "changePct": -0.89
+          "price": 51.16,
+          "changePct": 0.05
         },
         {
           "symbol": "EWJ",
           "name": "Japan · EWJ",
-          "price": 89.71,
-          "changePct": 0.05
+          "price": 88.91,
+          "changePct": -0.97
         },
         {
           "symbol": "EWU",
           "name": "UK · EWU",
-          "price": 45.92,
-          "changePct": -0.49
+          "price": 45.82,
+          "changePct": 0
         },
         {
           "symbol": "EWH",
           "name": "Hong Kong · EWH",
           "price": 22.14,
-          "changePct": 0.18
+          "changePct": 0.02
         },
         {
           "symbol": "VT",
           "name": "World · VT",
-          "price": 148.98,
-          "changePct": -0.72
+          "price": 147.38,
+          "changePct": -1.07
         },
         {
           "symbol": "BZ=F",
           "name": "Brent crude · BZ=F",
-          "price": 84.94,
-          "changePct": -2.57
+          "price": 89.99,
+          "changePct": 6.72
         }
       ],
       "quotesClosed": false,
-      "note": "US equities slipped -0.88–0.89% (S&P 500 729.78, Nasdaq 668.75, Dow 499.33) amid AI jitters and rising yields ahead of Federal Reserve December meeting minutes; Brent crude fell sharply -2.57% to $84.94 on ample US inventories, though geopolitical supply risks persist. Watch: Fed minutes (potential rate-hike clarity for 2027), Hormuz shipping tensions, and AI security fallout from Google's Gemini breach."
+      "note": "Oil surged 6.7% to $89.99 (Brent) on fresh Iran strike threats as Trump weighs resuming combat operations, while S&P 500 slipped 1.28%, Nasdaq fell 1.62%, and China tariff fears (copper +15%) weighed on sentiment. Watch: Fed rate-hike signals, Iran escalation, and earnings in early January as geopolitical risk and AI valuation concerns set the tone for 2027."
     }
   },
   "micro": {
-    "theme": "decision-making",
+    "theme": "communication & persuasion",
     "cards": [
       {
-        "title": "When Speed Blinds Judgment",
-        "insight": "SpaceX's year-long covert use of Anthropic's Claude to train Grok—until caught—shows how competitive pressure and rapid innovation cycles can override ethical guardrails even among AI-savvy teams.",
-        "takeaway": "In high-stakes domains (AI, finance, defense), decision-making under time pressure often skips consent and disclosure steps. Build friction into fast cycles: mandatory review gates before deployment of derivative or third-party models."
+        "title": "Musk's Misdirection on Grok",
+        "insight": "When caught using Anthropic's AI to train Grok, Musk downplayed it; Anthropic shut off access, forcing the company to build alternatives. The pattern: deny, minimize, then move forward quietly.",
+        "takeaway": "Admission of wrongdoing is rare in tech; reframing and narrative control often prevail over transparency."
       },
       {
-        "title": "The Credential Trap",
-        "insight": "Google's Christmas breach exploited a single employee's stolen credential to access Gemini 4 model code—a classic gate that should have been harder to cross.",
-        "takeaway": "Individual credentials remain the weakest link in security architectures. Layered auth, session time limits, and anomaly detection catch more than perimeter defense; decision-makers must fund post-breach forensics so attackers' playbooks remain visible."
+        "title": "Crisis Naming & Rebranding",
+        "insight": "Trump's Cuba strikes drew global outrage; his team reframed them as 'limited, measured, planned' military action. Gucci's CEO called high spenders 'crazies' and 'milked like cows'—then Kering said comments 'do not reflect the substance of the discussion.'",
+        "takeaway": "Organizations use strategic language and distancing to manage backlash; the message often matters more than the fact."
       },
       {
-        "title": "Comfort Zone Collapse",
-        "insight": "Global stock indices fell on 'Fed minutes' anticipation—not actual news—revealing how uncertainty itself becomes a decision paralysis tool for asset allocators.",
-        "takeaway": "When facing unknowable outcomes (rate paths, geopolitics, AI safety), diversification and scenario planning outweigh binary bets. Teams drift toward consensus forecasts; contrarians who pre-commit to contingency logic often capture asymmetric gains."
+        "title": "Authority & Urgency in Policy",
+        "insight": "Trump's tariff announcements (copper, Chinese cars) created immediate market volatility without detailed explanation. Speed of implementation overrides public comprehension; markets react to signal, not substance.",
+        "takeaway": "In high-stakes environments, the appearance of decisive action persuades faster than the reasoning behind it."
       },
       {
-        "title": "The Duty to Warn",
-        "insight": "Meta's AI chief's leaked slurs and dismissive remarks about humans sparked backlash; the scandal revealed culture misalignment between public safety commitments and private discourse.",
-        "takeaway": "Organizational culture cannot be segregated into 'official' vs. 'off-the-record' personas—both guide real-world decisions. Transparent values vetting at hire and promotion gates reduce downstream crises and align incentives."
+        "title": "Silence as Strategy",
+        "insight": "JD Vance went quiet after Cuba strikes; Anthropic's CEO calls for 'slower AI development' mid-IPO rally. Both use absence of comment or deliberate contradiction to signal disagreement or redirect attention.",
+        "takeaway": "What is not said, and when, can be as persuasive as explicit messaging—especially when a figure's platform or position carries weight."
       }
     ],
     "ai": [
       {
-        "title": "SpaceX covertly used Anthropic AI for Grok training",
-        "feedTitle": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
-        "summary": "According to New York Times reporting, SpaceX covertly used Anthropic's AI models to train its Grok chatbot. The discovery resulted in both SpaceX and Tesla losing access to Anthropic's models.",
+        "title": "Anthropic alleges Musk firms used Claude for Grok training",
+        "feedTitle": "Anthropic clashes with Musk’s companies SpaceX and Tesla over alleged use of Claude to train Grok",
+        "summary": "Anthropic clashed with SpaceX and Tesla over alleged unauthorized use of Claude AI to train Grok, Musk's competing AI assistant. Reports indicate SpaceX had been paying Anthropic for related services before the dispute emerged. The conflict highlights competitive tensions and intellectual property concerns in the AI industry.",
+        "source": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkg1ZVJMSVV4LWxYZDN2dUVWRXhCQnRlODducXl3cTNib0hBSmdfYk9teHZxc2dQTzl5VzZDM2pkdFE3ZzlNSzNEUDFBRTdSSVNJNFlyU1Z5Qkx1Z2tkOFpnS1VYY1NlUk9sV0VwMXhrZE1EdHhMOGZ2THotTGRTc1RMWG1CeTBZM3BsMmxKWllwVlMwamZrTXloSHpDYkk?oc=5",
+        "sources": [
+          {
+            "source": "Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkg1ZVJMSVV4LWxYZDN2dUVWRXhCQnRlODducXl3cTNib0hBSmdfYk9teHZxc2dQTzl5VzZDM2pkdFE3ZzlNSzNEUDFBRTdSSVNJNFlyU1Z5Qkx1Z2tkOFpnS1VYY1NlUk9sV0VwMXhrZE1EdHhMOGZ2THotTGRTc1RMWG1CeTBZM3BsMmxKWllwVlMwamZrTXloSHpDYkk?oc=5"
+          },
+          {
+            "source": "Ynetnews",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kSDdkWkl6dEhOZmtDQkxJS1ZwYzVnckxVNEFpVVI4Q0lIY2RuQVVwX3huQjJqUlhiWnE5RFNuQmR3cndnZVZDcXJvLWFzcDcwOU9EZ0Joc0VKeHlTN2JtMFN6WmpsN2RLNnl6Nw?oc=5"
+          }
+        ]
+      },
+      {
+        "title": "Hackers targeted Anthropic in Christmas AI breach",
+        "feedTitle": "Hackers targeted Anthropic in Christmas AI breach that exposed Google code",
+        "summary": "Hackers targeted Anthropic around the time of a broader AI security incident that exposed Google code over Christmas. Anthropic confirmed it experienced unsuccessful cyberattack attempts during this period. The incident underscores growing security vulnerabilities in the AI sector.",
         "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
         "sources": [
           {
             "source": "Reuters",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5"
+            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5"
           },
           {
-            "source": "The New York Times",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5"
+            "source": "Mashable SEA",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUWJ4MDdxcGpoX0c3aV9nNEZib1NYYlZ5Y3RJdkNuRTJuQVZ5MXlLUmd1Q0dPTEgzOEtacllZQTgxQXgxUXVDM2hHOXJ3bXY3TktNQ2xDSnVKWE96Mm9RU0g3cXFQUzAzS3Zyc1VJeGtVVkFjemcyN2N4MmJETzcwMXJZWGRlT3RuQ3RZUmpZUmRvM0ctZFRnS1V6NjY0V1VsUlU3T2dsWlZGakNKTnFJ?oc=5"
           },
           {
-            "source": "Bloomberg.com",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5"
+            "source": "BleepingComputer",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcjRsY2NGRW1zaTN2MHhsd1A3bnYta2VzMk9oMzFzYzRzbWc4SmowYV9OVDYzcU9tVnB1dHFPZmwyQzB4NUJkVW43b294R1dTV0ZNZUNYa1RqeWJOaXV3TW52V1pzR29SaXFzck1NdDNUSkpCX3owbkdvaWVYUVk0OHl1ajNNaXJ4QVZ3NURzSXZKNy13cHlTcDNYVUtReWpoNHJGRVB6enlGajFM?oc=5"
           }
         ]
       },
       {
-        "title": "Google Gemini code stolen in Christmas cyberattack",
-        "feedTitle": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack",
-        "summary": "A hacker stole code for powerful Google Gemini AI models during a Christmas cyberattack on the company. The breach compromised source code from Gemini 4 and other Gemini model variants.",
-        "source": "PBS",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmRUOXVYV2QzaldiYk9feC1LcHFUVTFXTElfYk5PV3pBVzhvb2NWOFVhX2dXZWQxUjFsREprUnVyemJpX1BtM0xIbVMzV2dzOE95eWwtdnRESGNkY2NRTk55dVpnQkZRbjdVeHpYQmpIVG1PVjJ0Nkkwb3Y3bjZ5QjREZlIyTVZUUzA4SEtWMHc4Vklrdnp4NDJZWC1Ib2N4YWc?oc=5",
+        "title": "Anthropic leader urges slower AI development for security",
+        "feedTitle": "Anthropic’s Amodei urges slower AI development if needed to strengthen security",
+        "summary": "Anthropic's Amodei called for slowing AI development if necessary to prioritize security measures. The executive emphasized that AI security must take precedence over achieving faster model development. The statement reflects concerns about balancing innovation with safety in the rapidly advancing AI field.",
+        "source": "Superpower Daily",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdzA5dWtuZzFpcGdVSlBDREc1d0UtNllRVndwNlA4NTVXdFFfVzN1b3ZyM2xCRXBLcHBMZjRJWUdBYU4xZF9YQ1ZCMVV1TU5GV2o3Rk9yNTNLMktiMld2cVRmUUxTbUpkT3VJUzNxY3ZWVkdVemJjSlhFeFJPam4xY25ORFJTX3NaU0ZBdnJqSFE4dkYxRFFaVWtFS2dNamFvX1lwdUtUVjByWHpOc2xPekl3NA?oc=5",
         "sources": [
           {
-            "source": "PBS",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmRUOXVYV2QzaldiYk9feC1LcHFUVTFXTElfYk5PV3pBVzhvb2NWOFVhX2dXZWQxUjFsREprUnVyemJpX1BtM0xIbVMzV2dzOE95eWwtdnRESGNkY2NRTk55dVpnQkZRbjdVeHpYQmpIVG1PVjJ0Nkkwb3Y3bjZ5QjREZlIyTVZUUzA4SEtWMHc4Vklrdnp4NDJZWC1Ib2N4YWc?oc=5"
+            "source": "Superpower Daily",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdzA5dWtuZzFpcGdVSlBDREc1d0UtNllRVndwNlA4NTVXdFFfVzN1b3ZyM2xCRXBLcHBMZjRJWUdBYU4xZF9YQ1ZCMVV1TU5GV2o3Rk9yNTNLMktiMld2cVRmUUxTbUpkT3VJUzNxY3ZWVkdVemJjSlhFeFJPam4xY25ORFJTX3NaU0ZBdnJqSFE4dkYxRFFaVWtFS2dNamFvX1lwdUtUVjByWHpOc2xPekl3NA?oc=5"
           },
           {
-            "source": "Reuters",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5"
+            "source": "Los Angeles Times",
+            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ2U1Mk9FaW82U2Nzcy1jc1pna0ItSDdoWjQ1ZWp2aXBJX1lzSWF3NlE0THNZdGVUZ0QydGE4U2tUa3A1Tl9iVzlxazFLTndtVU9YZE94ZzlCaHZudUR4LTJRai1jdHBpM2oybzB6dEdYLUJEVUpOMmowdkFxY1JhTUtRb29Gd1ZUdUt3UWRFVHJ6ZndGcEttWXBObGhuUDVLUXRRckI0UGdldmVoM001bllRemx3Y3p0dnJGS2ZjeloxeEVzSjV0M0VTalgwOTl1aVJUeVVlelJXZW5EZmVn?oc=5"
           },
           {
-            "source": "Fortune",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1A5dG05bzVCRDZ5VFdwT0IwRnQxX0w4MFRBWUxmLW1JZk5Tb19Jbm80R183UWRjQW1VTFEwbE54UEZlMnNJYzRFSzdqTXc4Yi0yVXd6T0d5OE1qN2dsZDNQT3ZaajhFN0VOSXpldlpxTFJvQTRBZUllM2pIZTREbEhrWWJWc0EyWk1WLXI1c2x1QzJzenF3SE01TnllOW9KRDc4TDdyZ2s?oc=5"
+            "source": "TradingView",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ3pLR01vZGJSY083QVpnb3htbFhGYUlWZDZmeHdQV2Jfbk92enhkRG5yYy00YjJHdEk1dzB2MkxZSGtWdF9iSEhiVFdycHI3Nnlocy11VWNObXNkS2dTVDB5TzJ4T0ZzTDVrbi15WU9WaEk2R25sbzlTU1lMRE9vUFR2N0lpOWJCMDhGVWdSWkRTNWhDMzRBMVFJSmwxSzh2STZIb0hRRV9Hbkw5RHNDN1BIbE1Bem5ULUNpYWlqSFZCYWdYUGhqUTdJUUloa05jODFWTU5WWXY1YVhBRG5Zdg?oc=5"
           }
         ]
       },
       {
-        "title": "Anthropic's AI agents vastly outnumber human workforce",
-        "feedTitle": "Anthropic's 43,000 AI agents outnumber its 5,300 human workers 8 to 1 and compress a month's work into 3.8 hours",
-        "summary": "Anthropic operates 43,000 AI agents compared to 5,300 human employees, an 8-to-1 ratio demonstrating heavy reliance on automation. These agents compress work typically requiring a month into approximately 3.8 hours.",
-        "source": "moneywise.com",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc3pZbG5icFFOXzMzdEZ5M0dhRVVUYzRPdUllMlBrZURtVTlfMUpXQ2hBT25JRmhOeXlWX1B0NzlqbWZXcEZXUWExTWtFSkVuSDBqckF2YnN3eS0wWEVMUVhOajM1M0NGek8tajhuNVJvUFlHTmpnZzlzdS1rbi1lWFlxeElCX2RlLVE?oc=5",
+        "title": "AI agents discover 26-year-old Linux security vulnerability",
+        "feedTitle": "AI agents find a 26-year-old Linux flaw that gives any user full control",
+        "summary": "AI agents identified a 26-year-old flaw in Linux that grants any user full system control. The discovery demonstrates how modern AI tools can uncover longstanding security issues in widely-used software. The vulnerability represents a significant risk that required immediate attention from the security community.",
+        "source": "The Next Web",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UTF85V1BVU252M3h1V1UyS2NVUnN4aWI5TmFJc3paZmltcS11Uml0UXlOQmdLM3dPWXpDMmdCSlRPM3AtU01ON1k2VklORmpNRVdjUEtTNnAyeGVGOWtWU1NnUWxyZjJMRTl2UV9IWjQxZw?oc=5",
         "sources": [
           {
-            "source": "moneywise.com",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc3pZbG5icFFOXzMzdEZ5M0dhRVVUYzRPdUllMlBrZURtVTlfMUpXQ2hBT25JRmhOeXlWX1B0NzlqbWZXcEZXUWExTWtFSkVuSDBqckF2YnN3eS0wWEVMUVhOajM1M0NGek8tajhuNVJvUFlHTmpnZzlzdS1rbi1lWFlxeElCX2RlLVE?oc=5"
+            "source": "The Next Web",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UTF85V1BVU252M3h1V1UyS2NVUnN4aWI5TmFJc3paZmltcS11Uml0UXlOQmdLM3dPWXpDMmdCSlRPM3AtU01ON1k2VklORmpNRVdjUEtTNnAyeGVGOWtWU1NnUWxyZjJMRTl2UV9IWjQxZw?oc=5"
+          },
+          {
+            "source": "Phoronix",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybkkzcTZUYWR4cTVmTkptU1c0Z1dzMHBlTFVVNzd4Y2xSYTM1a3FhYUJ4akVWTDdudGlXWTMtbVlnTy15NldOVVRTdDJGcTk4SVRQUjNfalBRMkJvOWZMbzVYcFRjQzVhdGc?oc=5"
           }
         ]
       },
       {
-        "title": "Bytedance launches SeedWorld programmable world model",
-        "feedTitle": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
-        "summary": "Bytedance introduced SeedWorld, described as a \"programmable world model\" designed for creating interactive 4D digital worlds. The platform represents the company's expansion into immersive world-building technology.",
-        "source": "The Decoder",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVUdaRzBQSlgtNnFkdzg4bVpFRDRuaE9DOTdneTlUMjAxREg4dEQyNnJrZGs0cENyRHUwZ1JKRHA1T21DR3FhUVdHenFJc05WWTczY2FZRnRJN0dKa3NCcHVYNVlpaDRpLTItcmcwa2MyZUpUT1dQN08xYmM5bC1rYmZwVEZFRVBXejZqaFRmc2hocGhhWDdpa2VwX1hOSEZLNUNyejMzaExZTFZBTWtkVGJGZ05mUQ?oc=5",
+        "title": "DeepSeek trains AI model using Huawei and Nvidia chips",
+        "feedTitle": "DeepSeek trains AI model using Huawei, Nvidia chips",
+        "summary": "DeepSeek trained its AI model utilizing chips from both Huawei and Nvidia. The effort reflects China's strategy to develop competitive AI capabilities using domestic and international hardware. Huawei has reported record revenue expectations as Chinese homegrown AI chips gain commercial traction.",
+        "source": "New Age BD",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaG9iU2g1UmlzSkRXeDVPdU1qakxXRGdXSGpIdEZZWkhad0xKUlQwak92c05CUkRiaGVBY2kwRE85c2pFYlh5UnpXMnYtem11LThwYTlOSlg2R3hUYzZBVXk5MGtFUnFtR1p2bFFTU2g1NWVVRmI4T1dKcWFiRk9weDBaVm1VRGZUVzBnV01mS183VndWZFJFMS0tTQ?oc=5",
         "sources": [
           {
-            "source": "The Decoder",
-            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVUdaRzBQSlgtNnFkdzg4bVpFRDRuaE9DOTdneTlUMjAxREg4dEQyNnJrZGs0cENyRHUwZ1JKRHA1T21DR3FhUVdHenFJc05WWTczY2FZRnRJN0dKa3NCcHVYNVlpaDRpLTItcmcwa2MyZUpUT1dQN08xYmM5bC1rYmZwVEZFRVBXejZqaFRmc2hocGhhWDdpa2VwX1hOSEZLNUNyejMzaExZTFZBTWtkVGJGZ05mUQ?oc=5"
-          }
-        ]
-      },
-      {
-        "title": "AI fundamentally changed security landscape in 2026",
-        "feedTitle": "2026 was the year that AI changed security forever",
-        "summary": "2026 marked a transformative year in which artificial intelligence permanently altered how security regimens operate across organizations. The shift encompassed both beneficial applications and concerning misuses of AI in security contexts.",
-        "source": "Ars Technica",
-        "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-        "sources": [
+            "source": "New Age BD",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaG9iU2g1UmlzSkRXeDVPdU1qakxXRGdXSGpIdEZZWkhad0xKUlQwak92c05CUkRiaGVBY2kwRE85c2pFYlh5UnpXMnYtem11LThwYTlOSlg2R3hUYzZBVXk5MGtFUnFtR1p2bFFTU2g1NWVVRmI4T1dKcWFiRk9weDBaVm1VRGZUVzBnV01mS183VndWZFJFMS0tTQ?oc=5"
+          },
           {
-            "source": "Ars Technica",
-            "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+            "source": "Global Times",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBMFNobkVaLUlzclRhbG02WXNkcjl3Vzl3U0JfWnp2TkhvQWFzaHBvcF9jYlFJVDlpREw5MXJTNFZzSldSbUFNeWlqN3B4ak5nQjJ0MFloVS02Y1R5cG1TNFp3?oc=5"
           }
         ]
       }
